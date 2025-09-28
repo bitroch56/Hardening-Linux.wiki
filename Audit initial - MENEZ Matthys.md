@@ -3,18 +3,17 @@
 Propriétaire: Matthys Ménez
 
 # Configuration de l’hôte
-
-| Mode BIOS | UEFI |
-| --- | --- |
-| Version BIOS | Microsoft Corporation 175.148.235, 19/08/2025
- |
-| Architecture | ARM64 |
-| Version WSL | 2.5.10.0 |
-| Version du noyau | 6.6.87.2-1 |
-| Version WSLg | 1.0.66 |
-| Version direct3d | 1.611.1-81528511 |
-| Version de DXCore | 10.0.26100.1-240331-1435.ge-release |
-| Version de Windows | 10.0.26100.6584 |
+| Élément                | Valeur                                      |
+|------------------------|----------------------------------------------|
+| Mode BIOS              | UEFI                                         |
+| Version BIOS           | Microsoft Corporation 175.148.235, 19/08/2025|
+| Architecture           | ARM64                                        |
+| Version WSL            | 2.5.10.0                                     |
+| Version du noyau       | 6.6.87.2-1                                   |
+| Version WSLg           | 1.0.66                                       |
+| Version Direct3D       | 1.611.1-81528511                             |
+| Version DXCore         | 10.0.26100.1-240331-1435.ge-release          |
+| Version de Windows     | 10.0.26100.6584                              |
 
 # Configuration de la VM
 
