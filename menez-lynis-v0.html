@@ -1,0 +1,702 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>lynis report</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<style type="text/css">
+			html,body {color: #fff; background-color: #000;}
+			h3#exceptions {color: #ff0000;}
+			div#content_section {margin: 0 10% 0 10%;}
+			div.content_subsection {margin: 0 5% 0 5%;}
+			div.collapsable {display:none;}
+			div#footer {width:60%;margin:0 auto 0 20%;}
+			select {background:transparent;color:#fff;}
+			table {border-collapse:collapse;border:1px solid gray;}
+			table.list {border-collapse:collapse;border:none;}
+			table.list td,th {border-collapse:collapse;border:none;}
+			table#lynis_plugins_table {width:100%;}
+			table#scoreauditor {border-collapse:collapse;border:none;width:90%;}
+			td {padding:2px 5px 2px 5px;vertical-align:top;border:1px solid gray;}
+			td.field_label {font-size:1.1em;font-weight:bold;color:#555;}
+			td.good {background-color: #006400; color: #fff; font-weight: bold;}
+			td.fair {background-color: #ffd700; color: #000; font-weight: bold;}
+			td.poor {background-color: #ffa500; color: #000; font-weight: bold;}
+			td.dismal {background-color: #ff0000; color: #000; font-weight: bold;}
+			td.tf_bad {background-color:#ff0000; color: #000; font-weight: bold;}
+			td.tf_good {background-color: #006400; color: #fff; font-weight: bold;}
+			td#score {vertical-align:top;text-align:left;}
+			td#auditor {vertical-align:top;text-align:right;}
+			span.title_shrink {font-size: 75%;}
+			a:link#github_link {color: #fff;}
+			a:visited#github_link {color: #acacac;}
+			a:hover#github_link {color: #0000ff;}
+			a:active#github_link {color:#000;}
+			a:link {color: #fff;}
+			a:visited {color: #555;}
+			a:hover {color: #0000ff;}
+			a:active {color:#000;}
+		</style>
+		<script type="text/javascript">
+			function toggle(link,content) {
+				var ele = document.getElementById(content);
+				var text = document.getElementById(link);
+				if (ele.style.display == "block" ) {
+					ele.style.display = "none";
+					text.innerHTML = "&gt;&nbsp;show&nbsp;&lt;";
+				} else {
+					ele.style.display = "block";
+					text.innerHTML = "&lt;&nbsp;hide&nbsp;&gt;";
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<div id="content_section">
+			<h1>lynis Asset Report</h1>
+			<h2><span class="title_shrink">created by</span> <a id="github_link" href="http://github.com/d4t4king/lynis_report" target="_blank">lynis_report</a></h2>
+			<table>
+				<tr>
+					<td><a href="#lynis_info">lynis info</a></td><td><a href="#host_info">host info</a></td>
+					<td><a href="#network_info">network info</a></td><td><a href="#security_info">security Info</a></td>
+					<td><a href="#boot_info">boot info</a></td><td><a href="#kernel_info">kernel info</a></td>
+				</tr>
+				<tr>
+					<td><a href="#filesystem_info">filesystem/journalling info</a></td><td><a href="#service_info">service info</a></td>
+					<td><a href="#installed_packages">installed packages</a></td><td></td>
+					<td></td><td></td>
+				</tr>
+			</table>
+			<hr />
+			<h3>host findings:</h3>
+			<table class="list" id="scoreauditor"><tr><td id="score"><table><tr><td>hardening index:</td>
+				<td class="dismal">65</td>			</tr></table></td><td><table><tr><td id="auditor">Auditor:</td><td>[Not Specified]</td></tr></table></td></tr></table>
+<h3 id="exceptions">exceptions!</h3>
+<div class="content_subsection">
+<div> There were exceptions found on this system.  This means that there is something drastically wrong with the system OR lynis doesn't quite know how to handle what it found.</div><br />
+<table border="1">
+<tr><td>PKGS-7410</td></tr>
+<tr><td>Could not find any kernel packages via package manager</td></tr>
+</table>
+</div>
+<h4>warnings (0):</h4>
+			<div class="content_subsection">
+				<table>
+					<tr><td>Test ID</td><td>Description</td><td>Details</td><td>Solution</td></tr>
+				</table>
+			</div>
+			<h4>suggestions (38):</h4>
+			<div class="content_subsection">
+				<table>
+					<tr><td>Test ID</td><td>Description</td><td>Details</td><td>Solution</td></tr>
+					<tr><td>ACCT-9622</td><td>Enable process accounting</td><td>-</td><td>-</td></tr>
+					<tr><td>ACCT-9626</td><td>Enable sysstat to collect accounting (no results)</td><td>-</td><td>-</td></tr>
+					<tr><td>ACCT-9628</td><td>Enable auditd to collect audit information</td><td>-</td><td>-</td></tr>
+					<tr><td>AUTH-9230</td><td>Configure password hashing rounds in /etc/login.defs</td><td>-</td><td>-</td></tr>
+					<tr><td>AUTH-9262</td><td>Install a PAM module for password strength testing like pam_cracklib or pam_passwdqc or libpam-passwdqc</td><td>-</td><td>-</td></tr>
+					<tr><td>AUTH-9282</td><td>When possible set expire dates for all password protected accounts</td><td>-</td><td>-</td></tr>
+					<tr><td>AUTH-9286</td><td>Configure maximum password age in /etc/login.defs</td><td>-</td><td>-</td></tr>
+					<tr><td>AUTH-9286</td><td>Configure minimum password age in /etc/login.defs</td><td>-</td><td>-</td></tr>
+					<tr><td>AUTH-9328</td><td>Default umask in /etc/login.defs could not be found and defaults usually to 022, which could be more strict like 027</td><td>-</td><td>-</td></tr>
+					<tr><td>BANN-7126</td><td>Add a legal banner to /etc/issue, to warn unauthorized users</td><td>-</td><td>-</td></tr>
+					<tr><td>BANN-7130</td><td>Add legal banner to /etc/issue.net, to warn unauthorized users</td><td>-</td><td>-</td></tr>
+					<tr><td>BOOT-5180</td><td>Determine runlevel and services at startup</td><td>-</td><td>-</td></tr>
+					<tr><td>BOOT-5264</td><td>Consider hardening system services</td><td>Run '/usr/bin/systemd-analyze security SERVICE' for each service</td><td>-</td></tr>
+					<tr><td>DEB-0280</td><td>Install libpam-tmpdir to set $TMP and $TMPDIR for PAM sessions</td><td>-</td><td>-</td></tr>
+					<tr><td>DEB-0810</td><td>Install apt-listbugs to display a list of critical bugs prior to each APT installation.</td><td>-</td><td>-</td></tr>
+					<tr><td>DEB-0811</td><td>Install apt-listchanges to display any significant changes prior to any upgrade via APT.</td><td>-</td><td>-</td></tr>
+					<tr><td>DEB-0831</td><td>Install needrestart, alternatively to debian-goodies, so that you can run needrestart after upgrades to determine which daemons are using old versions of libraries and need restarting.</td><td>-</td><td>-</td></tr>
+					<tr><td>DEB-0880</td><td>Install fail2ban to automatically ban hosts that commit multiple authentication errors.</td><td>-</td><td>-</td></tr>
+					<tr><td>FILE-6310</td><td>To decrease the impact of a full /home file system, place /home on a separate partition</td><td>-</td><td>-</td></tr>
+					<tr><td>FILE-6310</td><td>To decrease the impact of a full /var file system, place /var on a separate partition</td><td>-</td><td>-</td></tr>
+					<tr><td>FILE-7524</td><td>Consider restricting file permissions</td><td>See screen output or log file</td><td>text:Use chmod to change file permissions</td></tr>
+					<tr><td>FINT-4350</td><td>Install a file integrity tool to monitor changes to critical and sensitive files</td><td>-</td><td>-</td></tr>
+					<tr><td>HRDN-7230</td><td>Harden the system by installing at least one malware scanner, to perform periodic file system scans</td><td>-</td><td>Install a tool like rkhunter, chkrootkit, OSSEC, Wazuh</td></tr>
+					<tr><td>KRNL-5788</td><td>Determine why /vmlinuz or /boot/vmlinuz is missing on this Debian/Ubuntu system.</td><td>/vmlinuz or /boot/vmlinuz</td><td>-</td></tr>
+					<tr><td>KRNL-6000</td><td>One or more sysctl values differ from the scan profile and could be tweaked</td><td>&nbsp;</td><td>Change sysctl value or disable test (skip-test=KRNL-6000:<sysctl-key>)</td></tr>
+					<tr><td>LOGG-2154</td><td>Enable logging to an external logging host for archiving purposes and additional protection</td><td>-</td><td>-</td></tr>
+					<tr><td>LYNIS</td><td>This release is more than 4 months old. Check the website or GitHub to see if there is an update available.</td><td>-</td><td>-</td></tr>
+					<tr><td>NETW-3200</td><td>Determine if protocol 'dccp' is really needed on this system</td><td>-</td><td>-</td></tr>
+					<tr><td>NETW-3200</td><td>Determine if protocol 'rds' is really needed on this system</td><td>-</td><td>-</td></tr>
+					<tr><td>NETW-3200</td><td>Determine if protocol 'sctp' is really needed on this system</td><td>-</td><td>-</td></tr>
+					<tr><td>NETW-3200</td><td>Determine if protocol 'tipc' is really needed on this system</td><td>-</td><td>-</td></tr>
+					<tr><td>PKGS-7370</td><td>Install debsums utility for the verification of packages with known good database.</td><td>-</td><td>-</td></tr>
+					<tr><td>PKGS-7394</td><td>Install package apt-show-versions for patch management purposes</td><td>-</td><td>-</td></tr>
+					<tr><td>PKGS-7420</td><td>Consider using a tool to automatically apply upgrades</td><td>-</td><td>-</td></tr>
+					<tr><td>STRG-1846</td><td>Disable drivers like firewire storage when not used, to prevent unauthorized storage or data theft</td><td>-</td><td>-</td></tr>
+					<tr><td>TIME-3104</td><td>Use NTP daemon or NTP client to prevent time issues.</td><td>-</td><td>-</td></tr>
+					<tr><td>TOOL-5002</td><td>Determine if automation tools are present for system management</td><td>-</td><td>-</td></tr>
+					<tr><td>USB-1000</td><td>Disable drivers like USB storage when not used, to prevent unauthorized storage or data theft</td><td>-</td><td>-</td></tr>
+				</table>
+			<h4>manual checks:</h4>
+			<ul>
+					<li>Make sure an explicit deny all is the default policy for all unmatched traffic</li>
+					<li>Verify all traffic is filtered the right way between the different security zones</li>
+					<li>Verify if a list is available with all required services</li>
+					<li>Verify if there is a formal process for testing and applying firewall rules</li>
+			</ul><br />
+				</select><br />
+			</div>
+			<hr />
+<!-- 
+###############################
+### LYNIS INFO
+###############################
+-->
+			<h3><a id="lynis_info">lynis info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+					<td class="field_label">lynis version:</td><td>3.1.4</td>
+					<td class="field_label">lynis tests done:</td><td>244</td>
+					</tr>
+					<tr>
+					<td class="field_label">lynis update available:</td><td>false</td>
+
+
+
+
+
+
+<td class="field_label">license key:</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td colspan="2" class="field_label">report version:</td><td colspan="2">1.0</td>
+					</tr>
+					<tr>
+						<td class="field_label">test category:</td><td>all</td>
+						<td class="field_label">test group:</td><td>all</td>
+					</tr>
+					<tr>
+						<td class="field_label">number of plugins enabled:</td><td>1</td>
+						<td class="field_label">plugin directory:</td><td>/etc/lynis/plugins</td>
+					</tr>
+					<tr>
+						<td class="field_label">phase 1 plugins enabled:</td><td colspan="3">
+							<table id="lynis_plugins_table">
+								<tr><td>name:</td><td>debian</td><td>version:</td><td>1.0.1</td></tr>
+							</table>
+						</td>
+					</tr>
+					<tr>
+						<td class="field_label">report start time:</td><td>2025-09-22 12:51:34</td><td>report end time:</td><td>2025-09-22 12:52:43</td>
+					</tr>
+					<tr><td class="field_label">hostid:</td><td colspan="3">021e192980b74bdf07a402e9904adc343a680a67</td></tr>
+					<tr><td class="field_label">hostid:</td><td colspan="3"></td></tr>
+				</table>
+				<h5>Plugin-processes: discovered processes:</h5>
+			</div>
+			<hr />
+			<h3><a id="host_info">host info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+						<td class="field_label">hostname:</td><td>DESKTOP-L4CTMP4</td>
+						<td class="field_label">domainname:</td><td>localdomain</td>
+						<td class="field_label">resolv.conf domain:</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="field_label">os:</td><td>Linux</td>
+						<td class="field_label">os fullname:</td><td>Debian GNU/Linux 13 (trixie)</td>
+						<td class="field_label">os_version:</td><td>13</td>
+					</tr>
+					<tr>
+						<td class="field_label">GRSecurity:</td><td>false</td>
+						<td class="field_label">SELinux:</td><td>false</td>
+						<td class="field_label">memory:</td><td>7913532 kB</td>
+					</tr>
+					<tr>
+						<td class="field_label">linux version:</td><td>Debian</td>
+						<td class="field_label">pae enabled:</td><td>false</td>
+						<td class="field_label">nx enabled:</td><td>false</td>
+					</tr>
+					<tr>
+						<td class="field_label">Available shells:</td><td>/bin/sh<br />
+/usr/bin/sh<br />
+/bin/bash<br />
+/usr/bin/bash<br />
+/bin/rbash<br />
+/usr/bin/rbash<br />
+/usr/bin/dash</td>
+					<td class="field_label">locate db:</td><td>&nbsp;</td>
+					<td class="field_label">uptime (days):</td><td>0</td>
+					</tr>
+					<tr>
+						<td class="field_label">vm:</td><td>host</td>
+						<td class="field_label">vm_type:</td><td>&nbsp;</td>
+						<td class="field_label">uptime (secs):</td><td>644</td>
+					</tr>
+<tr><td class="field_label">is notebook/laptop:</td><td colspan="2">false</td><td class="field_label">is Docker container:</td><td colspan="2">false</td></tr>
+					<tr>
+						<td class="field_label">binary paths:</td><td colspan="2">/usr/bin,/usr/sbin,/usr/local/bin,/usr/local/sbin</td>
+						<td class="field_label">valid certificates:</td><td colspan="2">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="field_label">authorized default USB devices:</td><td colspan="2">&nbsp;</td>
+						<td class="field_label">expired certificates:</td><td colspan="2">&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="field_label">certificate count:</td><td colspan="2">0</td>
+						<td class="field_label">certificates:</td><td colspan="2">/etc/ssl/certs/ca-certificates.crt|0|cn:ACCVRAIZ1;notafter:Dec 31 09:37:37 2030 GMT;|</td>
+					</tr>
+					<tr>
+						<td class="field_label"></td><td colspan="2"></td>
+						<td class="field_label"></td><td colspan="2"></td>
+					</tr>
+				</table>
+				<h4>cron jobs:</h4>
+					<select size="10" name="lbCronJobs">
+						<option>/etc/cron.d/debsecan
+						<option>/etc/cron.d/e2scrub_all
+						<option>/etc/cron.daily/apt-compat
+						<option>/etc/cron.daily/dpkg
+						<option>/etc/cron.daily/exim4-base
+						<option>/etc/cron.daily/logrotate
+						<option>17	&nbsp;*	&nbsp;*	&nbsp;*	&nbsp;*	&nbsp;root	&nbsp;cd	&nbsp;/	&nbsp;&&	&nbsp;run-parts	&nbsp;--report	&nbsp;/etc/cron.hourly
+						<option>25	&nbsp;6	&nbsp;*	&nbsp;*	&nbsp;*	&nbsp;root	&nbsp;test	&nbsp;-x	&nbsp;/usr/sbin/anacron	&nbsp;||	&nbsp;{	&nbsp;cd	&nbsp;/	&nbsp;&&	&nbsp;run-parts	&nbsp;--report	&nbsp;/etc/cron.daily;	&nbsp;}
+						<option>47	&nbsp;6	&nbsp;*	&nbsp;*	&nbsp;7	&nbsp;root	&nbsp;test	&nbsp;-x	&nbsp;/usr/sbin/anacron	&nbsp;||	&nbsp;{	&nbsp;cd	&nbsp;/	&nbsp;&&	&nbsp;run-parts	&nbsp;--report	&nbsp;/etc/cron.weekly;	&nbsp;}
+						<option>52	&nbsp;6	&nbsp;1	&nbsp;*	&nbsp;*	&nbsp;root	&nbsp;test	&nbsp;-x	&nbsp;/usr/sbin/anacron	&nbsp;||	&nbsp;{	&nbsp;cd	&nbsp;/	&nbsp;&&	&nbsp;run-parts	&nbsp;--report	&nbsp;/etc/cron.monthly;	&nbsp;}
+					</select>
+
+				<h4>logging info:</h4>
+				<table>
+					<tr>
+						<td class="field_label">log rotation tool:</td><td>logrotate</td>
+						<td class="field_label">log rotation config found:</td><td>true</td>
+					</tr>
+<tr><td  class="field_label"colspan="2">syslog daemon detected:</td><td colspan="2">true</td></tr>
+					<tr>
+						<td class="field_label" colspan="2">syslog daemon(s):</td>
+						<td colspan="2">systemd-journal</td>
+					</tr>
+				</table>
+				<br />
+				<h4>log directories:</h4>
+					<select size="4" name="lbLogDirectories">
+						<option>/var/log
+						<option>/var/log/apt
+						<option>/var/log/exim4
+						<option>/var/log
+					</select>
+					<h4>open log files:</h4>
+				<h4>open empty log files:</h4>
+			</div>
+			<hr />
+			<h3><a id="network_info">network info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+						<td class="field_label">IPv6 Mode:</td><td>auto</td>
+						<td class="field_label">IPv6 Only:</td><td>false</td>
+					</tr>
+					<tr><td class="field_label" colspan="2">network interfaces:</td><td colspan="2">lo<br />
+eth0</td></tr>
+						<tr><td class="field_label" colspan="2">localhost mapped to:</td><td colspan="2">::1</td></tr>
+					<tr><td class="field_label" colspan="2">ipv4 addresses:</td><td colspan="2">127.0.0.1<br />
+10.255.255.254<br />
+172.21.174.239</td></tr>
+					<tr><td class="field_label" colspan="2">ipv6 addresses:</td><td colspan="2">::1<br />
+fe80::215:5dff:fee4:4c56</td></tr>
+					<tr><td class="field_label" colspan="2">Default Gateway</td><td colspan="2"></td></tr>
+					<tr>
+						<td class="field_label">MAC Address:</td><td>00:15:5d:e4:4c:56</td>
+						<td class="field_label">Name Cache Used:</td><td>false</td>
+					</tr>
+						<tr><td class="field_label" colspan="2">name servers:</td><td colspan="2">10.255.255.254</td></tr>
+					<tr>
+						<td class="field_label" colspan="2">resolv.conf search domain:</td>
+						<td colspan="2">eduroam.univ-ubs.fr</td>
+					</tr>
+				</table>
+				<h4>Open Ports:</h4>
+				<table>
+					<tr><td>IP Address</td><td>Port</td><td>Protocol</td><td>Daemon/Process</td><td>???</td></tr>
+				</table>
+			</div>
+			<hr />
+			<h3><a id="security_info">security info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+					<td class="field_label">Host Firewall Installed:</td><td>true</td>
+					<td class="field_label">Firewall Software:</td><td>&nbsp;</td>
+					<td class="field_label">Firewall Empty Ruleset:</td><td>true</td>
+					<td class="field_label">Firewall Active:</td><td>true</td>
+					</tr>
+					<tr>
+						<td class="field_label">Package Audit Tools Found:</td><td>true</td>
+						<td class="field_label">Package Audit Tool:</td><td>apt-get</td>
+						<td class="field_label">Vulnerable Packages Found:</td><td>0</td>
+						<td class="field_label">Package Manager:</td><td>dpkg</td>
+					</tr>
+					<tr>
+						<td class="field_label">Two-Factor Authentication Enabled:</td><td>false</td>
+						<td class="field_label">Two-Factor Authentication Required:</td><td>false</td>
+						<td class="field_label">LDAP PAM Module Enabled:</td><td>false</td>
+						<td class="field_label">LDAP Auth Enabled:</td><td>false</td>
+					</tr>
+					<tr>
+						<td class="field_label">Minimum Password Length:</td><td>0</td>
+						<td class="field_label">Maximum Password Days:</td><td>-1</td>
+						<td class="field_label">Minimum Password Days:</td><td>-1</td>
+						<td class="field_label">Maximum Password Retries:</td><td>0</td>
+					</tr>
+					<tr>
+						<td class="field_label">Password Complexity Score:</td><td>0</td>
+						<td class="field_label">PAM Cracklib Found:</td><td>false</td>
+						<td class="field_label">Password Strength Tested:</td><td>false</td>
+						<td class="field_label">PAM Password Quality:</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="field_label">File Integrity Tools Installed:</td><td>false</td>
+						<td class="field_label">File Integrity Tool:</td><td>NA</td>
+						<td class="field_label">Automation Tool Present:</td><td>false</td>
+						<td class="field_label">Automation Tool:</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="field_label">Malware Scanner Installed:</td><td>false</td>
+						<td class="field_label">Malware Scanner(s):</td><td>&nbsp;</td>
+						<td class="field_label">compiler installed:</td><td>false</td>
+						<td class="field_label">compilers:</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="field_label">IDS/IPS Tooling</td><td>&nbsp;</td>
+						<td class="field_label">Failed Logins Logged:</td><td>0</td>
+						<td class="field_label">fail2ban config file(s):</td><td>&nbsp;</td>
+						<td class="field_label">fail2ban enabled service(s):</td><td>&nbsp;</td>
+</tr>
+<tr><td class="field_label">AppArmor Enabled:</td><td>false</td>
+<td class="field_label">AppArmor Policy Loaded:</td><td>false</td>
+<td class="field_label">SELinux Status:</td><td>false</td>
+<td class="field_label">SELinux mode:</td><td>&nbsp;</td></tr>
+<tr><td class="field_label">Group Names Unique</td><td>true</td>
+<td class="field_label">Group IDs Unique</td><td>true</td>
+<td class="field_label"></td><td></td>
+<td class="field_label"></td><td></td></tr>
+				</table>
+				<table class="list">
+					<tr><td><h4>real users:</h4></td><td><h4>home directories:</h4></td></tr>
+					<tr><td>
+						<table class="list">
+							<tr><td>name</td><td>uid</td></tr>
+							<tr><td>root</td><td>0</td></tr>
+							<tr><td>bitroch</td><td>1000</td></tr>
+						</table></td><td><select size="10" name="lbHomeDirectories">
+							<option>/
+							<option>/bin
+							<option>/dev
+							<option>/home/bitroch
+							<option>/root
+							<option>/usr/games
+							<option>/usr/lib/dhcpcd
+							<option>/usr/sbin
+							<option>/var/backups
+							<option>/var/mail
+							<option>/var/spool/exim4
+					</select></td></tr>
+				</table>
+				<h4>PAM Modules:</h4><a id="pamModLink" href="javascript:toggle('pamModLink', 'pamModToggle');">&gt;&nbsp;show&nbsp;&lt;</a>
+				<div id="pamModToggle" style="display: none">
+<select id="pam_module[]" size="25">
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_access.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_canonicalize_user.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_debug.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_deny.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_echo.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_env.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_exec.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_faildelay.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_faillock.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_filter.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_ftp.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_group.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_issue.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_keyinit.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_limits.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_listfile.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_localuser.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_loginuid.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_mail.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_mkhomedir.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_motd.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_namespace.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_nologin.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_permit.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_pwhistory.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_rhosts.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_rootok.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_securetty.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_selinux.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_sepermit.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_setquota.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_shells.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_stress.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_succeed_if.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_systemd.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_systemd_loadkey.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_time.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_timestamp.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_tty_audit.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_umask.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_unix.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_userdb.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_usertype.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_warn.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_wheel.so
+						<option>/usr/lib/aarch64-linux-gnu/security/pam_xauth.so
+</select>
+					</table>
+				</div>
+			</div>
+			<hr />
+			<h3><a id="boot_info">boot info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+						<td class="field_label">UEFI booted:</td><td>true</td>
+						<td class="field_label">UEFI booted secure:</td><td>false</td>
+					</tr>
+					<tr>
+						<td class="field_label">default runlevel:</td><td>5</td>
+						<td class="field_label">boot service tool:</td><td>systemctl</td>
+					</tr>
+				</table>
+				<h4>services started at boot:</h4>
+						<select size="6">
+						<option>cron
+						<option>e2scrub_reap
+						<option>exim4
+						<option>getty@
+						<option>networking
+						<option>systemd-pstore
+					</select>
+			</div>
+			<hr />
+			<h3><a id="kernel_info">kernel info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+					<td class="field_label">kernel version:</td><td>#1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:31:42 UTC 2025</td>
+					<td class="field_label">full kernel version:</td><td>6.6.87.2-microsoft-standard-WSL2</td>
+					</tr>
+					<tr>
+					<td class="field_label">kernel release version:</td><td>6.6.87.2-microsoft-standard-WSL2</td>
+					<td class="field_label">kernel IO scheduler:</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+					<td class="field_label">linux kernel type:</td><td>modular</td>
+					<td class="field_label">number of kernels available:</td><td>&nbsp;</td>
+					</tr>
+				</table>
+				<h4>kernel modules loaded:</h4><a id="kernelModLink" href="javascript:toggle('kernelModLink', 'kernelModToggle');">&gt;&nbsp;show&nbsp;&lt;</a>
+				<div id="kernelModToggle" style="display: none">
+						<select size="25">
+							<option>aes_ce_blk
+							<option>aes_ce_cipher
+							<option>br_netfilter
+							<option>bridge
+							<option>crct10dif_ce
+							<option>dmi_sysfs
+							<option>drm
+							<option>efi_pstore
+							<option>gf128mul
+							<option>ghash_ce
+							<option>ip_tables
+							<option>llc
+							<option>sch_fq_codel
+							<option>sha1_ce
+							<option>sha256_arm64
+							<option>sha2_ce
+							<option>sha3_ce
+							<option>sha512_arm64
+							<option>sha512_ce
+							<option>sm3
+							<option>sm3_ce
+							<option>sm4
+							<option>sm4_ce_cipher
+							<option>stp
+							<option>tun
+						</select>
+				</div>
+			</div>
+			<hr />
+			<h3><a id="filesystem_info">filesystem/journalling info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+					<td class="field_label">oldest boot date:</td><td>&nbsp;</td>
+					<td class="field_label">journal errors:</td><td>false</td>
+					</tr>
+					<tr>
+					<td class="field_label">journal disk size:</td><td>&nbsp;</td>
+					<td class="field_label">last cordumps:</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td>filesystems:</td><td>/|ext4|<br />
+/mnt/wslg/distro|ext4|</td>
+					</tr>
+						<tr><td class="field_label">LVM volume group(s):</td><td>&nbsp;</td><td class="field_label">LVM volume(s)</td><td>&nbsp;</td></tr>
+					<tr>
+						<td class="field_label">journal boot log found:</td><td>false</td>
+						<td class="field_label"></td><td></td>
+					</tr>
+				</table>
+				<br />
+				<h4>journal metadata:</h4><a id="journalMetaDataLink" href="javascript:toggle('journalMetaDataLink', 'journalMetaDataToggle');">&gt;&nbsp;show&nbsp;&lt;</a>
+				<div id="journalMetaDataToggle" style="display:none">
+				</div>
+			</div>
+			<hr />
+			<h3><a id="service_info">service info:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr><td class="field_label">arpwatch running:</td><td>false</td></tr>
+					<tr><td class="field_label">audit_daemon running:</td><td>false</td></tr>
+					<tr><td class="field_label">dhcp_client running:</td><td>false</td></tr>
+					<tr><td class="field_label">linux_auditd running:</td><td>false</td></tr>
+					<tr><td class="field_label">mysql running:</td><td>false</td></tr>
+					<tr><td class="field_label">nginx running:</td><td>false</td></tr>
+					<tr><td class="field_label">ntp_daemon running:</td><td>false</td></tr>
+					<tr><td class="field_label">postgresql running:</td><td>false</td></tr>
+					<tr><td class="field_label">redis running:</td><td>false</td></tr>
+					<tr><td class="field_label">ssh_daemon running:</td><td>false</td></tr>
+				</table>
+				<h4>daemon info:</h4>
+					<table>
+						<tr><td class="field_label">pop3 daemon:</td><td>&nbsp;</td></tr>
+						<tr><td class="field_label">imap daemon:</td><td>&nbsp;</td></tr>
+						<tr><td class="field_label">smtp daemon:</td><td>exim</td></tr>
+						<tr><td class="field_label">printing daemon:</td><td>&nbsp;</td></tr>
+						<tr><td class="field_label">ntp daemon:</td><td>&nbsp;</td></tr>
+						<tr><td class="field_label">scheduler(s):</td><td>crond</td></tr>
+						<tr><td class="field_label">service manager:</td><td>systemd</td></tr>
+						<tr><td class="field_label">running service tool:</td><td>systemctl</td></tr>
+					</table>
+				<h4>running services:</h4>
+				<select size="10">
+					<option>"NA"
+					<option>console-getty
+					<option>cron
+					<option>dbus
+					<option>exim4
+					<option>getty@tty1
+					<option>systemd-journald
+					<option>systemd-logind
+					<option>systemd-udevd
+					<option>user@1000
+				</select>
+				<h5>ntp detail:</h5><a id="ntpDetailLink" href="javascript: toggle('ntpDetailLink','ntpDetailToggle');">&gt;&nbsp;show&nbsp;&lt;</a>
+				<div id="ntpDetailToggle" style="display: none">
+					<table>
+						<tr>
+							<td>ntp config found:</td><td>false</td>
+							<td>ntp config file:</td><td>&nbsp;</td>
+						</tr>
+						<tr>
+							<td>ntp version:</td><td>&nbsp;</td>
+							<td>unreliable peers:</td><td>&nbsp;</td>
+						</tr>
+						<tr><th colspan="4">NTP Config Type</th></tr>
+						<tr>
+							<td>startup:</td><td>false</td>
+							<td>daemon:</td><td>false</td>
+						</tr>
+						<tr>
+							<td>scheduled:</td><td>false</td>
+							<td>event based:</td><td>false</td>
+						</tr>
+					</table>
+				</div><!-- END ntpDetailToggle div -->
+				<br />
+				<h5>nginx detail</h5>
+				<table>
+					<tr>
+						<td class="field_label">main config file:</td><td>&nbsp;</td>
+					<td class="field_label">other config file(s):</td><td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td class="field_label">log file:</td><td>&nbsp;</td>
+						<td class="field_label"></td><td></td>
+					</tr>
+				</table>
+				<h5>nginx config options:</h5><a id="nginxConfigLink" href="javascript: toggle('nginxConfigLink', 'nginxConfigToggle');">&gt;&nbsp;show&nbsp;&lt;</a>
+					<div id="nginxConfigToggle" style="display:none;">
+					<ul>
+						<li>&nbsp;</li>
+					</ul>
+					</div><!-- END nginxConfigToggle div --><br />
+					<h5>SSL/TLS protocols enabled:</h5>
+					<a id="ssltlsProtoLink" href="javascript: toggle('ssltlsProtoLink', 'ssltlsProtoToggle');">&gt;&nbsp;show&nbsp;&lt;</a>
+					<div id="ssltlsProtoToggle" style="display:none;">
+						<ul>
+						<li>&nbsp;</li>
+					</ul>
+				</div><!-- END ssltlsProtoToggle div --><br />
+					<h5>apache details:</h5>
+					<a id="apacheDetailsLink" href="javascript:toggle('apacheDetailsLink','apacheDetailsToggle');">&gt; &nbsp; show &nbsp; &lt;</a>
+					<div id="apacheDetailsToggle" style="display:none;">
+						<table><tr><td>apache version:</td><td>&nbsp;</td></tr></table>
+						<h5>apache modules found:</h5>
+						<a id="apacheModulesLink" href="javascript:toggle('apacheModulesLink','apacheModulesToggle');">&gt; &nbsp; show &nbsp; &lt;</a>
+						<div id="apacheModulesToggle" style="display:none;">
+							<ul>
+							</ul>
+						</div><!-- END apacheModulesToggle div -->
+					</div><!-- END apacheDetailsToggle div -->
+				<h5>systemd detail:</h5><a id="systemdLink" href="javascript:toggle('systemdLink', 'systemdToggle');">&gt;&nbsp;show&nbsp;&lt;</a>
+				<div id="systemdToggle" style="display:none;">
+					<table>
+						<tr>
+						<td>systemd version:</td><td>&nbsp;</td>
+						<td>systemd status:</td><td>&nbsp;</td>
+						</tr>
+						<tr>
+						<td>systemd builtin components:</td><td colspan="3">&nbsp;</td>
+						</tr>
+					</table>
+					<h5>systemd unit files:</h5><a id="systemdUnitFileLink" href="javascript:toggle('systemdUnitFileLink','systemdUnitFileToggle');">&gt; &nbsp; show &nbsp; &lt;</a>
+					<div id="systemdUnitFileToggle" style="display:none;">
+						<table>
+							<tr><th>unit file</th><th>status</th><th></th><tr>
+						</table>
+					</div><!-- END systemdUnitFileToggle div -->
+					<h5>systemd unit not found:</h5><a id="systemdUnitNotFoundLink" href="javascript:toggle('systemdUnitNotFoundLink','systemdUnitNotFoundToggle');">&gt; &nbsp; show &nbsp; &lt;</a>
+					<div id="systemdUnitNotFoundToggle" style="display:none;">
+						<ul>
+						</ul>
+					</div><!-- END systemdUnitNotFoundToggle div -->
+					<h5>systemd service not found:</h5><a id="systemdServiceNotFoundLink" href="javascript:toggle('systemdServiceNotFoundLink','systemdServiceNotFoundToggle');">&gt; &nbsp; show &nbsp; &lt;</a>
+					<div id="systemdServiceNotFoundToggle" style="display:none;">
+						<ul>
+						</ul>
+					</div><!-- END systemdServiceNotFoundToggle div -->
+				</div><!-- END systemdToggle -->	
+			</div><!-- END subcontent div -->
+			<hr />
+			<h3><a id="installed_packages">Installed packages:</a></h3>
+			<div class="content_subsection">
+				<table>
+					<tr>
+						<td class="field_label">Number of packages installed:</td><td>254</td>
+						<td class="field_label">Number of binaries found:</td><td>640</td>
+					</tr>
+				</table>
+				<br />
+				<a id="pkgLink" href="javascript: toggle('pkgLink', 'pkgContent');">&gt;&nbsp;show&nbsp;&lt;</a>
+				<div id="pkgContent" style="display: none">
+					<select size="1">
+						<option>|adduser,3.152|apt,3.0.3|apt-utils,3.0.3|base-files,13.8+deb13u1|base-passwd,3.6.7|bash,5.2.37-2+b5|bsd-mailx,8.1.2-0.20220412cvs-1.1|bsdutils,1:2.41-5|ca-certificates,20250419|coreutils,9.7-3|cpio,2.15+dfsg-2|cron,3.0pl1-197|cron-daemon-common,3.0pl1-197|dash,0.5.12-12|dbus,1.16.2-2|dbus-bin,1.16.2-2|dbus-daemon,1.16.2-2|dbus-session-bus-common,1.16.2-2|dbus-system-bus-common,1.16.2-2|debconf,1.5.91|debconf-i18n,1.5.91|debian-archive-keyring,2025.1|debianutils,5.23.2|debsecan,0.4.20.1|dhcpcd-base,1:10.1.0-11|diffutils,1:3.10-4|distro-info-data,0.66|dmidecode,3.6-2|dpkg,1.22.21|e2fsprogs,1.47.2-3+b3|exim4-base,4.98.2-1|exim4-config,4.98.2-1|exim4-daemon-light,4.98.2-1|fdisk,2.41-5|findutils,4.10.0-3|fontconfig-config,2.15.0-2.3|fonts-dejavu-core,2.37-8|fonts-dejavu-mono,2.37-8|gcc-14-base:arm64,14.2.0-19|git,1:2.47.3-0+deb13u1|git-man,1:2.47.3-0+deb13u1|grep,3.11-4+b1|gzip,1.13-1|hostname,3.25|htmldoc,1.9.20-1|htmldoc-common,1.9.20-1|ifupdown,0.8.44|init,1.69~deb13u1|init-system-helpers,1.69~deb13u1|iproute2,6.15.0-1|iputils-ping,3:20240905-3|iso-codes,4.18.0-1|kmod,34.2-2|less,668-1|libacl1:arm64,2.3.2-2+b1|libapparmor1:arm64,4.1.0-1|libapt-pkg7.0:arm64,3.0.3|libarchive-zip-perl,1.68-1|libattr1:arm64,1:2.5.2-3|libaudit-common,1:4.0.2-2|libaudit1:arm64,1:4.0.2-2+b2|libavahi-client3:arm64,0.8-16|libavahi-common-data:arm64,0.8-16|libavahi-common3:arm64,0.8-16|libblkid1:arm64,2.41-5|libbpf1:arm64,1:1.5.0-3|libbrotli1:arm64,1.1.0-2+b7|libbsd0:arm64,0.12.2-2|libbz2-1.0:arm64,1.0.8-6|libc-bin,2.41-12|libc-l10n,2.41-12|libc6:arm64,2.41-12|libcap-ng0:arm64,0.8.5-4+b1|libcap2-bin,1:2.75-10+b1|libcap2:arm64,1:2.75-10+b1|libcbor0.10:arm64,0.10.2-2|libcom-err2:arm64,1.47.2-3+b3|libcommon-sense-perl:arm64,3.75-3+b5|libcrypt1:arm64,1:4.4.38-1|libcups2t64:arm64,2.4.10-3+deb13u1|libcurl3t64-gnutls:arm64,8.14.1-2|libdb5.3t64:arm64,5.3.28+dfsg2-9|libdbus-1-3:arm64,1.16.2-2|libdebconfclient0:arm64,0.280|libedit2:arm64,3.1-20250104-1|libelf1t64:arm64,0.192-4|liberror-perl,0.17030-1|libevent-2.1-7t64:arm64,2.1.12-stable-10+b1|libexpat1:arm64,2.7.1-2|libext2fs2t64:arm64,1.47.2-3+b3|libfdisk1:arm64,2.41-5|libffi8:arm64,3.4.8-2|libfido2-1:arm64,1.15.0-1+b1|libfile-fcntllock-perl,0.22-4+b4|libfltk-images1.3t64:arm64,1.3.11-2|libfltk1.3t64:arm64,1.3.11-2|libfontconfig1:arm64,2.15.0-2.3|libfreetype6:arm64,2.13.3+dfsg-1|libgcc-s1:arm64,14.2.0-19|libgdbm-compat4t64:arm64,1.24-2|libgdbm6t64:arm64,1.24-2|libgmp10:arm64,2:6.3.0+dfsg-3|libgnutls-dane0t64:arm64,3.8.9-3|libgnutls30t64:arm64,3.8.9-3|libgssapi-krb5-2:arm64,1.21.3-5|libhogweed6t64:arm64,3.10.1-1|libidn12:arm64,1.43-1|libidn2-0:arm64,2.3.8-2|libjansson4:arm64,2.14-2+b3|libjpeg62-turbo:arm64,1:2.1.5-4|libjson-perl,4.10000-1|libjson-xs-perl,4.040-1~deb13u1|libk5crypto3:arm64,1.21.3-5|libkeyutils1:arm64,1.6.3-6|libkmod2:arm64,34.2-2|libkrb5-3:arm64,1.21.3-5|libkrb5support0:arm64,1.21.3-5|liblastlog2-2:arm64,2.41-5|libldap-common,2.6.10+dfsg-1|libldap2:arm64,2.6.10+dfsg-1|liblocale-gettext-perl,1.07-7+b1|liblockfile-bin,1.17-2|liblockfile1:arm64,1.17-2|liblz4-1:arm64,1.10.0-4|liblzma5:arm64,5.8.1-1|libmd0:arm64,1.1.0-2+b1|libmnl0:arm64,1.0.5-3|libmount1:arm64,2.41-5|libncursesw6:arm64,6.5+20250216-2|libnettle8t64:arm64,3.10.1-1|libnewt0.52:arm64,0.52.25-1|libnftables1:arm64,1.1.3-1|libnftnl11:arm64,1.2.9-1|libnghttp2-14:arm64,1.64.0-1.1|libnghttp3-9:arm64,1.8.0-1|libngtcp2-16:arm64,1.11.0-1|libngtcp2-crypto-gnutls8:arm64,1.11.0-1|libnsl2:arm64,1.3.0-3+b3|libp11-kit0:arm64,0.25.5-3|libpam-modules-bin,1.7.0-5|libpam-modules:arm64,1.7.0-5|libpam-runtime,1.7.0-5|libpam-systemd:arm64,257.8-1~deb13u2|libpam0g:arm64,1.7.0-5|libpcre2-8-0:arm64,10.46-1~deb13u1|libperl5.40:arm64,5.40.1-6|libpng16-16t64:arm64,1.6.48-1|libpopt0:arm64,1.19+dfsg-2|libproc2-0:arm64,2:4.0.4-9|libpsl5t64:arm64,0.21.2-1.1+b1|libpython3-stdlib:arm64,3.13.5-1|libpython3.13-minimal:arm64,3.13.5-2|libpython3.13-stdlib:arm64,3.13.5-2|libreadline8t64:arm64,8.2-6|librtmp1:arm64,2.4+20151223.gitfa8646d.1-2+b5|libsasl2-2:arm64,2.1.28+dfsg1-9|libsasl2-modules-db:arm64,2.1.28+dfsg1-9|libsasl2-modules:arm64,2.1.28+dfsg1-9|libseccomp2:arm64,2.6.0-2|libselinux1:arm64,3.8.1-1|libsemanage-common,3.8.1-1|libsemanage2:arm64,3.8.1-1|libsepol2:arm64,3.8.1-1|libslang2:arm64,2.3.3-5+b2|libsmartcols1:arm64,2.41-5|libsqlite3-0:arm64,3.46.1-7|libss2:arm64,1.47.2-3+b3|libssh2-1t64:arm64,1.11.1-1|libssl3t64:arm64,3.5.1-1|libstdc++6:arm64,14.2.0-19|libsystemd-shared:arm64,257.8-1~deb13u2|libsystemd0:arm64,257.8-1~deb13u2|libtasn1-6:arm64,4.20.0-2|libtext-charwidth-perl:arm64,0.04-11+b4|libtext-iconv-perl:arm64,1.7-8+b4|libtext-wrapi18n-perl,0.06-10|libtinfo6:arm64,6.5+20250216-2|libtirpc-common,1.3.6+ds-1|libtirpc3t64:arm64,1.3.6+ds-1|libtypes-serialiser-perl,1.01-1|libudev1:arm64,257.8-1~deb13u2|libunbound8:arm64,1.22.0-2|libunistring5:arm64,1.3-2|libuuid1:arm64,2.41-5|libx11-6:arm64,2:1.8.12-1|libx11-data,2:1.8.12-1|libxau6:arm64,1:1.0.11-1|libxcb1:arm64,1.17.0-2+b1|libxcursor1:arm64,1:1.2.3-1|libxdmcp6:arm64,1:1.1.5-1|libxext6:arm64,2:1.3.4-1+b3|libxfixes3:arm64,1:6.0.0-2+b4|libxft2:arm64,2.3.6-1+b4|libxinerama1:arm64,2:1.1.4-3+b4|libxml-writer-perl,0.900-2|libxmuu1:arm64,2:1.1.3-3+b4|libxpm4:arm64,1:3.5.17-1+b3|libxrender1:arm64,1:0.9.12-1|libxtables12:arm64,1.8.11-2|libxxhash0:arm64,0.8.3-2|libzstd1:arm64,1.5.7+dfsg-1|linux-sysctl-defaults,4.12|locales,2.41-12|login,1:4.16.0-2+really2.41-5|login.defs,1:4.17.4-2|logrotate,3.22.0-1+b2|logsave,1.47.2-3+b3|lsb-release,12.1-1|lynis,3.1.4-1|make,4.4.1-2|mawk,1.3.4.20250131-1|media-types,13.0.0|menu,2.1.51|mount,2.41-5|nano,8.4-1|ncurses-base,6.5+20250216-2|ncurses-bin,6.5+20250216-2|netbase,6.5|nftables,1.1.3-1|openssh-client,1:10.0p1-7|openssl,3.5.1-1|openssl-provider-legacy,3.5.1-1|passwd,1:4.17.4-2|patch,2.8-2|perl,5.40.1-6|perl-base,5.40.1-6|perl-modules-5.40,5.40.1-6|procps,2:4.0.4-9|psmisc,23.7-2|publicsuffix,20250328.1952-0.1|python-apt-common,3.0.0|python3,3.13.5-1|python3-apt,3.0.0|python3-minimal,3.13.5-1|python3.13,3.13.5-2|python3.13-minimal,3.13.5-2|readline-common,8.2-6|sed,4.9-2+b1|sensible-utils,0.0.25|sqv,1.3.0-3|sudo,1.9.16p2-3|systemd,257.8-1~deb13u2|systemd-sysv,257.8-1~deb13u2|sysvinit-utils,3.14-4|tar,1.35+dfsg-3.1|tzdata,2025b-4+deb13u1|udev,257.8-1~deb13u2|util-linux,2.41-5|vim-common,2:9.1.1230-2|vim-tiny,2:9.1.1230-2|wget,1.25.0-2|whiptail,0.52.25-1|xauth,1:1.1.2-1.1|zlib1g:arm64,1:1.3.dfsg+really1.3.1-1+b1
+					</select>
+				</div>	<!-- #jsToggle -->
+			</div>	<!-- #subcontainer -->
+			<div id="footer">
+				<hr />
+				<p><a href="http://jigsaw.w3.org/css-validator/check/referer">
+					<img style="border:0;width:88px;height:31px;"
+						src="http://jigsaw.w3.org/css-validator/images/vcss"
+						alt="Valid CSS!" />
+				</a></p>
+			</div>	<!-- #footer -->
+		</div>	<!-- #container -->
+	</body>
+</html>
+

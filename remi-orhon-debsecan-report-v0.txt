@@ -1,0 +1,1104 @@
+CVE-2024-36350
+  A transient execution vulnerability in some AMD processors may allow a ...
+  installed: amd64-microcode 3.20250311.1~deb12u1
+             (built from amd64-microcode 3.20250311.1~deb12u1)
+
+CVE-2024-36357
+  A transient execution vulnerability in some AMD processors may allow a ...
+  installed: amd64-microcode 3.20250311.1~deb12u1
+             (built from amd64-microcode 3.20250311.1~deb12u1)
+
+CVE-2025-40777
+  If a `named` caching resolver is configured with `serve-stale-enable`  ...
+  installed: bind9-dnsutils 1:9.18.33-1~deb12u2
+             (built from bind9 1:9.18.33-1~deb12u2)
+  fixed in unstable: bind9 1:9.20.11-1 (source package)
+
+CVE-2025-40777
+  If a `named` caching resolver is configured with `serve-stale-enable`  ...
+  installed: bind9-host 1:9.18.33-1~deb12u2
+             (built from bind9 1:9.18.33-1~deb12u2)
+  fixed in unstable: bind9 1:9.20.11-1 (source package)
+
+CVE-2025-40777
+  If a `named` caching resolver is configured with `serve-stale-enable`  ...
+  installed: bind9-libs 1:9.18.33-1~deb12u2
+             (built from bind9 1:9.18.33-1~deb12u2)
+  fixed in unstable: bind9 1:9.20.11-1 (source package)
+
+CVE-2022-48174
+  There is a stack overflow vulnerability in ash.c:6030 in busybox befor ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+  fixed in unstable: busybox 1:1.37.0-1 (source package)
+  fixed on branch:   busybox 1:1.30.1-6+deb11u1 (source package)
+
+CVE-2023-39810
+  An issue in the CPIO command of Busybox v1.33.2 allows attackers to ex ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+
+CVE-2023-42363
+  A use-after-free vulnerability was discovered in xasprintf function in ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+  fixed in unstable: busybox 1:1.37.0-1 (source package)
+
+CVE-2023-42364
+  A use-after-free vulnerability in BusyBox v.1.36.1 allows attackers to ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+  fixed in unstable: busybox 1:1.37.0-1 (source package)
+  fixed on branch:   busybox 1:1.30.1-6+deb11u1 (source package)
+
+CVE-2023-42365
+  A use-after-free vulnerability was discovered in BusyBox v.1.36.1 via  ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+  fixed in unstable: busybox 1:1.37.0-1 (source package)
+  fixed on branch:   busybox 1:1.30.1-6+deb11u1 (source package)
+
+CVE-2023-42366
+  A heap-buffer-overflow was discovered in BusyBox v.1.36.1 in the next_ ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+
+CVE-2024-58251
+  In netstat in BusyBox through 1.37.0, local users can launch of networ ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+
+CVE-2025-46394
+  In tar in BusyBox through 1.37.0, a TAR archive can have filenames hid ...
+  installed: busybox 1:1.35.0-4+b5
+             (built from busybox 1:1.35.0-4)
+
+CVE-2016-2781 (low urgency)
+  chroot in GNU coreutils, when used with --userspec, allows local users ...
+  installed: coreutils 9.1-1
+             (built from coreutils 9.1-1)
+  fixed in unstable: coreutils 9.4-1 (source package)
+
+CVE-2025-6297
+  It was discovered that dpkg-deb does not properly sanitize directory p ...
+  installed: dpkg 1.21.22
+             (built from dpkg 1.21.22)
+  fixed in unstable: dpkg 1.22.21 (source package)
+
+CVE-2025-27613
+  Gitk is a Tcl/Tk based Git history browser. Starting with 1.7.0, when  ...
+  installed: git 1:2.39.5-0+deb12u2
+             (built from git 1:2.39.5-0+deb12u2)
+  fixed in unstable: git 1:2.50.1-0.1 (source package)
+  fixed on branch:   git 1:2.47.3-0+deb13u1 (source package)
+
+CVE-2025-46835
+  Git GUI allows you to use the Git source control management tools via  ...
+  installed: git 1:2.39.5-0+deb12u2
+             (built from git 1:2.39.5-0+deb12u2)
+  fixed in unstable: git 1:2.50.1-0.1 (source package)
+  fixed on branch:   git 1:2.47.3-0+deb13u1 (source package)
+
+CVE-2025-48384
+  Git is a fast, scalable, distributed revision control system with an u ...
+  installed: git 1:2.39.5-0+deb12u2
+             (built from git 1:2.39.5-0+deb12u2)
+  fixed in unstable: git 1:2.50.1-0.1 (source package)
+  fixed on branch:   git 1:2.47.3-0+deb13u1 (source package)
+
+CVE-2025-27613
+  Gitk is a Tcl/Tk based Git history browser. Starting with 1.7.0, when  ...
+  installed: git-man 1:2.39.5-0+deb12u2
+             (built from git 1:2.39.5-0+deb12u2)
+  fixed in unstable: git 1:2.50.1-0.1 (source package)
+  fixed on branch:   git 1:2.47.3-0+deb13u1 (source package)
+
+CVE-2025-46835
+  Git GUI allows you to use the Git source control management tools via  ...
+  installed: git-man 1:2.39.5-0+deb12u2
+             (built from git 1:2.39.5-0+deb12u2)
+  fixed in unstable: git 1:2.50.1-0.1 (source package)
+  fixed on branch:   git 1:2.47.3-0+deb13u1 (source package)
+
+CVE-2025-48384
+  Git is a fast, scalable, distributed revision control system with an u ...
+  installed: git-man 1:2.39.5-0+deb12u2
+             (built from git 1:2.39.5-0+deb12u2)
+  fixed in unstable: git 1:2.50.1-0.1 (source package)
+  fixed on branch:   git 1:2.47.3-0+deb13u1 (source package)
+
+CVE-2025-30258
+  In GnuPG before 2.5.5, if a user chooses to import a certificate with  ...
+  installed: gpgv 2.2.40-1.1+deb12u1
+             (built from gnupg2 2.2.40-1.1+deb12u1)
+  fixed in unstable: gnupg2 2.2.46-5 (source package)
+
+CVE-2024-45774
+  A flaw was found in grub2. A specially crafted JPEG file can cause the ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45775
+  A flaw was found in grub2 where the grub_extcmd_dispatcher() function  ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45776
+  When reading the language .mo file in grub_mofile_open(), grub2 fails  ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45777
+  A flaw was found in grub2. The calculation of the translation buffer w ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45778
+  A stack overflow flaw was found when reading a BFS file system. A craf ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45779
+  An integer overflow flaw was found in the BFS file system driver in gr ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45780
+  A flaw was found in grub2. When reading tar files, grub2 allocates an  ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45781
+  A flaw was found in grub2. When reading a symbolic link's name from a  ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45782
+  A flaw was found in the HFS filesystem. When reading an HFS volume's n ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45783
+  A flaw was found in grub2. When failing to mount an HFS+ grub, the hfs ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56737
+  GNU GRUB (aka GRUB2) through 2.12 has a heap-based buffer overflow in  ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56738
+  GNU GRUB (aka GRUB2) through 2.12 does not use a constant-time algorit ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2025-0622
+  A flaw was found in command/gpg. In some scenarios, hooks created by l ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0624
+  A flaw was found in grub2. During the network boot process, when tryin ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0677
+  A flaw was found in grub2. When performing a symlink lookup, the grub' ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0678
+  A flaw was found in grub2. When reading data from a squash4 filesystem ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0684
+  A flaw was found in grub2. When performing a symlink lookup from a rei ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0685
+  A flaw was found in grub2. When reading data from a jfs filesystem, gr ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0686
+  A flaw was found in grub2. When performing a symlink lookup from a rom ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0689
+  When reading data from disk, the grub's UDF filesystem module utilizes ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0690
+  The read command is used to read the keyboard input from the user, whi ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1118
+  A flaw was found in grub2. Grub's dump command is not blocked when gru ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1125
+  When reading data from a hfs filesystem, grub's hfs filesystem module  ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-4382
+  A flaw was found in systems utilizing LUKS-encrypted disks with GRUB c ...
+  installed: grub-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2024-45774
+  A flaw was found in grub2. A specially crafted JPEG file can cause the ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45775
+  A flaw was found in grub2 where the grub_extcmd_dispatcher() function  ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45776
+  When reading the language .mo file in grub_mofile_open(), grub2 fails  ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45777
+  A flaw was found in grub2. The calculation of the translation buffer w ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45778
+  A stack overflow flaw was found when reading a BFS file system. A craf ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45779
+  An integer overflow flaw was found in the BFS file system driver in gr ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45780
+  A flaw was found in grub2. When reading tar files, grub2 allocates an  ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45781
+  A flaw was found in grub2. When reading a symbolic link's name from a  ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45782
+  A flaw was found in the HFS filesystem. When reading an HFS volume's n ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45783
+  A flaw was found in grub2. When failing to mount an HFS+ grub, the hfs ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56737
+  GNU GRUB (aka GRUB2) through 2.12 has a heap-based buffer overflow in  ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56738
+  GNU GRUB (aka GRUB2) through 2.12 does not use a constant-time algorit ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2025-0622
+  A flaw was found in command/gpg. In some scenarios, hooks created by l ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0624
+  A flaw was found in grub2. During the network boot process, when tryin ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0677
+  A flaw was found in grub2. When performing a symlink lookup, the grub' ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0678
+  A flaw was found in grub2. When reading data from a squash4 filesystem ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0684
+  A flaw was found in grub2. When performing a symlink lookup from a rei ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0685
+  A flaw was found in grub2. When reading data from a jfs filesystem, gr ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0686
+  A flaw was found in grub2. When performing a symlink lookup from a rom ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0689
+  When reading data from disk, the grub's UDF filesystem module utilizes ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0690
+  The read command is used to read the keyboard input from the user, whi ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1118
+  A flaw was found in grub2. Grub's dump command is not blocked when gru ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1125
+  When reading data from a hfs filesystem, grub's hfs filesystem module  ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-4382
+  A flaw was found in systems utilizing LUKS-encrypted disks with GRUB c ...
+  installed: grub-pc 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2024-45774
+  A flaw was found in grub2. A specially crafted JPEG file can cause the ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45775
+  A flaw was found in grub2 where the grub_extcmd_dispatcher() function  ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45776
+  When reading the language .mo file in grub_mofile_open(), grub2 fails  ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45777
+  A flaw was found in grub2. The calculation of the translation buffer w ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45778
+  A stack overflow flaw was found when reading a BFS file system. A craf ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45779
+  An integer overflow flaw was found in the BFS file system driver in gr ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45780
+  A flaw was found in grub2. When reading tar files, grub2 allocates an  ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45781
+  A flaw was found in grub2. When reading a symbolic link's name from a  ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45782
+  A flaw was found in the HFS filesystem. When reading an HFS volume's n ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45783
+  A flaw was found in grub2. When failing to mount an HFS+ grub, the hfs ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56737
+  GNU GRUB (aka GRUB2) through 2.12 has a heap-based buffer overflow in  ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56738
+  GNU GRUB (aka GRUB2) through 2.12 does not use a constant-time algorit ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2025-0622
+  A flaw was found in command/gpg. In some scenarios, hooks created by l ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0624
+  A flaw was found in grub2. During the network boot process, when tryin ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0677
+  A flaw was found in grub2. When performing a symlink lookup, the grub' ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0678
+  A flaw was found in grub2. When reading data from a squash4 filesystem ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0684
+  A flaw was found in grub2. When performing a symlink lookup from a rei ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0685
+  A flaw was found in grub2. When reading data from a jfs filesystem, gr ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0686
+  A flaw was found in grub2. When performing a symlink lookup from a rom ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0689
+  When reading data from disk, the grub's UDF filesystem module utilizes ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0690
+  The read command is used to read the keyboard input from the user, whi ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1118
+  A flaw was found in grub2. Grub's dump command is not blocked when gru ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1125
+  When reading data from a hfs filesystem, grub's hfs filesystem module  ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-4382
+  A flaw was found in systems utilizing LUKS-encrypted disks with GRUB c ...
+  installed: grub-pc-bin 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2024-45774
+  A flaw was found in grub2. A specially crafted JPEG file can cause the ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45775
+  A flaw was found in grub2 where the grub_extcmd_dispatcher() function  ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45776
+  When reading the language .mo file in grub_mofile_open(), grub2 fails  ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45777
+  A flaw was found in grub2. The calculation of the translation buffer w ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45778
+  A stack overflow flaw was found when reading a BFS file system. A craf ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45779
+  An integer overflow flaw was found in the BFS file system driver in gr ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45780
+  A flaw was found in grub2. When reading tar files, grub2 allocates an  ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45781
+  A flaw was found in grub2. When reading a symbolic link's name from a  ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45782
+  A flaw was found in the HFS filesystem. When reading an HFS volume's n ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-45783
+  A flaw was found in grub2. When failing to mount an HFS+ grub, the hfs ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56737
+  GNU GRUB (aka GRUB2) through 2.12 has a heap-based buffer overflow in  ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2024-56738
+  GNU GRUB (aka GRUB2) through 2.12 does not use a constant-time algorit ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2025-0622
+  A flaw was found in command/gpg. In some scenarios, hooks created by l ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0624
+  A flaw was found in grub2. During the network boot process, when tryin ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0677
+  A flaw was found in grub2. When performing a symlink lookup, the grub' ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0678
+  A flaw was found in grub2. When reading data from a squash4 filesystem ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0684
+  A flaw was found in grub2. When performing a symlink lookup from a rei ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0685
+  A flaw was found in grub2. When reading data from a jfs filesystem, gr ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0686
+  A flaw was found in grub2. When performing a symlink lookup from a rom ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0689
+  When reading data from disk, the grub's UDF filesystem module utilizes ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-0690
+  The read command is used to read the keyboard input from the user, whi ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1118
+  A flaw was found in grub2. Grub's dump command is not blocked when gru ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-1125
+  When reading data from a hfs filesystem, grub's hfs filesystem module  ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+  fixed in unstable: grub2 2.12-6 (source package)
+
+CVE-2025-4382
+  A flaw was found in systems utilizing LUKS-encrypted disks with GRUB c ...
+  installed: grub2-common 2.06-13+deb12u1
+             (built from grub2 2.06-13+deb12u1)
+
+CVE-2024-45508
+  HTMLDOC before 1.9.19 has an out-of-bounds write in parse_paragraph in ...
+  installed: htmldoc 1.9.16-1
+             (built from htmldoc 1.9.16-1)
+  fixed in unstable: htmldoc 1.9.18-2 (source package)
+
+CVE-2024-46478
+  HTMLDOC v1.9.18 contains a buffer overflow in parse_pre function,ps-pd ...
+  installed: htmldoc 1.9.16-1
+             (built from htmldoc 1.9.16-1)
+  fixed in unstable: htmldoc 1.9.18-3 (source package)
+
+CVE-2024-45508
+  HTMLDOC before 1.9.19 has an out-of-bounds write in parse_paragraph in ...
+  installed: htmldoc-common 1.9.16-1
+             (built from htmldoc 1.9.16-1)
+  fixed in unstable: htmldoc 1.9.18-2 (source package)
+
+CVE-2024-46478
+  HTMLDOC v1.9.18 contains a buffer overflow in parse_pre function,ps-pd ...
+  installed: htmldoc-common 1.9.16-1
+             (built from htmldoc 1.9.16-1)
+  fixed in unstable: htmldoc 1.9.18-3 (source package)
+
+CVE-2025-9086
+  1. A cookie is set using the `secure` keyword for `https://target` 2.  ...
+  installed: libcurl3-gnutls 7.88.1-10+deb12u14
+             (built from curl 7.88.1-10+deb12u14)
+  fixed in unstable: curl 8.16.0~rc2-1 (source package)
+
+CVE-2025-59375
+  libexpat in Expat before 2.7.2 allows attackers to trigger large dynam ...
+  installed: libexpat1 2.5.0-1+deb12u2
+             (built from expat 2.5.0-1+deb12u2)
+  fixed in unstable: expat 2.7.2-1 (source package)
+
+CVE-2023-2953
+  A vulnerability was found in openldap. This security flaw causes a nul ...
+  installed: libldap-2.5-0 2.5.13+dfsg-5
+             (built from openldap 2.5.13+dfsg-5)
+  fixed in unstable: openldap 2.5.16+dfsg-1 (source package)
+  fixed on branch:   openldap 2.6.4+dfsg-1~exp1 (source package)
+
+CVE-2023-2953
+  A vulnerability was found in openldap. This security flaw causes a nul ...
+  installed: libldap-common 2.5.13+dfsg-5
+             (built from openldap 2.5.13+dfsg-5)
+  fixed in unstable: openldap 2.5.16+dfsg-1 (source package)
+  fixed on branch:   openldap 2.6.4+dfsg-1~exp1 (source package)
+
+CVE-2023-50495
+  NCurse v6.4-20230418 was discovered to contain a segmentation fault vi ...
+  installed: libncursesw6 6.4-4
+             (built from ncurses 6.4-4)
+  fixed in unstable: ncurses 6.4+20230625-1 (source package)
+
+CVE-2025-6141
+  A vulnerability has been found in GNU ncurses up to 6.5-20250322 and c ...
+  installed: libncursesw6 6.4-4
+             (built from ncurses 6.4-4)
+
+CVE-2024-10041
+  A vulnerability was found in PAM. The secret information is stored in  ...
+  installed: libpam-modules 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2024-22365
+  linux-pam (aka Linux PAM) before 1.6.0 allows attackers to cause a den ...
+  installed: libpam-modules 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.5.3-4 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.5.3-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-6020
+  A flaw was found in linux-pam. The module pam_namespace may use access ...
+  installed: libpam-modules 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-5 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-8941
+  A flaw was found in linux-pam. The pam_namespace module may improperly ...
+  installed: libpam-modules 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam undetermined (source package)
+
+CVE-2024-10041
+  A vulnerability was found in PAM. The secret information is stored in  ...
+  installed: libpam-modules-bin 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2024-22365
+  linux-pam (aka Linux PAM) before 1.6.0 allows attackers to cause a den ...
+  installed: libpam-modules-bin 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.5.3-4 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.5.3-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-6020
+  A flaw was found in linux-pam. The module pam_namespace may use access ...
+  installed: libpam-modules-bin 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-5 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-8941
+  A flaw was found in linux-pam. The pam_namespace module may improperly ...
+  installed: libpam-modules-bin 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam undetermined (source package)
+
+CVE-2024-10041
+  A vulnerability was found in PAM. The secret information is stored in  ...
+  installed: libpam-runtime 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2024-22365
+  linux-pam (aka Linux PAM) before 1.6.0 allows attackers to cause a den ...
+  installed: libpam-runtime 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.5.3-4 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.5.3-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-6020
+  A flaw was found in linux-pam. The module pam_namespace may use access ...
+  installed: libpam-runtime 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-5 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-8941
+  A flaw was found in linux-pam. The pam_namespace module may improperly ...
+  installed: libpam-runtime 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam undetermined (source package)
+
+CVE-2024-10041
+  A vulnerability was found in PAM. The secret information is stored in  ...
+  installed: libpam0g 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2024-22365
+  linux-pam (aka Linux PAM) before 1.6.0 allows attackers to cause a den ...
+  installed: libpam0g 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.5.3-4 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.5.3-2 (source package)
+  fixed on branch:   pam 1.7.0-1 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-6020
+  A flaw was found in linux-pam. The module pam_namespace may use access ...
+  installed: libpam0g 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam 1.7.0-5 (source package)
+  fixed on branch:   pam 1.4.0-9+deb11u2 (source package)
+  fixed on branch:   pam 1.7.0-4 (source package)
+
+CVE-2025-8941
+  A flaw was found in linux-pam. The pam_namespace module may improperly ...
+  installed: libpam0g 1.5.2-6+deb12u1
+             (built from pam 1.5.2-6+deb12u1)
+  fixed in unstable: pam undetermined (source package)
+
+CVE-2023-4016
+  Under some circumstances, this weakness allows a user who has access t ...
+  installed: libproc2-0 2:4.0.2-3
+             (built from procps 2:4.0.2-3)
+  fixed in unstable: procps 2:4.0.4-1 (source package)
+
+CVE-2025-4516
+  There is an issue in CPython when using `bytes.decode("unicode_escape" ...
+  installed: libpython3.11-minimal 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-6069
+  The html.parser.HTMLParser class had worse-case quadratic complexity w ...
+  installed: libpython3.11-minimal 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-8194
+  There is a defect in the CPython \u201ctarfile\u201d module affecting  ...
+  installed: libpython3.11-minimal 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-4516
+  There is an issue in CPython when using `bytes.decode("unicode_escape" ...
+  installed: libpython3.11-stdlib 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-6069
+  The html.parser.HTMLParser class had worse-case quadratic complexity w ...
+  installed: libpython3.11-stdlib 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-8194
+  There is a defect in the CPython \u201ctarfile\u201d module affecting  ...
+  installed: libpython3.11-stdlib 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-29088
+  In SQLite 3.49.0 before 3.49.1, certain argument values to sqlite3_db_ ...
+  installed: libsqlite3-0 3.40.1-2+deb12u2
+             (built from sqlite3 3.40.1-2+deb12u2)
+  fixed in unstable: sqlite3 3.46.1-4 (source package)
+
+CVE-2023-50495
+  NCurse v6.4-20230418 was discovered to contain a segmentation fault vi ...
+  installed: libtinfo6 6.4-4
+             (built from ncurses 6.4-4)
+  fixed in unstable: ncurses 6.4+20230625-1 (source package)
+
+CVE-2025-6141
+  A vulnerability has been found in GNU ncurses up to 6.5-20250322 and c ...
+  installed: libtinfo6 6.4-4
+             (built from ncurses 6.4-4)
+
+CVE-2025-9714
+  Uncontrolled recursion inXPath evaluationin libxml2 up to and includin ...
+  installed: libxml2 2.9.14+dfsg-1.3~deb12u4
+             (built from libxml2 2.9.14+dfsg-1.3~deb12u4)
+  fixed in unstable: libxml2 2.14.5+dfsg-0.1 (source package)
+
+CVE-2024-56433
+  shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a default /et ...
+  installed: login 1:4.13+dfsg1-1+deb12u1
+             (built from shadow 1:4.13+dfsg1-1+deb12u1)
+
+CVE-2023-50495
+  NCurse v6.4-20230418 was discovered to contain a segmentation fault vi ...
+  installed: ncurses-base 6.4-4
+             (built from ncurses 6.4-4)
+  fixed in unstable: ncurses 6.4+20230625-1 (source package)
+
+CVE-2025-6141
+  A vulnerability has been found in GNU ncurses up to 6.5-20250322 and c ...
+  installed: ncurses-base 6.4-4
+             (built from ncurses 6.4-4)
+
+CVE-2023-50495
+  NCurse v6.4-20230418 was discovered to contain a segmentation fault vi ...
+  installed: ncurses-bin 6.4-4
+             (built from ncurses 6.4-4)
+  fixed in unstable: ncurses 6.4+20230625-1 (source package)
+
+CVE-2025-6141
+  A vulnerability has been found in GNU ncurses up to 6.5-20250322 and c ...
+  installed: ncurses-bin 6.4-4
+             (built from ncurses 6.4-4)
+
+CVE-2023-50495
+  NCurse v6.4-20230418 was discovered to contain a segmentation fault vi ...
+  installed: ncurses-term 6.4-4
+             (built from ncurses 6.4-4)
+  fixed in unstable: ncurses 6.4+20230625-1 (source package)
+
+CVE-2025-6141
+  A vulnerability has been found in GNU ncurses up to 6.5-20250322 and c ...
+  installed: ncurses-term 6.4-4
+             (built from ncurses 6.4-4)
+
+CVE-2024-56433
+  shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a default /et ...
+  installed: passwd 1:4.13+dfsg1-1+deb12u1
+             (built from shadow 1:4.13+dfsg1-1+deb12u1)
+
+CVE-2023-4016
+  Under some circumstances, this weakness allows a user who has access t ...
+  installed: procps 2:4.0.2-3
+             (built from procps 2:4.0.2-3)
+  fixed in unstable: procps 2:4.0.4-1 (source package)
+
+CVE-2023-32681
+  Requests is a HTTP library. Since Requests 2.3.0, Requests has been le ...
+  installed: python3-requests 2.28.1+dfsg-1
+             (built from requests 2.28.1+dfsg-1)
+  fixed in unstable: requests 2.31.0+dfsg-1 (source package)
+  fixed on branch:   requests 2.21.0-1+deb10u1 (source package)
+
+CVE-2024-35195
+  Requests is a HTTP library. Prior to 2.32.0, when making requests thro ...
+  installed: python3-requests 2.28.1+dfsg-1
+             (built from requests 2.28.1+dfsg-1)
+  fixed in unstable: requests 2.32.3+dfsg-1 (source package)
+
+CVE-2024-47081
+  Requests is a HTTP library. Due to a URL parsing issue, Requests relea ...
+  installed: python3-requests 2.28.1+dfsg-1
+             (built from requests 2.28.1+dfsg-1)
+  fixed in unstable: requests 2.32.4+dfsg-1 (source package)
+
+CVE-2025-50181
+  urllib3 is a user-friendly HTTP client library for Python. Prior to 2. ...
+  installed: python3-urllib3 1.26.12-1+deb12u1
+             (built from python-urllib3 1.26.12-1+deb12u1)
+  fixed in unstable: python-urllib3 2.3.0-3 (source package)
+
+CVE-2025-50182
+  urllib3 is a user-friendly HTTP client library for Python. Starting in ...
+  installed: python3-urllib3 1.26.12-1+deb12u1
+             (built from python-urllib3 1.26.12-1+deb12u1)
+  fixed in unstable: python-urllib3 2.3.0-3 (source package)
+
+CVE-2025-4516
+  There is an issue in CPython when using `bytes.decode("unicode_escape" ...
+  installed: python3.11 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-6069
+  The html.parser.HTMLParser class had worse-case quadratic complexity w ...
+  installed: python3.11 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-8194
+  There is a defect in the CPython \u201ctarfile\u201d module affecting  ...
+  installed: python3.11 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-4516
+  There is an issue in CPython when using `bytes.decode("unicode_escape" ...
+  installed: python3.11-minimal 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-6069
+  The html.parser.HTMLParser class had worse-case quadratic complexity w ...
+  installed: python3.11-minimal 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2025-8194
+  There is a defect in the CPython \u201ctarfile\u201d module affecting  ...
+  installed: python3.11-minimal 3.11.2-6+deb12u6
+             (built from python3.11 3.11.2-6+deb12u6)
+
+CVE-2023-46316
+  In buc Traceroute 2.0.12 through 2.1.2 before 2.1.3, the wrapper scrip ...
+  installed: traceroute 1:2.1.2-1
+             (built from traceroute 1:2.1.2-1)
+  fixed in unstable: traceroute 1:2.1.3-1 (source package)
+
+CVE-2025-53905
+  Vim is an open source, command line text editor. Prior to version 9.1. ...
+  installed: vim-common 2:9.0.1378-2+deb12u2
+             (built from vim 2:9.0.1378-2+deb12u2)
+
+CVE-2025-53906
+  Vim is an open source, command line text editor. Prior to version 9.1. ...
+  installed: vim-common 2:9.0.1378-2+deb12u2
+             (built from vim 2:9.0.1378-2+deb12u2)
+
+CVE-2025-53905
+  Vim is an open source, command line text editor. Prior to version 9.1. ...
+  installed: vim-tiny 2:9.0.1378-2+deb12u2
+             (built from vim 2:9.0.1378-2+deb12u2)
+
+CVE-2025-53906
+  Vim is an open source, command line text editor. Prior to version 9.1. ...
+  installed: vim-tiny 2:9.0.1378-2+deb12u2
+             (built from vim 2:9.0.1378-2+deb12u2)
+
+CVE-2021-31879
+  GNU Wget through 1.21.1 does not omit the Authorization header upon a  ...
+  installed: wget 1.21.3-1+deb12u1
+             (built from wget 1.21.3-1+deb12u1)
+
+CVE-2024-10524
+  Applications that use Wget to access a remote resource using shorthand ...
+  installed: wget 1.21.3-1+deb12u1
+             (built from wget 1.21.3-1+deb12u1)
+  fixed in unstable: wget 1.25.0-1 (source package)
+
+CVE-2023-45853
+  MiniZip in zlib through 1.3 has an integer overflow and resultant heap ...
+  installed: zlib1g 1:1.2.13.dfsg-1
+             (built from zlib 1:1.2.13.dfsg-1)
+  fixed in unstable: zlib 1:1.3.dfsg-2 (source package)
+
