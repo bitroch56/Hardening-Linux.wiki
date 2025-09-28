@@ -2,7 +2,7 @@
 
 ## Boot and Kernel Hardening
 
-* **R01** - Choisir et configurer son matériel [Link to R01 file](./R01.md)
+* **R01** - Choisir et configurer son matériel [Link to R01 file](https://github.com/bitroch56/Hardening-Linux/wiki/R01)
 * **R02** - Configurer le BIOS UEFI [Link to R02 file](./R02.md)
 ...
 * **R17** - Paramétrer les options de compilation pour l'alloc... [Link to R17 file](./R17.md)
