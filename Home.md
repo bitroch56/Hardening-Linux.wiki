@@ -1,4 +1,4 @@
-# Linux Hardening Wiki - Table of Contents 🛡️
+﻿# Home - Linux Hardening Wiki - Table of Contents 🛡️
 
 ## Boot and Kernel Hardening
 
