@@ -2,7 +2,7 @@
 
 ## Boot and Kernel Hardening
 
-* **R01** - Choisir et configurer son matériel [Link to R01 file](R01%20-%20Choisir%20et%20configurer%20son%20mat%C3%A9riel%20276e9feb6d4780d39824f4a518189ab9.md)
+* **R01** - Choisir et configurer son matériel [Link to R01 file](R01%20-%20Choisir%20et%20configurer%20son%20mat%C3%A9riel.md)
 * **R02** - Configurer le BIOS UEFI [Link to R02 file](R02%20-%20Configurer%20le%20BIOS%20UEFI.md)
 ...
 * **R17** - Paramétrer les options de compilation pour l'alloc... [Link to R17 file](R17%20-%20Param%C3%A9trer%20les%20options%20de%20compilation%20pour%20l'allocateur%20de%20m%C3%A9moire.md)
