@@ -1,0 +1,98 @@
+﻿Indice,Nom,Niveau de durcissement,Person
+R30,Désactiver les comptes utilisateur inutilisés,Minimal,Hugo CHAV
+R31,Utiliser des mots de passe robustes,Minimal,Rémi Orhon
+R53,Éviter les fichiers ou répertoires sans utilisateur ou sans groupe connu,Minimal,Matthys Ménez
+R54,Activer le sticky bit sur les répertoires inscriptibles,Minimal,"Nath' "
+R56,Éviter l'usage d'exécutables avec les droits spéciaux setuid et setgid,Minimal,Rémi Orhon
+R58,N'installer que les paquets strictement nécessaires,Minimal,Hugo CHAV
+R59,Utiliser des dépôts de paquets de confiance,Minimal,Matthys Ménez
+R61,Effectuer des mises à jour régulières,Minimal,"Nath' "
+R62,Désactiver les services non nécessaires,Minimal,Matthys Ménez
+R68,Protéger les mots de passe stockés,Minimal,Rémi Orhon
+R80,Réduire la surface d'attaque des services réseau,Minimal,"Nath' "
+R02,Configurer le BIOS/UEFI,Intermédiaire,"Nath' "
+R03,Activer le démarrage sécurisé UEFI,Intermédiaire,Rémi Orhon
+R05,Configurer un mot de passe pour le chargeur de démarrage,Intermédiaire,Hugo CHAV
+R08,Paramétrer les options de configuration de la mémoire,Intermédiaire,"Nath' "
+R09,Paramétrer les options de configuration du noyau,Intermédiaire,Rémi Orhon
+R11,Activer et configurer le LSM Yama,Intermédiaire,Hugo CHAV
+R12,Paramétrer les options de configuration du réseau IPv4,Intermédiaire,Matthys Ménez
+R13,Désactiver le plan IPv6,Intermédiaire,"Nath' "
+R14,Paramétrer les options de configuration des systèmes de fichiers,Intermédiaire,Rémi Orhon
+R28,Partitionnement type,Intermédiaire,Hugo CHAV
+R32,Expirer les sessions utilisateur locales,Intermédiaire,Matthys Ménez
+R33,Assurer l'imputabilité des actions d'administration,Intermédiaire,"Nath' "
+R34,Désactiver les comptes de service,Intermédiaire,Rémi Orhon
+R35,Utiliser des comptes de service uniques et exclusifs,Intermédiaire,Hugo CHAV
+R39,Modifier les directives de configuration sudo,Intermédiaire,Matthys Ménez
+R40,"Utiliser des utilisateurs cibles non-privilégiés pour les
+commandes sudo",Intermédiaire,"Nath' "
+R42,Bannir les négations dans les spécifications sudo,Intermédiaire,Rémi Orhon
+R43,R43 - Préciser les arguments dans les spécifications sudo,Intermédiaire,Hugo CHAV
+R44,Éditer les fichiers de manière sécurisée avec sudo,Intermédiaire,Matthys Ménez
+R50,Restreindre les droits d'accès aux fichiers et aux répertoires sensibles,Intermédiaire,Matthys Ménez
+R52,Restreindre les accès aux sockets et aux pipes nommées,Intermédiaire,"Nath' "
+R55,Séparer les répertoires temporaires des utilisateurs,Intermédiaire,Rémi Orhon
+R60,Utiliser des dépôts de paquets durcis,Intermédiaire,Hugo CHAV
+R63,Désactiver les fonctionnalités des services non essentielles,Intermédiaire,Hugo CHAV
+R67,Sécuriser les authentifications distante par PAM,Intermédiaire,Matthys Ménez
+R69,Sécuriser les accès aux bases utilisateur distantes,Intermédiaire,Matthys Ménez
+R70,Séparer les comptes système et d'administrateur de l’annuaire,Intermédiaire,Hugo CHAV
+R74,Durcir le service de messagerie locale,Intermédiaire,Rémi Orhon
+R75,Configurer un alias de messagerie des comptes de service,Intermédiaire,"Nath' "
+R79,Durcir et surveiller les services exposés,Intermédiaire,Matthys Ménez
+R01,Choisir et configurer son matériel,Renforcé,"Nath' "
+R07,Activer l'IOMMU,Renforcé,Hugo CHAV
+R10,Désactiver le chargement des modules noyau,Renforcé,Matthys Ménez
+R36,Modifier la valeur par défaut de UMASK,Renforcé,"Nath' "
+R37,"Utiliser des fonctionnalités de contrôle d'accès obligatoire
+MAC",Renforcé,Rémi Orhon
+R38,Créer un groupe dédié à l'usage de sudo,Renforcé,Hugo CHAV
+R41,Limiter l'utilisation de commandes nécessitant la directive EXEC,Renforcé,Matthys Ménez
+R45,Activer les profils de sécurité AppArmor,Renforcé,Rémi Orhon
+R51,Changer les secrets et droits d'accès dès l'installation,Renforcé,"Nath' "
+R57,Éviter l'usage d'exécutables avec les droits spéciaux setuid root et setgid root,Renforcé,Rémi Orhon
+R64,Configurer les privilèges des services,Renforcé,Hugo CHAV
+R65,Cloisonner les services,Renforcé,Matthys Ménez
+R71,Mettre en place un système de journalisation,Renforcé,Matthys Ménez
+R72,Mettre en place des journaux d'activité de service dédiés,Renforcé,Hugo CHAV
+R73,Journaliser l'activité système avec auditd,Renforcé,Rémi Orhon
+R78,Cloisonner les services réseau,Renforcé,"Nath' "
+R04,Remplacer les clés préchargées,Élevé,"Nath' "
+R06,"Protéger les paramètres de ligne de commande du
+noyau et l'initramfs",Élevé,Rémi Orhon
+R15,"Paramétrer les options de compilation pour la gestion
+de la mémoire",Élevé,"Nath' "
+R16,"Paramétrer les options de compilation pour les structures
+de données du noyau",Élevé,Rémi Orhon
+R17,"Paramétrer les options de compilation pour l'allocateur
+mémoire",Élevé,Hugo CHAV
+R18,"Paramétrer les options de compilation pour la gestion
+des modules noyau",Élevé,Matthys Ménez
+R19,"Paramétrer les options de compilation pour les évènements
+anormaux",Élevé,"Nath' "
+R20,"Paramétrer les options de compilation pour les primitives
+de sécurité du noyau",Élevé,Rémi Orhon
+R21,"Paramétrer les options de compilation pour les
+plugins du compilateur",Élevé,Hugo CHAV
+R22,"Paramétrer les options de compilation pour la pile
+réseau",Élevé,Matthys Ménez
+R23,"Paramétrer les options de compilation pour divers
+comportements du noyau",Élevé,"Nath' "
+R24,"Paramétrer les options de compilation spécifiques
+aux architectures 32 bits",Élevé,Rémi Orhon
+R25,"Paramétrer les options de compilation spécifiques
+aux architectures x86_64 bits",Élevé,Hugo CHAV
+R26,"Paramétrer les options de compilation spécifiques
+aux architectures ARM",Élevé,Matthys Ménez
+R27,"Paramétrer les options de compilation spécifiques
+aux architectures ARM 64 bits",Élevé,"Nath' "
+R29,Restreindre les accès au dossier /boot,Élevé,Rémi Orhon
+R46,Activer SELinux avec la politique targeted,Élevé,Matthys Ménez
+R47,Confiner les utilisateurs interactifs non privilégiés,Élevé,Hugo CHAV
+R48,Paramétrer les variables SELinux,Élevé,Matthys Ménez
+R49,"Désinstaller les outils de débogage de politique
+SELinux",Élevé,Hugo CHAV
+R66,Durcir les composants de cloisonnement,Élevé,Hugo CHAV
+R76,Sceller et vérifier l'intégrité des fichiers,Élevé,Rémi Orhon
+R77,Protéger la base de données des scellés,Élevé,"Nath' "
