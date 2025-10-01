@@ -37,5 +37,5 @@ fs.protected_hardinks=1
 ```
 Appliqué les changements : 
 ```bash
-$ systemctl -p /etc/sysctl.conf
+$ sysctl -p /etc/sysctl.conf
 ```
