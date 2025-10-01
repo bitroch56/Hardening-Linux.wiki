@@ -1,7 +1,7 @@
 # Paramétrer les options de configuration du noyau
 
-Indice: R09
-Niveau de durcissement: Intermédiaire
+Indice: R09  
+Niveau de durcissement: Intermédiaire  
 Person: Rémi Orhon
 
 # Description
