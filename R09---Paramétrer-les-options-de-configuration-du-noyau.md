@@ -42,4 +42,6 @@ kernel.sysrq=0
 kernel.unprivileged_bpf_disabled=1
 # Arrête complètement le système en cas de comportement inattendu du noyau Linux
 kernel.panic_on_oops=1
+# (Optionnel) Interdire le chargement des modules
+kernel.modules_disabled=1
 ```
