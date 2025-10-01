@@ -12,3 +12,8 @@ fichiers de configuration du chargeur de démarrage.
 
 # Mise en place
 
+## Vérification du matériel : 
+
+dmesg | grep -e DMAR -e IOMMU
+
+
