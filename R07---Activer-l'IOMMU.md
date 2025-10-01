@@ -29,6 +29,7 @@ DMAR: IOMMU enabled (Intel)
 
 Alors il faudra appliquer la commande suivante : 
 ```bash
+sudo nano /etc/default/grub
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash intel_iommu=on iommu=force"
 ```
 
@@ -39,6 +40,12 @@ AMD-Vi: IOMMU enabled (AMD)
 
 Alors il faudra appliquer la commande suivante : 
 ```bash
+sudo nano /etc/default/grub
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash amd_iommu=on iommu=force"
 ```
+
+##
+Pour sauvegarder et appliquer les changements, il faut juste redémarrer le grub
+##
+
 
