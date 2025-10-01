@@ -14,6 +14,8 @@ fichiers de configuration du chargeur de démarrage.
 
 ## Vérification du matériel : 
 
+```bash
 dmesg | grep -e DMAR -e IOMMU
+```
 
 
