@@ -73,7 +73,7 @@
 | R68 | [Protéger les mots de passe stockés](https://github.com/bitroch56/Hardening-Linux/wiki/R68---Prot%C3%A9ger-les-mots-de-passe-stock%C3%A9s) | Minimal | Rémi Orhon |
 | R69 | [Sécuriser les accès aux bases utilisateur distantes](https://github.com/bitroch56/Hardening-Linux/wiki/R69---S%C3%A9curiser-les-acc%C3%A8s-aux-bases-utilisateur-distante) | Intermédiaire | Matthys Ménez |
 | R70 | [Séparer les comptes système et d'administrateur de l’annuaire](https://github.com/bitroch56/Hardening-Linux/wiki/R70---S%C3%A9parer-les-comptes-syst%C3%A8me-et-d&#39;administrateur-de) | Intermédiaire | Hugo CHAV |
-| R71 | [Mettre en place un système de journalisation](https://github.com/bitroch56/Hardening-Linux/wiki/R71---Mettre-en-place-un-syst%C3%A8me-de-journalisation) | Renforcé | Matthys Ménez |
+| R71 | [Mettre en place un système de journalisation](https://github.com/bitroch56/Hardening-Linux/wiki/R71---Mettre-en-place-un-syst%C3%A8me-de-journalisation) | Renforcé | Rémi Orhon |
 | R72 | [Mettre en place des journaux d'activité de service dédiés](https://github.com/bitroch56/Hardening-Linux/wiki/R72---Mettre-en-place-des-journaux-d&#39;activit%C3%A9-de-service) | Renforcé | Hugo CHAV |
 | R73 | [Journaliser l'activité système avec auditd](https://github.com/bitroch56/Hardening-Linux/wiki/R73---Journaliser-l&#39;activit%C3%A9-syst%C3%A8me-avec-auditd) | Renforcé | Rémi Orhon |
 | R74 | [Durcir le service de messagerie locale](https://github.com/bitroch56/Hardening-Linux/wiki/R74---Durcir-le-service-de-messagerie-locale) | Intermédiaire | Rémi Orhon |
