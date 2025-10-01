@@ -18,4 +18,27 @@ fichiers de configuration du chargeur de démarrage.
 dmesg | grep -e DMAR -e IOMMU
 ```
 
+## Le reste va dépendre du résultatl :
+
+Pour un résultat : 
+
+Si comme résultat vous avez : 
+```txt
+DMAR: IOMMU enabled (Intel)
+``` 
+
+Alors il faudra appliquer la commande suivante : 
+```bash
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash intel_iommu=on iommu=force"
+```
+
+Si vous avez le résultat suivant : 
+```txt
+AMD-Vi: IOMMU enabled (AMD)
+``` 
+
+Alors il faudra appliquer la commande suivante : 
+```bash
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash amd_iommu=on iommu=force"
+```
 
