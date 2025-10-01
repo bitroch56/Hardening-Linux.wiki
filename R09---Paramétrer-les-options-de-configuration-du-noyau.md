@@ -2,7 +2,7 @@
 
 Indice: R09  
 Niveau de durcissement: Intermédiaire  
-Person: Rémi Orhon
+Person: Rémi Orhon  
 Points Lynis: 1
 
 # Description
