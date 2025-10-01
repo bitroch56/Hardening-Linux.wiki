@@ -10,9 +10,15 @@ La liste ci-dessous présente les options de configuration du noyau recommandée
 
 # Mise en place
 
-L’ANSSI recommande la configuration suivante du fichier `/etc/.../sysctl.conf` :
-
+L’ANSSI recommande la configuration suivante du fichier `/etc/sysctl.conf` :
+Faire une sauvegarde du fichier par défaut : 
 ```bash
+$ mv /etc/sysctl.conf /etc/sysctl.conf.save
+```
+
+Ecrire la configuration recommandée : 
+```bash
+$ echo "" > /etc/sysctl.conf && nano /etc/sysctl.conf
 # Restreint l'accès au buffer dmesg (équivalent à
 # CONFIG_SECURITY_DMESG_RESTRICT=y)
 kernel.dmesg_restrict=1
