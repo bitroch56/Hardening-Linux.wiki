@@ -10,7 +10,6 @@ La liste ci-dessous présente les options de configuration du noyau recommandée
 
 # Mise en place
 
-L’ANSSI recommande la configuration suivante du fichier `/etc/sysctl.conf` :
 Faire une sauvegarde du fichier par défaut : 
 ```bash
 $ mv /etc/sysctl.conf /etc/sysctl.conf.save
