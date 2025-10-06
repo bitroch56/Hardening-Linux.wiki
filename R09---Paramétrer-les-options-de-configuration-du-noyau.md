@@ -26,16 +26,10 @@ Paramètre | Justification
 
 # Mise en place
 
-Faire une sauvegarde du fichier par défaut : 
-
-```bash
-mv /etc/sysctl.conf /etc/sysctl.conf.save
-```
-
 Ecrire la configuration recommandée : 
 
 ```bash
-echo "" > /etc/sysctl.conf && nano /etc/sysctl.conf
+nano /etc/sysctl.d/99-kernel.conf
 ```
 
 ```
@@ -55,5 +49,5 @@ kernel.modules_disabled=1
 Appliquer la configuration : 
 
 ```bash
-sysctl -p /etc/sysctl.conf
+sysctl -p /etc/sysctl.d/99-kernel.conf
 ```
