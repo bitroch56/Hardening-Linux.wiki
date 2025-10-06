@@ -12,31 +12,29 @@ La liste ci-dessous présente les options de configuration des systèmes de fich
 # Mise en place
 
 Ajouter les configurations recommandées au fichier `/etc/sysctl.conf` : 
+
 ```bash
 nano /etc/sysctl.conf
 ```
+
 ```
-# Désactive la création de coredump pour les exécutables setuid
-# Notez qu'il est possible de désactiver tous les coredumps avec la
-# configuration CONFIG_COREDUMP=n
 fs.suid_dumpable = 0
-# Disponible à partir de la version 4.19 du noyau Linux , permet d'interdire
-# l'ouverture des FIFOS et des fichiers "réguliers" qui ne sont pas la propriété
-# de l'utilisateur dans les dossiers sticky en écriture pour tout le monde.
 fs.protected_fifos=2
 fs.protected_regular=2
-# Restreint la création de liens symboliques à des fichiers dont l'utilisateur
-# est propriétaire. Cette option fait partie des mécanismes de prévention contre
-# les vulnérabilités de la famille Time of Check - Time of Use (Time of Check -
-# Time of Use)
 fs.protected_symlinks=1
-# Restreint la création de liens durs à des fichiers dont l'utilisateur est
-# propriétaire. Ce sysctl fait partie des mécanismes de prévention contre les
-# vulnérabilités Time of Check - Time of Use, mais aussi contre la possibilité de
-# conserver des accès à des fichiers obsolètes
 fs.protected_hardinks=1
 ```
-Appliqué les changements : 
+
+Paramètre | Justification
+-- | --
+`fs.suid_dumpable=0` | Empêche la génération de core dumps pour les exécutables setuid, afin d’éviter la fuite de données sensibles (mots de passe, clés, etc.) provenant de programmes exécutés avec des privilèges élevés.
+`fs.protected_fifos=2` | Interdit l’ouverture de fichiers FIFO dans les répertoires sticky (ex. /tmp) lorsqu’ils ne sont pas la propriété de l’utilisateur, empêchant les attaques d’interception de flux ou d’injection de données via des canaux nommés.
+`fs.protected_regular=2` | Bloque l’accès à des fichiers réguliers non détenus par l’utilisateur dans les répertoires sticky, pour éviter la lecture ou l’écriture non autorisée dans des fichiers partagés.
+`fs.protected_symlinks=1` | Empêche la création ou l’utilisation de liens symboliques pointant vers des fichiers appartenant à d’autres utilisateurs, limitant les attaques de type TOCTOU (Time Of Check – Time Of Use) et les escalades de privilèges via /tmp.
+`fs.protected_hardlinks=1` | Interdit la création de liens durs vers des fichiers appartenant à d’autres utilisateurs, réduisant les risques de réutilisation de fichiers supprimés ou d’accès non autorisé après changement de permissions.
+
+Appliquer les changements : 
+
 ```bash
 sysctl -p /etc/sysctl.conf
 ```
