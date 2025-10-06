@@ -29,7 +29,7 @@ Paramètre | Justification
 1. Ecrire la configuration recommandée dans un fichier de configuration dédié : 
 
 ```bash
-nano /etc/sysctl.d/99-kernel.conf
+nano /etc/sysctl.d/sysctl-kernel.conf
 ```
 
 ```
@@ -49,5 +49,5 @@ kernel.modules_disabled=1
 2. Appliquer la configuration : 
 
 ```bash
-sysctl -p /etc/sysctl.d/99-kernel.conf
+sysctl -p /etc/sysctl.d/sysctl-kernel.conf
 ```
