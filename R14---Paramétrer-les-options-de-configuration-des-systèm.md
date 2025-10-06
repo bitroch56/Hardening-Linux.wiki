@@ -20,10 +20,10 @@ Paramètre | Justification
 
 # Mise en place
 
-Ajouter les configurations recommandées au fichier `/etc/sysctl.conf` : 
+Ecrire les configurations suivantes dans le fichier `/etc/sysctl.d/99-file-system.conf` : 
 
 ```bash
-nano /etc/sysctl.conf
+nano /etc/sysctl.d/99-file-system.conf
 ```
 
 ```
@@ -37,5 +37,5 @@ fs.protected_hardinks=1
 Appliquer les changements : 
 
 ```bash
-sysctl -p /etc/sysctl.conf
+sysctl -p /etc/sysctl.d/99-file-system.conf
 ```
