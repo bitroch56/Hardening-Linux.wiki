@@ -39,7 +39,7 @@ kernel.modules_disabled=1
 
 Paramètre | Justification
 -- | --
-kernel.dmesg_restrict=1 | Empêche les utilisateurs non privilégiés d’accéder au buffer dmesg, qui peut contenir des informations sensibles sur le système, les modules et les adresses mémoire exploitables pour contourner des protections.
+`kernel.dmesg_restrict=1` | Empêche les utilisateurs non privilégiés d’accéder au buffer dmesg, qui peut contenir des informations sensibles sur le système, les modules et les adresses mémoire exploitables pour contourner des protections.
 kernel.kptr_restrict=2 | Cache les adresses du noyau dans /proc afin d’empêcher la fuite d’informations utilisées pour contourner l’ASLR ou développer des exploits ciblant le kernel.
 kernel.pid_max=65536 | Limite la taille de l’espace des PID pour réduire les risques de collisions et compliquer les attaques basées sur la prédiction de numéros de processus.
 kernel.perf_cpu_time_max_percent=1 | Réduit la charge et l’usage du sous-système perf, minimisant les possibilités d’exploitation via les compteurs de performance du processeur.
