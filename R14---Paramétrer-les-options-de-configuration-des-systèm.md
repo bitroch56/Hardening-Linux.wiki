@@ -2,7 +2,7 @@
 
 Indice: R14  
 Niveau de durcissement: Intermédiaire  
-Person: Rémi Orhon  
+Person: Rémi Orhon
 
 # Description
 
