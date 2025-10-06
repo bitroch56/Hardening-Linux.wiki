@@ -13,8 +13,9 @@ La liste ci-dessous présente les options de configuration des systèmes de fich
 
 Ajouter les configurations recommandées au fichier `/etc/sysctl.conf` : 
 ```bash
-$ nano /etc/sysctl.conf
-...
+nano /etc/sysctl.conf
+```
+```
 # Désactive la création de coredump pour les exécutables setuid
 # Notez qu'il est possible de désactiver tous les coredumps avec la
 # configuration CONFIG_COREDUMP=n
@@ -37,5 +38,5 @@ fs.protected_hardinks=1
 ```
 Appliqué les changements : 
 ```bash
-$ sysctl -p /etc/sysctl.conf
+sysctl -p /etc/sysctl.conf
 ```
