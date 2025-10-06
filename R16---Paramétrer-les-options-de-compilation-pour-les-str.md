@@ -1,8 +1,7 @@
-# Paramétrer les options de compilation pour les structures
-de données du noyau
+# Paramétrer les options de compilation pour les structures de données du noyau
 
-Indice: R16
-Niveau de durcissement: Élevé
+Indice: R16  
+Niveau de durcissement: Élevé  
 Person: Rémi Orhon
 
 # Description
