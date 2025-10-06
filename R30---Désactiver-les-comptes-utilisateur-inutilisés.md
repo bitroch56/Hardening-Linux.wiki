@@ -52,7 +52,7 @@ test:x:1000:1000:test,,,:/home/test:/bin/bash
 Debian-exim:x:101:104::/var/spool/exim4:/usr/sbin/nologin
 ```
 
-A part pour le compte “bitroch” (qui est le compte utilisateur principal de la VM), les différents comptes listés sont des comptes de “services”. Voici le détail de chacun de ces comptes et le verdict quand à leur conservation ou non :
+A part pour le compte “test” (qui est le compte utilisateur principal de la VM), les différents comptes listés sont des comptes de “services”. Voici le détail de chacun de ces comptes et le verdict quand à leur conservation ou non :
 
 | **Compte** | **Rôle** | **A conserver** |
 | --- | --- | --- |
