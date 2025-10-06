@@ -26,7 +26,7 @@ Paramètre | Justification
 
 # Contrôle Lynis
 
-Le contrôle Lynis associé fait partie de la catégorie "Kernel" : [KRNL-6000](https://cisofy.com/lynis/controls/KRNL-6000/)
+Le contrôle Lynis associé fait partie de la catégorie "Kernel" : [KRNL-6000 - Kernel sysctl values](https://cisofy.com/lynis/controls/KRNL-6000/)
 
 
 # Mise en place
