@@ -13,7 +13,7 @@ Cette règlementation permet de limiter les droits d'écritures (w), de lecture 
 
 # Exemple de mise en place
 
-- Création d'un nouveau dossier "ACL"
+- Création d'un nouveau dossier "acl" par exemple.
 - Vérification des acl : 
 <img width="399" height="139" alt="image" src="https://github.com/user-attachments/assets/cee203e0-14ea-4ac7-a972-c453481ccf1b" />
 
