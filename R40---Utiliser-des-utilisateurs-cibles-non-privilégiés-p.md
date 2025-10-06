@@ -11,4 +11,4 @@ non privilégiés (c’est-à-dire non root).
 Voici une liste des principes détaillés :
 - Principe du moindre privilège : plutôt que d’accorder l’accès root total, on donne juste les droits nécessaires en faisant exécuter une commande par un compte avec peu de privilèges.
 - Réduction de la surface d’élévation : si la commande lancée a une faille, un compte non-privilégié est moins dangereux qu’un shell root.
-- Imputabilité & contrôle : plus simple d’auditer/contrôler ce que chaque administrateur fait quand on limite les commandes et le compte cible.
+- Imputabilité et contrôle : plus simple d’auditer/contrôler ce que chaque administrateur fait quand on limite les commandes et le compte cible.
