@@ -3,7 +3,7 @@
 Indice: R14  
 Niveau de durcissement: Intermédiaire  
 Person: Rémi Orhon  
-Points Lynis: 
+Points Lynis: 1
 
 # Description
 
