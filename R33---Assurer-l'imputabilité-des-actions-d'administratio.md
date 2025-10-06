@@ -60,7 +60,26 @@ sudo chown root:root /var/log/sudo*
 ```
 
 3. Journaliser la création de processus avec auditd
+Pour une traçabilité encore plus fine, on peut utiliser auditd, le démon d’audit Linux.
 
+Installez les paquets (si nécessaire) : `sudo apt install auditd audispd-plugins`
+Activez et lancez le service : 
+```
+sudo systemctl enable auditd
+sudo systemctl start auditd
+```
+
+Modifiez le fichier `/etc/audit/rules.d/audit.rules`: 
+```
+-a exit,always -F arch=b64 -S execve,execveat
+-a exit,always -F arch=b32 -S execve,execveat
+```
+
+Puis on recharge la configuration : 
+```
+sudo augenrules --load
+sudo systemctl restart auditd
+```
 
 Sources : https://www.linuxtricks.fr/wiki/sudo-utiliser-et-parametrer-sudoers
 https://cyber.gouv.fr/sites/default/files/document/fr_np_linux_configuration-v2.0.pdf
