@@ -24,6 +24,11 @@ Paramètre | Justification
 `kernel.panic_on_oops=1` | Force un arrêt ou redémarrage du système en cas d’erreur critique du noyau (oops), afin d’éviter qu’un système dans un état instable ne soit exploité davantage.
 `kernel.modules_disabled=1` | Interdit le chargement de nouveaux modules après le démarrage, bloquant toute tentative d’injection de module malveillant pour obtenir un accès privilégié au noyau.
 
+# Contrôle Lynis
+
+Le contrôle Lynis associé fait partie de la catégorie "Kernel" : [KRNL-6000](https://cisofy.com/lynis/controls/KRNL-6000/)
+
+
 # Mise en place
 
 1. Ecrire la configuration recommandée dans un fichier de configuration dédié : 
