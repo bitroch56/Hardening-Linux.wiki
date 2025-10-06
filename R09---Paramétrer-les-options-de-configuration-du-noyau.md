@@ -14,7 +14,7 @@ La liste ci-dessous présente les options de configuration du noyau recommandée
 Faire une sauvegarde du fichier par défaut : 
 
 ```bash
-$ mv /etc/sysctl.conf /etc/sysctl.conf.save
+mv /etc/sysctl.conf /etc/sysctl.conf.save
 ```
 
 Ecrire la configuration recommandée : 
