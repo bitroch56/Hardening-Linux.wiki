@@ -20,7 +20,10 @@ $ mv /etc/sysctl.conf /etc/sysctl.conf.save
 Ecrire la configuration recommandée : 
 
 ```bash
-$ echo "" > /etc/sysctl.conf && nano /etc/sysctl.conf
+echo "" > /etc/sysctl.conf && nano /etc/sysctl.conf
+```
+
+```
 # Restreint l'accès au buffer dmesg (équivalent à
 # CONFIG_SECURITY_DMESG_RESTRICT=y)
 kernel.dmesg_restrict=1
@@ -52,5 +55,5 @@ kernel.modules_disabled=1
 Appliquer la configuration : 
 
 ```bash
-$ sysctl -p /etc/sysctl.conf
+sysctl -p /etc/sysctl.conf
 ```
