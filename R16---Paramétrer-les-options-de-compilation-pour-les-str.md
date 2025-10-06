@@ -7,3 +7,6 @@ Person: Rémi Orhon
 # Description
 
 La liste ci-dessous présente les options de compilation du noyau recommandées pour protéger les structures de données du noyau.
+
+# Mise en place
+
