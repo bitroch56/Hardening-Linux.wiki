@@ -18,6 +18,10 @@ Paramètre | Justification
 `fs.protected_symlinks=1` | Empêche la création ou l’utilisation de liens symboliques pointant vers des fichiers appartenant à d’autres utilisateurs, limitant les attaques de type TOCTOU (Time Of Check – Time Of Use) et les escalades de privilèges via /tmp.
 `fs.protected_hardlinks=1` | Interdit la création de liens durs vers des fichiers appartenant à d’autres utilisateurs, réduisant les risques de réutilisation de fichiers supprimés ou d’accès non autorisé après changement de permissions.
 
+# Contrôle Lynis associé
+
+Le contrôle Lynis associé fait partie de la catégorie "Kernel" : [KRNL-6000 - Kernel sysctl values](https://cisofy.com/lynis/controls/KRNL-6000/)
+
 # Mise en place
 
 1. Ecrire la configuration recommandée dans un fichier de configuration dédié : 
