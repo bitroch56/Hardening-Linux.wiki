@@ -23,7 +23,7 @@ Paramètre | Justification
 1. Ecrire la configuration recommandée dans un fichier de configuration dédié : 
 
 ```bash
-nano /etc/sysctl.d/99-file-system.conf
+nano /etc/sysctl.d/sysctl-filesystem.conf
 ```
 
 ```
@@ -37,5 +37,5 @@ fs.protected_hardlinks=1
 2. Appliquer les changements : 
 
 ```bash
-sysctl -p /etc/sysctl.d/99-file-system.conf
+sysctl -p /etc/sysctl.d/sysctl-filesystem.conf
 ```
