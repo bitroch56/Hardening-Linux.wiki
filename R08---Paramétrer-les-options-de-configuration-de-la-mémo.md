@@ -27,3 +27,5 @@ Voici les options que nous avons décidé de mettre en place :
 
 Voici celles que nous n'avons pas configuré :
 - l1tf=full,force : il est utile uniquement pour les hyperviseurs qui exécutent des VM non fiables. Effet secondaire : désactive SMT (HyperThreading), ce qui peut plomber les perfs d’un serveur.
+
+Source : https://cyber.gouv.fr/sites/default/files/document/fr_np_linux_configuration-v2.0.pdf
