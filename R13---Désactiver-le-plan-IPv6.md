@@ -17,6 +17,7 @@ Modifier le fichier `/etc/default/grub` :
 ````
 GRUB_CMDLINE_LINUX_DEFAULT="quiet ipv6.disable=1"
 ```
+
 Puis : `sudo update-grub`
 2. Désactivation via sysctl
 Même si la désactivation via GRUB est suffisante, on ajoute ces paramètres pour forcer la désactivation au niveau réseau, même si le module IPv6 est chargé dynamiquement (cas rare).
@@ -27,6 +28,7 @@ net.ipv6.conf.all.disable_ipv6 = 1
 net.ipv6.conf.default.disable_ipv6 = 1
 net.ipv6.conf.lo.disable_ipv6 = 1
 ```
+
 Puis `sudo sysctl --system`
 
 Source : https://www.numetopia.fr/comment-desactiver-ipv6-sur-ubuntu-ou-linux-mint/
