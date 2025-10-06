@@ -22,10 +22,9 @@ Pour vérifier cela, il faut effectuer la commande suivante, listant les différ
 cat /etc/passwd
 ```
 
-Cela, sur la VM de Matthys rend ce résultat :
+Voici le résultat sur la VM d'Hugo :
 
 ```
-bitroch@DESKTOP-L4CTMP4:/$ cat /etc/passwd
 root:x:0:0:root:/root:/bin/bash
 daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
 bin:x:2:2:bin:/bin:/usr/sbin/nologin
@@ -46,9 +45,11 @@ _apt:x:42:65534::/nonexistent:/usr/sbin/nologin
 nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
 systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
 dhcpcd:x:100:65534:DHCP Client Daemon:/usr/lib/dhcpcd:/bin/false
-messagebus:x:996:996:System Message Bus:/nonexistent:/usr/sbin/nologin
-bitroch:x:1000:1000::/home/bitroch:/bin/bash
-Debian-exim:x:101:102::/var/spool/exim4:/usr/sbin/nologin
+systemd-timesync:x:991:991:systemd Time Synchronization:/:/usr/sbin/nologin
+messagebus:x:990:990:System Message Bus:/nonexistent:/usr/sbin/nologin
+sshd:x:989:65534:sshd user:/run/sshd:/usr/sbin/nologin
+test:x:1000:1000:test,,,:/home/test:/bin/bash
+Debian-exim:x:101:104::/var/spool/exim4:/usr/sbin/nologin
 ```
 
 A part pour le compte “bitroch” (qui est le compte utilisateur principal de la VM), les différents comptes listés sont des comptes de “services”. Voici le détail de chacun de ces comptes et le verdict quand à leur conservation ou non :
