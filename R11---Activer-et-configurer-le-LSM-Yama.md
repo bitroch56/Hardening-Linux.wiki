@@ -33,7 +33,7 @@ On peut changer la valeur de la configuration soit de façon permanente, soit de
 
 
 
--Façon temporaire : 
+- Façon temporaire : 
 
 
 
