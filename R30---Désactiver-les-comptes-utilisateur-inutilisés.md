@@ -100,4 +100,4 @@ On peut vérifier les comptes verrouillés avec la commande suivante (! signifia
 sudo grep '!' /etc/shadow
 ```
 
-![image.png](image%208.png)
+<img width="487" height="270" alt="image" src="https://github.com/user-attachments/assets/4b7169ad-60de-4b7e-8dba-2c2e09bd3fc1" />
