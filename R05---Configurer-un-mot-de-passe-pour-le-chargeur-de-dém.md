@@ -16,19 +16,13 @@ Sur nos VMs, nous avons la possibilité d’ajouter un mot de passe au GRUB.
 ```bash
 sudo apt install grub-common
 sudo grub-mkpasswd-pbkdf2 # générer mot de passe chiffré
-nano /etc/grub.d/40_custom # éditer /etc/grub.d/40_custom
-	set superusers="admin" # liste des users autorisés à accéder au GRUB
-	password_pbkdf2 admin <HASH> # hash du mdp généré juste avant
-sudo update-grub
-```
-
-```bash
-grub-mkpasswd-pbkdf2
-...
 Entrez le mot de passe : 
 Entrez de nouveau le mot de passe : 
 Le hachage PBKDF2 du mot de passe est grub.pbkdf2.sha512.10000.<hex>.<hex>
-...
+nano /etc/grub.d/40_custom 
+	set superusers="admin" # liste des users autorisés à accéder au GRUB
+	password_pbkdf2 admin <HASH> # hash du mdp généré juste avant
+sudo update-grub
 ```
 
 OU
