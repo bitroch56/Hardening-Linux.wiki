@@ -30,11 +30,16 @@ On peut changer la valeur de la configuration soit de façon permanente, soit de
 
 
 - Façon permanente : 
+Créer un fichier dans lequel on affecte la valeur de la configuration au kernel : 
+
+```bash
+echo "kernel.yama.ptrace_scope=2" | sudo tee /etc/sysctl.d/10-yama.conf
+```
 
 
 
 - Façon temporaire : 
-
+sudo sysctl -w kernel.yama.ptrace_scope=1
 
 
 
