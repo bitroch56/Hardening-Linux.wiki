@@ -29,4 +29,4 @@ net.ipv6.conf.lo.disable_ipv6 = 1
 ```
 Puis `sudo sysctl --system`
 
-3. 
+Source : https://www.numetopia.fr/comment-desactiver-ipv6-sur-ubuntu-ou-linux-mint/
