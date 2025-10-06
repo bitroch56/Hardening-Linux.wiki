@@ -20,7 +20,7 @@ Paramètre | Justification
 
 # Mise en place
 
-Ecrire les configurations suivantes dans le fichier `/etc/sysctl.d/99-file-system.conf` : 
+1. Ecrire la configuration recommandée dans un fichier de configuration dédié : 
 
 ```bash
 nano /etc/sysctl.d/99-file-system.conf
@@ -34,7 +34,7 @@ fs.protected_symlinks=1
 fs.protected_hardinks=1
 ```
 
-Appliquer les changements : 
+2. Appliquer les changements : 
 
 ```bash
 sysctl -p /etc/sysctl.d/99-file-system.conf
