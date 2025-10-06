@@ -26,7 +26,7 @@ Paramètre | Justification
 
 # Mise en place
 
-Ecrire la configuration recommandée : 
+Ecrire la configuration recommandée dans un fichier de configuration dédié : 
 
 ```bash
 nano /etc/sysctl.d/99-kernel.conf
