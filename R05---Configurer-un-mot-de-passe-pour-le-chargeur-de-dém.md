@@ -14,6 +14,7 @@ Quand le chargeur de démarrage n’offre pas la possibilité de lui adjoindre u
 Sur nos VMs, nous avons la possibilité d’ajouter un mot de passe au GRUB.
 
 ```bash
+sudo apt install grub-common
 sudo grub-mkpasswd-pbkdf2 # générer mot de passe chiffré
 nano /etc/grub.d/40_custom # éditer /etc/grub.d/40_custom
 	set superusers="admin" # liste des users autorisés à accéder au GRUB
