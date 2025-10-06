@@ -39,8 +39,9 @@ echo "kernel.yama.ptrace_scope=2" | sudo tee /etc/sysctl.d/10-yama.conf
 
 
 - Façon temporaire : 
+```bash
 sudo sysctl -w kernel.yama.ptrace_scope=1
-
+```
 
 
 
