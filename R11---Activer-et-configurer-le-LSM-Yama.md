@@ -47,7 +47,8 @@ sudo sysctl -w kernel.yama.ptrace_scope=2
 
 
 On peut vérifier la valeur à l'aide de la commande suivante : 
-<img width="590" height="40" alt="image" src="https://github.com/user-attachments/assets/eb566c68-abfd-484e-88aa-449d03bb789a" />
+<img width="652" height="40" alt="image" src="https://github.com/user-attachments/assets/5a046fc1-e8f5-4906-9eaa-e2d12bae1617" />
+
 
 
 
