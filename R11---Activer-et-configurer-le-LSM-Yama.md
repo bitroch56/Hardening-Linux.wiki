@@ -14,3 +14,6 @@ En effectuant la commande suivante, on peut vérifier la valeur de la configurat
 ```bash
  cat /proc/sys/kernel/yama/ptrace_scope
 ```
+
+Sur ma VM Debian, on peut remarquer que de base la valeur est de 0 : 
+<img width="614" height="38" alt="image" src="https://github.com/user-attachments/assets/107282af-7f98-4a55-a688-89d1b158942f" />
