@@ -14,7 +14,7 @@ du chargeur de démarrage,
 Cette méthode empêche IPv6 d’être chargé au démarrage.
 
 Modifier le fichier `/etc/default/grub` :
-````
+```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet ipv6.disable=1"
 ```
 
