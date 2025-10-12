@@ -30,11 +30,13 @@ Si un serveur de messagerie était présent, il est recommandé de rediriger les
         postmaster: debian
         ```
         
-    - Puis recharger la base des alias :
+3. Puis recharger la base des alias :
 
 ```bash
 sudo newaliases
 ```
+4. On peut alors tester en envoyant un mail :
+`echo "Test alias mail" | mail -s "Test" root`
 
 1. **Avantages**
     - L’administrateur reçoit toutes les notifications et rapports importants.
