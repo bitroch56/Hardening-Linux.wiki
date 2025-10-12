@@ -13,10 +13,21 @@ Les commandes suivantes listent l’ensemble des sockets et les informations des
 associées pour des sockets locales :
 `# sockstat`
 `# ss -xp`
+
 La commande suivante liste les renseignements sur l’utilisation des ressources IPC :
 `# ipcs`
+
 La commande suivante liste l’ensemble des mémoires virtuelles partagées par les
 processus et leurs droits d’accès associés :
 `# ls /dev/shm`
+
 La commande suivante permet d’obtenir des informations détaillées sur les I/O et
-IPC pour
+IPC pour les processus du système :
+`# lsof`
+
+Pour aller plus vite on peut également lister les sockets à risques :
+`find /run /var/run -type s -perm /002`
+
+
+Selon ce que l'on souhaite, il faut ajouter des droits sur le fichier parent des pipes:
+```chmod 700 /chemin/vers/repertoire```
