@@ -22,4 +22,11 @@ CONFIG_PANIC_ON_OOPS=y
 CONFIG_PANIC_TIMEOUT=-1
 ```
 
+Il est possible de vérifier les valeurs via ces commandes :
+```
+grep CONFIG_BUG /boot/config-$(uname -r)
+grep CONFIG_PANIC_ON_OOPS /boot/config-$(uname -r)
+grep CONFIG_PANIC_TIMEOUT /boot/config-$(uname -r)
+```
+
 Si ces valeurs ne sont pas activées, vous pouvez créer un noyau avec ces valeurs par défaut.
