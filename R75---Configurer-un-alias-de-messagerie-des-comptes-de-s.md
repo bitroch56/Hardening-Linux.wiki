@@ -38,7 +38,11 @@ sudo newaliases
 4. On peut alors tester en envoyant un mail :
 `echo "Test alias mail" | mail -s "Test" root`
 
-1. **Avantages**
+5. Autre cas : environnement avec relais de messagerie (SMTP relay, service externe)
+
+Si le système est configuré pour envoyer les mails vers un serveur SMTP (ex : entreprise, Gmail, ou serveur interne), tu peux rediriger les alias vers des adresses externes : `root: admin@example.com`
+
+6. **Avantages**
     - L’administrateur reçoit toutes les notifications et rapports importants.
     - Aucun message n’est perdu même si le compte root est désactivé.
     - Améliore la visibilité et le suivi des services critiques.
