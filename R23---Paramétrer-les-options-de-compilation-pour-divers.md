@@ -24,6 +24,12 @@ La liste ci-dessous présente les options de compilation du noyau recommandées 
 #CONFIG_MODULES is not set
 ```
 
-Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : `/boot/config-$(uname -r)`
+Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : ```
+grep CONFIG_KEXEC /boot/config-$(uname -r)
+grep CONFIG_HIBERNATION /boot/config-$(uname -r)
+grep CONFIG_BINFMT_MISC /boot/config-$(uname -r)
+grep CONFIG_LEGACY_PTYS /boot/config-$(uname -r)
+grep CONFIG_MODULES /boot/config-$(uname -r)
+```
 
 Si ces valeurs ne sont pas activées, vous pouvez créer un noyau avec ces valeurs par défaut.
