@@ -64,3 +64,5 @@ tcp     LISTEN   0        128                                 10.0.2.15:22      
 ```
 
 Nous écoutons bien sur 10.0.2.15 et sur le port 22. Notre surface d’écoute SSH est alors réduite.
+
+Nous vous conseillons de faire de même avec vos autres services (apache, nginx, ftp, ...).
