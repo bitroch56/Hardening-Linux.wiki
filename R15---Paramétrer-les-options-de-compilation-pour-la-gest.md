@@ -94,7 +94,7 @@ sudo apt install <linux-image-hardened>
 sudo update-grub
 sudo reboot
 ```
-3. On peut alors vérifier après installation que tout est actif : uname -r
-grep -E 'CONFIG_STRICT_KERNEL_RWX|CONFIG_DEBUG_WX|CONFIG_STACKPROTECTOR_STRONG|CONFIG_HARDENED_USERCOPY|CONFIG_FORTIFY_SOURCE|CONFIG_SECURITY_DMESG_RESTRICT|CONFIG_RETPOLINE' /boot/config-$(uname -r) || true
+3. On peut alors vérifier après installation que tout est actif : `uname -r
+grep -E 'CONFIG_STRICT_KERNEL_RWX|CONFIG_DEBUG_WX|CONFIG_STACKPROTECTOR_STRONG|CONFIG_HARDENED_USERCOPY|CONFIG_FORTIFY_SOURCE|CONFIG_SECURITY_DMESG_RESTRICT|CONFIG_RETPOLINE' /boot/config-$(uname -r) || true`
 
 PS : vous pouvez créer et compiler votre propre noyau si nécessaire.
