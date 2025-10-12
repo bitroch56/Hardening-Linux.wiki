@@ -25,6 +25,7 @@ Si un serveur de messagerie était présent, il est recommandé de rediriger les
     - Exemple dans `/etc/aliases` :
         
         ```
+        service: utilisateur
         root: debian
         postmaster: debian
         ```
