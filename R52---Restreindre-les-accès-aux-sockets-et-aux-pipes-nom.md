@@ -1,0 +1,22 @@
+# Restreindre les accès aux sockets et aux pipes nommées
+
+Indice: R52
+Niveau de durcissement: Intermédiaire
+Person: Nath'
+
+# Description
+
+Les *sockets* et *pipes* nommées doivent être protégées en accès par un répertoire possédant des droits appropriés. Les droits de la *socket* ou du *pipe* nommé doivent également restreindre les accès.
+
+# Mise en place
+Les commandes suivantes listent l’ensemble des sockets et les informations des processus
+associées pour des sockets locales :
+`# sockstat`
+`# ss -xp`
+La commande suivante liste les renseignements sur l’utilisation des ressources IPC :
+`# ipcs`
+La commande suivante liste l’ensemble des mémoires virtuelles partagées par les
+processus et leurs droits d’accès associés :
+`# ls /dev/shm`
+La commande suivante permet d’obtenir des informations détaillées sur les I/O et
+IPC pour
