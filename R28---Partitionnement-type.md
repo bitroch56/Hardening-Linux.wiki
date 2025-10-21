@@ -21,3 +21,26 @@ Le partitionnement type recommandé est le suivant :
 | /var | nosuid,nodev,noexec | Partition contenant des fichiers variables (mails, PID, bases de données…) |
 | /var/log | nosuid,nodev,noexec | Contient les logs du système |
 | /var/tmp | nosuid,nodev,noexec | Fichiers temporaires conservés après extinction |
+
+# Application
+`sudo cp /etc/fstab /etc/fstab.backup.$(date +%F)`
+
+```
+# /etc/fstab - Configuration durcie
+
+# === Partitions physiques ===
+UUID=<UUID_racine> /     ext4 defaults,errors=remount-ro,relatime 0 1
+UUID=<UUID_boot> /boot ext4 defaults,nosuid,nodev,noexec,relatime 0 2
+/dev/mapper/debian--vg-swap_1 none swap sw 0 0
+
+# === Systèmes de fichiers virtuels ===
+proc  /proc proc defaults,hidepid=2 0 0
+tmpfs /tmp  tmpfs defaults,nosuid,nodev,noexec,mode=1777 0 0
+
+# === Sécurisation optionnelle (montages logiques) ===
+/var/tmp /var/tmp none bind,nosuid,nodev,noexec 0 0
+/home     /home     none bind,nosuid,nodev,noexec 0 0
+/srv      /srv      none bind,nosuid,nodev,noexec 0 0
+/opt      /opt      none bind,nosuid,nodev,noexec 0 0
+```
+Reload ou restart la machine.
