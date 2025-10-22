@@ -25,41 +25,10 @@ Ces comptes :
 sudo adduser admin_pierre
 sudo usermod -aG sudo admin_pierre
 ```
-1.2 Désactivation du compte root
-```
-# Verrouiller le mot de passe root
-sudo usermod -L -e 1 root
-
-# Désactiver le shell de connexion
-sudo usermod -s /bin/false root
-```
 
 2. Activer la journalisation des commandes sudo
 Par défaut, sudo journalise déjà les commandes exécutées dans /var/log/auth.log.
-Mais on peut renforcer cette traçabilité avec quelques options dans /etc/sudoers.
-```
-sudo visudo
-```
-Si les lignes suivantes ne sont pas présentes, rajoutez-les : 
-```
-Defaults logfile="/var/log/sudo.log"
-Defaults log_input,log_output
-Defaults iolog_dir="/var/log/sudo-io"
-Defaults timestamp_timeout=0
-```
-Explications :
-- logfile → journal texte lisible facilement ;
-- log_input, log_output → capture les entrées/sorties des sessions sudo ;
-- timestamp_timeout=0 → redemande le mot de passe à chaque commande.
 
-N'oubliez pas de protéger les journaux !
-```
-sudo chmod 0600 /var/log/sudo.log
-sudo chmod 0700 /var/log/sudo-io
-sudo chown root:root /var/log/sudo*
-```
-
-3. Journaliser la création de processus avec auditd
 Pour une traçabilité encore plus fine, on peut utiliser auditd, le démon d’audit Linux.
 
 Installez les paquets (si nécessaire) : `sudo apt install auditd audispd-plugins`
@@ -69,15 +38,27 @@ sudo systemctl enable auditd
 sudo systemctl start auditd
 ```
 
-Modifiez le fichier `/etc/audit/rules.d/audit.rules`: 
+Modifiez le fichier `/etc/audit/rules.d/admin.rules`: 
 ```
+# Audit des changements sur /etc/sudoers
+-w /etc/sudoers -p wa -k sudoers_modif
+-w /etc/sudoers.d/ -p wa -k sudoers_modif
+
+# Audit des accès root
+-w /bin/su -p x -k root_access
+-w /usr/bin/sudo -p x -k sudo_exec
+
+# Audit des fichiers critiques
+-w /etc/passwd -p wa -k account_changes
+-w /etc/shadow -p wa -k account_changes
+
+# Journaliser la création de processus
 -a exit,always -F arch=b64 -S execve,execveat
 -a exit,always -F arch=b32 -S execve,execveat
 ```
 
 Puis on recharge la configuration : 
 ```
-sudo augenrules --load
 sudo systemctl restart auditd
 ```
 
