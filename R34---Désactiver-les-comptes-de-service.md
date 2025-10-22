@@ -9,3 +9,9 @@ Person: Rémi Orhon
 Les comptes de service doivent être désactivés.
 
 # Mise en place
+Lister les comptes de service : `awk -F: '($3 < 1000) {print $1}' /etc/passwd`
+
+```
+usermod -s /usr/sbin/nologin sync
+usermod -s /usr/sbin/nologin dhcpcd
+```
