@@ -19,3 +19,5 @@ Pour les consoles TTY, il est nécéssaire d’ajouter un script avec la variabl
 ![image.png](image%2010.png)
 
 ![image.png](image%2011.png)
+
+Puis faire : `source /etc/profile.d/timeout.sh`
