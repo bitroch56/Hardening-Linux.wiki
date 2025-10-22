@@ -15,3 +15,5 @@ Lister les comptes de service : `awk -F: '($3 < 1000) {print $1}' /etc/passwd`
 usermod -s /usr/sbin/nologin sync
 usermod -s /usr/sbin/nologin dhcpcd
 ```
+
+Désactiver un compte : `sudo passwd -l nom_utilisateur`
