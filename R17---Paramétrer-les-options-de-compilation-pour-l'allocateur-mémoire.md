@@ -1,9 +1,10 @@
-# Paramétrer les options de compilation pour l'allocateur
-mémoire
 
 Indice: R17
+
 Niveau de durcissement: Élevé
+
 Person: Hugo CHAV
+
 
 # Description
 
