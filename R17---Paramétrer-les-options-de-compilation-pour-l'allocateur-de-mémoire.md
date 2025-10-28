@@ -61,3 +61,19 @@ CONFIG_SLAB_FREELIST_HARDENED=y
 CONFIG_DEFAULT_MMAP_MIN_ADDR=32768
 ```
 
+Ensuite, il faut compiler et exécuter le nouveau noyau : 
+```bash
+make -j$(nproc)
+sudo make modules_install
+sudo make install
+sudo update-grub
+sudo reboot
+```
+
+Vérification 
+```bash
+uname -r
+grep -E 'SLUB|SLAB_FREELIST_RANDOM|SLAB_FREELIST_HARDENED' /boot/config-$(uname -r)
+```
+
+
