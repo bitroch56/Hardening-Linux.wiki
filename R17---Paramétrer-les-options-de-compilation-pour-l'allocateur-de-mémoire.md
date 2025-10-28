@@ -45,9 +45,9 @@ CONFIG_COMPAT_BRK is not set
 ```
 
 # Configuration
-Pour appliquer ces recommandations, il faut modifier le fichier .config qui se trouve dans /usr/src/linux-source-6.11/.config.
+Pour appliquer ces recommandations, il faut modifier le fichier .config qui se trouvera dans /usr/src/linux-source-6.11/.config.
 
-Mais avant, je conseille de faire une copie du fichier actuel pour ne pas repartir de zéro en cas de mauvaise manipulation : 
+Mais avant, il faut d'abord le créer à l'aide du noyau actuel : 
 ```bash
 cp /boot/config-$(uname -r) .config
 make olddefconfig
