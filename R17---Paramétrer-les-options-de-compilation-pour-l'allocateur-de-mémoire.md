@@ -58,7 +58,10 @@ Ensuite on peut modifier le fichier .config en ajoutant les lignes suivantes :
 CONFIG_SLUB=y
 CONFIG_SLAB_FREELIST_RANDOM=y
 CONFIG_SLAB_FREELIST_HARDENED=y
-CONFIG_DEFAULT_MMAP_MIN_ADDR=32768
+CONFIG_SLAB_MERGE_DEFAULT=n
+CONFIG_PAGE_POISONING_ZERO=y
+CONFIG_SLUB_DEBUG=y
+CONFIG_COMPAT_BRK is not set
 ```
 
 Ensuite, il faut compiler et exécuter le nouveau noyau : 
