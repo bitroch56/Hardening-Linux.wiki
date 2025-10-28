@@ -61,7 +61,7 @@ CONFIG_SLAB_FREELIST_HARDENED=y
 CONFIG_SLAB_MERGE_DEFAULT=n
 CONFIG_PAGE_POISONING_ZERO=y
 CONFIG_SLUB_DEBUG=y
-CONFIG_COMPAT_BRK is not set
+CONFIG_COMPAT_BRK is not set #mettre yes lors de la compilation
 ```
 
 Ensuite, il faut compiler et exécuter le nouveau noyau : 
