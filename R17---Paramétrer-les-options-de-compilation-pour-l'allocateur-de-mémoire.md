@@ -44,7 +44,8 @@ Désactive la rétrocompatibilité avec brk() qui rend impossible une implément
 CONFIG_COMPAT_BRK is not set
 ```
 
-Pour appliquer ces recommendations, il faut modifier le fichier .config qui se trouve dans /usr/src/linux-source-6.11/.config.
+# Configuration
+Pour appliquer ces recommandations, il faut modifier le fichier .config qui se trouve dans /usr/src/linux-source-6.11/.config.
 
 Mais avant, je conseille de faire une copie du fichier actuel pour ne pas repartir de zéro en cas de mauvaise manipulation : 
 ```bash
