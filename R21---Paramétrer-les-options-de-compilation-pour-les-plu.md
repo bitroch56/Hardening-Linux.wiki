@@ -19,7 +19,7 @@ Amplifie la génération d'entropie au démarrage de l'équipement pour ceux aya
 ```bash
 CONFIG_GCC_PLUGIN_LATENT_ENTROPY=y
 ```
-# Nettoie le contenu de la pile au moment de l'appel système exit.
+Nettoie le contenu de la pile au moment de l'appel système exit.
 ```bash
 CONFIG_GCC_PLUGIN_STACKLEAK=y
 ```
