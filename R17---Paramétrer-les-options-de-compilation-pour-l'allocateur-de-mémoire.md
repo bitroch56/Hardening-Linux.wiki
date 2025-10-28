@@ -43,3 +43,20 @@ Désactive la rétrocompatibilité avec brk() qui rend impossible une implément
 ```bash
 CONFIG_COMPAT_BRK is not set
 ```
+
+Pour appliquer ces recommendations, il faut modifier le fichier .config qui se trouve dans /usr/src/linux-source-6.11/.config.
+
+Mais avant, je conseille de faire une copie du fichier actuel pour ne pas repartir de zéro en cas de mauvaise manipulation : 
+```bash
+cp /boot/config-$(uname -r) .config
+make olddefconfig
+```
+
+Ensuite on peut modifier le fichier .config en ajoutant les lignes suivantes : 
+```bash
+CONFIG_SLUB=y
+CONFIG_SLAB_FREELIST_RANDOM=y
+CONFIG_SLAB_FREELIST_HARDENED=y
+CONFIG_DEFAULT_MMAP_MIN_ADDR=32768
+```
+
