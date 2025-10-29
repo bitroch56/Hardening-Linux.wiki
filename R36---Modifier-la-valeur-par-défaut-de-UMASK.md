@@ -39,7 +39,7 @@ sudo systemctl daemon-reload
 sudo systemctl restart nginx
 ```
 4. On peut ensuite vérifier via la commande : `systemctl cat nginx.service | grep -i umask
-`
+
 
 ## Sources
 https://wiki.archlinux.org/title/Umask
