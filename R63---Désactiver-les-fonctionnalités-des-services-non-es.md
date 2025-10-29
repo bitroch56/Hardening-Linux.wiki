@@ -13,21 +13,6 @@ Les fonctionnalités configurées au niveau des services démarrés doivent êtr
 
 ---
 
-##  Principe 
-
-> « Ce qui n’est pas utilisé ne doit pas être activé. »
-
-Un service mal configuré ou trop complet peut exposer :
-- Des ports inutiles,
-- Des modules ou API non sécurisées,
-- Des chemins d’accès ou logs supplémentaires exploitables.
-
-L’ANSSI recommande donc de :
-1. **Analyser chaque service installé** ;
-2. **Identifier ses fonctionnalités optionnelles** ;
-3. **Désactiver tout ce qui n’est pas nécessaire** à la mission du système.
-
----
 
 ## 1. Identifier les services actifs
 
