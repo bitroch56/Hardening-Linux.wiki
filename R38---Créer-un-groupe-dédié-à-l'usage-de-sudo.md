@@ -12,9 +12,8 @@ Un groupe dédié à l’usage de sudo doit être créé. Seuls les utilisateurs
 
 # Pris sur le wiki ENSIBS
 Suivez ces étapes pour mettre en œuvre cette règle :
-
-    Création du Groupe dédié à sudo :
-        Utilisez la commande addgroup pour créer un groupe dédié, par exemple sudogrp.
+Création du Groupe dédié à sudo :
+Utilisez la commande addgroup pour créer un groupe dédié, par exemple sudogrp.
 
 sudo addgroup sudogrp
 
@@ -24,11 +23,11 @@ apt-get install sudo
 
 Attribution des Droits à sudo pour le Groupe :
 
-    Utilisez la commande visudo pour éditer le fichier /etc/sudoers de manière sécurisée.
+Utilisez la commande visudo pour éditer le fichier /etc/sudoers de manière sécurisée.
 
 sudo visudo
 
-    Ajoutez la ligne suivante pour attribuer les droits de sudo au groupe sudogrp.
+Ajoutez la ligne suivante pour attribuer les droits de sudo au groupe sudogrp.
 
 %sudogrp ALL=(ALL:ALL) ALL
 
@@ -36,17 +35,20 @@ Note : Il est important d'utiliser visudo pour éditer le fichier sudoers afin d
 
 Vérification des Droits sur sudo :
 
-    Vérifiez les droits sur l'exécutable sudo pour vous assurer qu'ils sont corrects.
+Vérifiez les droits sur l'exécutable sudo pour vous assurer qu'ils sont corrects.
 
-    ls -al /usr/bin/sudo
+ls -al /usr/bin/sudo
 
 -rwsr-xr-x 1 root root 281624 27 juin 13:45 /usr/bin/sudo
 
-    Assurez-vous que les droits incluent le groupe sudogrp.
+Assurez-vous que les droits incluent le groupe sudogrp.
 
-    Vérification et Mise à Jour après une Mise à Jour de sudo :
-        Il est recommandé de vérifier les droits sur l'exécutable sudo après chaque mise à jour du paquet.
-        Les droits peuvent être mis à jour automatiquement sur la plupart des gestionnaires de paquets.
+Ajouter un utilisateur dans le groupe sudogrp : usermod --append -G sudogrp debian
+Tester les accès sudo.
+
+Vérification et Mise à Jour après une Mise à Jour de sudo :
+Il est recommandé de vérifier les droits sur l'exécutable sudo après chaque mise à jour du paquet.
+Les droits peuvent être mis à jour automatiquement sur la plupart des gestionnaires de paquets.
 
 Cette approche garantit que seuls les membres du groupe sudogrp auront le droit d'utiliser sudo. Il est essentiel de régulièrement vérifier et mettre à jour ces configurations, en particulier après des mises à jour du système ou du paquet sudo, pour maintenir un environnement sécurisé. La prudence lors de la modification du fichier sudoers est également soulignée, et la lecture de la documentation associée est fortement recommandée.
 
