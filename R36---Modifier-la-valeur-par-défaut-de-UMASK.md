@@ -24,6 +24,9 @@ On peut voir la configuration actuelle de l'UMASK en tapant `umask`*
 Ensuite, pour modifier la valeur, suivez ces instructions : 
 1. Modifier `/etc/profile`
 2. Modifier la ligne "umask" : `umask 0077`
+3. Recharger la configuration : `source /etc/profile`
+4. Vérifier la valeur de l'umask : `umask`
+<img width="381" height="46" alt="image" src="https://github.com/user-attachments/assets/89ccebee-c21c-4881-9a8b-2dc9fa28372b" />
 
 ## Configuration pour systemd
 1. On choisit le service à éditer : `sudo systemctl edit nginx.service`
