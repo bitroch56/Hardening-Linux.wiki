@@ -62,7 +62,7 @@
 | R57 | [Éviter l'usage d'exécutables avec les droits spéciaux setuid root et setgid root](https://github.com/bitroch56/Hardening-Linux/wiki/R57---%C3%89viter-l&#39;usage-d&#39;ex%C3%A9cutables-avec-les-droits-sp%C3%A9ci) | Renforcé | Rémi Orhon |
 | R58 | [N'installer que les paquets strictement nécessaires](https://github.com/bitroch56/Hardening-Linux/wiki/R58---N&#39;installer-que-les-paquets-strictement-n%C3%A9cessaire) | Minimal | Hugo CHAV |
 | R59 | [Utiliser des dépôts de paquets de confiance](https://github.com/bitroch56/Hardening-Linux/wiki/R59---Utiliser-des-d%C3%A9p%C3%B4ts-de-paquets-de-confiance) | Minimal | Matthys Ménez |
-| R60 | [Utiliser des dépôts de paquets durcis](https://github.com/bitroch56/Hardening-Linux/wiki/R60---Utiliser-des-d%C3%A9p%C3%B4ts-de-paquets-durcis) | Intermédiaire | Hugo CHAV |
+| R60 | [Utiliser des dépôts de paquets durcis](https://github.com/bitroch56/Hardening-Linux/wiki/R60---Utiliser-des-d%C3%A9p%C3%B4ts-de-paquets-durcis) | Renforcé  | Hugo CHAV |
 | R61 | [Effectuer des mises à jour régulières](https://github.com/bitroch56/Hardening-Linux/wiki/R61---Effectuer-des-mises-%C3%A0-jour-r%C3%A9guli%C3%A8res) | Minimal | Nath' |
 | R62 | [Désactiver les services non nécessaires](https://github.com/bitroch56/Hardening-Linux/wiki/R62---D%C3%A9sactiver-les-services-non-n%C3%A9cessaires) | Minimal | Matthys Ménez |
 | R63 | [Désactiver les fonctionnalités des services non essentielles](https://github.com/bitroch56/Hardening-Linux/wiki/R63---D%C3%A9sactiver-les-fonctionnalit%C3%A9s-des-services-non-es) | Intermédiaire | Hugo CHAV |
