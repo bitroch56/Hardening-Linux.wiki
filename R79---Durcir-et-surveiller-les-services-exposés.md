@@ -19,6 +19,14 @@ AllowTcpForwarding no
 AllowAgentForwarding no
 ClientAliveInterval 300
 ClientAliveCountMax 2
+DisableForwarding yes
+GSSAPIAuthentication no
+LoginTraceTime 60
+MaxAuthTries 3
+MaxSessions 3
+MaxStartup 10:30:60
+Ciphers -3des-cbc,aes128-cbc,aes192-cbc,aes256-cbc
+MACs -hmac-md5,hmac-md5-96,hmac-ripemd160,hmac-sha1-96,umac-64@openssh.com,hmac-md5-etm@openssh.com,hmac-md5-96-etm@openssh.com,hmac-ripemd160-etm@openssh.com,hmac-sha1-96-etm@openssh.com,umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha1-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com
 ```
 
 Par défaut, BIND peut servir de résolveur ouvert → gros risque d’attaque DDoS par amplification.
