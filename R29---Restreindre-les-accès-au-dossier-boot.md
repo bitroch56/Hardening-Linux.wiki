@@ -51,6 +51,7 @@ Vérification :
 Redémarrez le système et assurez-vous que la partition /boot n'est pas montée automatiquement. Vérifiez également que seuls l'utilisateur root a accès au dossier /boot.
 ## Vérifiez les points de montage actuels
 df -h
+
 --
 * `noauto` : la partition n’est pas montée au démarrage.
 * Tu devras monter `/boot` manuellement avant les mises à jour du noyau :
