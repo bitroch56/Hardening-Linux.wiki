@@ -39,7 +39,14 @@ sudo systemctl daemon-reload
 sudo systemctl restart nginx
 ```
 4. On peut ensuite vérifier via la commande : `systemctl cat nginx.service | grep -i umask
-
+5. Pour restreindre les fichiers créés par un service systemd, utiliser la directive UMask= dans le fichier du service.
+Exemple pour un service fictif /etc/systemd/system/monservice.service :
+```
+[Service]
+ExecStart=/usr/bin/monservice
+UMask=0027
+```
+Après modification n'oubliez pas de reload le daemon et restart le service.
 
 ## Sources
 https://wiki.archlinux.org/title/Umask
