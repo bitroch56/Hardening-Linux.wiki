@@ -1,4 +1,3 @@
-# Désactiver les fonctionnalités des services non essentielles
 
 Indice: R63
 Niveau de durcissement: Intermédiaire
