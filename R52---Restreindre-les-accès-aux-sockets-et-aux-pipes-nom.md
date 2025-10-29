@@ -32,6 +32,8 @@ Pour aller plus vite on peut également lister les sockets à risques :
 Selon ce que l'on souhaite, il faut ajouter des droits sur le fichier parent des pipes:
 ```chmod 700 /chemin/vers/repertoire```
 
+# Socket par défaut
+
 Pour ne pas casser la configuration, seulement ces sockets sont configurable :
 ```
 chmod 660 /run/dhcpcd/enp0s3-4.unpriv.sock
