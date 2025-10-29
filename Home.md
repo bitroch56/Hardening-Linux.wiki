@@ -31,7 +31,7 @@
 | R26 | [Paramétrer les options de compilation spécifiques aux architectures ARM](https://github.com/bitroch56/Hardening-Linux/wiki/R26---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Matthys Ménez |
 | R27 | [Paramétrer les options de compilation spécifiques aux architectures ARM 64 bits](https://github.com/bitroch56/Hardening-Linux/wiki/R27---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Nath' |
 | R28 | [Partitionnement type](https://github.com/bitroch56/Hardening-Linux/wiki/R28---Partitionnement-type) | Intermédiaire | Hugo CHAV |
-| R29 | [Restreindre les accès au dossier /boot](https://github.com/bitroch56/Hardening-Linux/wiki/R29---Restreindre-les-acc%C3%A8s-au-dossier-boot) | Élevé | Rémi Orhon |
+| R29 | [Restreindre les accès au dossier /boot](https://github.com/bitroch56/Hardening-Linux/wiki/R29---Restreindre-les-acc%C3%A8s-au-dossier-boot) | Renforcé | Rémi Orhon |
 | R30 | [Désactiver les comptes utilisateur inutilisés](https://github.com/bitroch56/Hardening-Linux/wiki/R30---D%C3%A9sactiver-les-comptes-utilisateur-inutilis%C3%A9s) | Minimal | Hugo CHAV |
 | R31 | [Utiliser des mots de passe robustes](https://github.com/bitroch56/Hardening-Linux/wiki/R31---Utiliser-des-mots-de-passe-robustes) | Minimal | Rémi Orhon |
 | R32 | [Expirer les sessions utilisateur locales](https://github.com/bitroch56/Hardening-Linux/wiki/R32---Expirer-les-sessions-utilisateur-locales) | Intermédiaire | Matthys Ménez |
