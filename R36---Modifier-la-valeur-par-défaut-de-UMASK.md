@@ -46,3 +46,4 @@ sudo systemctl restart nginx
 ## Sources
 https://wiki.archlinux.org/title/Umask
 https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/configuring_basic_system_settings/managing-file-system-permissions_configuring-basic-system-settings
+Pour aller plus loin : https://www.it-connect.fr/gestion-de-lumask-sous-linux/#B_Configurer_lumask_des_utilisateurs
