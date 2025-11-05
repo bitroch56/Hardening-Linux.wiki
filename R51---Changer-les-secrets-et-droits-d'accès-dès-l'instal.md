@@ -19,7 +19,7 @@ Actions à mettre en place :
 - Mots de passe internes aux services installés.
 
 2. Vérifier les permissions et droits d’accès :
-- Tous les fichiers sensibles doivent être lisibles uniquement par les comptes autorisés (souvent root).
+- Tous les fichiers sensibles doivent être lisibles uniquement par les comptes autorisés (souvent root ou le propriétaire).
 - Les fichiers d’authentification doivent avoir des permissions restrictives (chmod 600 ou équivalent).
 
 3. Documenter ou consigner :
