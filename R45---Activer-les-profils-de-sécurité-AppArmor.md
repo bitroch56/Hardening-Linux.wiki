@@ -7,3 +7,5 @@ Person: Rémi Orhon
 Tout profil de sécurité AppArmor présent sur le système doit être activé en mode
 enforce par défaut quand la distribution en offre le support et qu’elle n’exploite pas
 de module de sécurité autre que AppArmor.
+
+Mettre tout les profils en mode enforce : `sudo aa-enforce /etc/apparmor.d/*`
