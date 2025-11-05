@@ -11,3 +11,5 @@ de module de sécurité autre que AppArmor.
 
 `sudo apt install apparmor apparmor-utils apparmor-profiles apparmor-profiles-extra`
 Mettre tout les profils en mode enforce : `sudo aa-enforce /etc/apparmor.d/*`
+
+Soource : https://blog.stephane-robert.info/docs/securiser/durcissement/apparmor/
