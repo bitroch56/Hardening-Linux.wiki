@@ -8,4 +8,6 @@ Tout profil de sécurité AppArmor présent sur le système doit être activé e
 enforce par défaut quand la distribution en offre le support et qu’elle n’exploite pas
 de module de sécurité autre que AppArmor.
 
+
+`sudo apt install apparmor apparmor-utils apparmor-profiles apparmor-profiles-extra`
 Mettre tout les profils en mode enforce : `sudo aa-enforce /etc/apparmor.d/*`
