@@ -14,8 +14,14 @@ Il est recommandé de remplacer les clés préchargées dans l’UEFI par de nou
 # Mise en place
 
 Voici les étapes défini pour remplacer ses clés : 
+`sudo apt install shim-signed sbsigntools mokutil efitools`
 1. Générer vos propres clés
 - Créer une PK, une KEK et un certificat pour la DB.
+```
+openssl req -new -x509 -newkey rsa:4096 -keyout PK.key -out PK.crt -days 3650 -nodes -subj "/CN=MyPlatformKey/"
+openssl req -new -x509 -newkey rsa:4096 -keyout KEK.key -out KEK.crt -days 3650 -nodes -subj "/CN=MyKeyExchangeKey/"
+openssl req -new -x509 -newkey rsa:4096 -keyout DB.key -out DB.crt -days 3650 -nodes -subj "/CN=MyDBKey/"
+```
 - Utiliser un outil comme openssl ou sbsign (Linux) pour générer les certificats et clés.
 
 2. Installer les nouvelles clés dans l’UEFI
