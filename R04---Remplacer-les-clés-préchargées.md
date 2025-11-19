@@ -23,6 +23,10 @@ openssl req -new -x509 -newkey rsa:4096 -keyout KEK.key -out KEK.crt -days 3650 
 openssl req -new -x509 -newkey rsa:4096 -keyout DB.key -out DB.crt -days 3650 -nodes -subj "/CN=MyDBKey/"
 ```
 - Utiliser un outil comme openssl ou sbsign (Linux) pour générer les certificats et clés.
+```
+sbsign --key DB.key --cert DB.crt --output /boot/efi/EFI/debian/shimx64.efi /boot/efi/EFI/debian/shimx64.efi
+sbsign --key DB.key --cert DB.crt --output /boot/vmlinuz-$(uname -r).efi /boot/vmlinuz-$(uname -r)
+```
 
 2. Installer les nouvelles clés dans l’UEFI
 - Entrer dans le BIOS/UEFI et accéder à la section Secure Boot.
