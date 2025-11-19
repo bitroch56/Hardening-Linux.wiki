@@ -11,3 +11,4 @@ Il est recommandé de protéger les paramètres de ligne de commande du noyau Li
 et l’initramfs pour qu’ils soient vérifiés lors du démarrage sécurisé UEFI.
 
 # Mise en place
+Non concerné car VM
