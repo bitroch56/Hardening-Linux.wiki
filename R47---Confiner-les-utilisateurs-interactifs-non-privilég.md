@@ -10,6 +10,8 @@ Les utilisateurs interactifs non privilégiés d’un système doivent être con
 
 # Mise en place
 
+## A finir
+
 Tout d'abord, il faut vérifier les utilisateur SELinux disponibles : 
 
 ```bash
