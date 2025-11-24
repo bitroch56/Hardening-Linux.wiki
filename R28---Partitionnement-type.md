@@ -1,8 +1,10 @@
 # Partitionnement type
 
 Indice: R28
+
 Niveau de durcissement: Intermédiaire
-Person: Hugo CHAV
+
+Personne: Hugo CHAV
 
 # Description
 
