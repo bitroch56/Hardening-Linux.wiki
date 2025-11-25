@@ -45,7 +45,10 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash amd_iommu=on iommu=force"
 ```
 
 ##
-Pour sauvegarder et appliquer les changements, il faut juste redémarrer le grub
+Pour sauvegarder et appliquer les changements, il faut juste mettre à jour le grub
 ##
 
+```bash
+sudo update-grub
+```
 
