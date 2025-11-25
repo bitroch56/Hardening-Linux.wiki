@@ -18,11 +18,13 @@ semanage user -l
 ```
 <img width="1090" height="522" alt="image" src="https://github.com/user-attachments/assets/f359858f-ff52-45aa-82ce-a99d595128d6" />
 
+
 Ensuite, il faut associer un des utilisateurs à un utilisateur SELinux confiné
 ```bash
 sudo semanage login -a -s root test
 ``````
 <img width="848" height="61" alt="image" src="https://github.com/user-attachments/assets/67578dc8-c0f4-485f-aa20-ab676e8a7c09" />
+
 
 
 Test (on doit retoruver l'utilisateur ajouté) : 
