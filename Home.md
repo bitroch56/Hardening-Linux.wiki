@@ -65,7 +65,7 @@
 | R60 | [Utiliser des dépôts de paquets durcis](https://github.com/bitroch56/Hardening-Linux/wiki/R60---Utiliser-des-d%C3%A9p%C3%B4ts-de-paquets-durcis) | Renforcé  | Hugo CHAV |
 | R61 | [Effectuer des mises à jour régulières](https://github.com/bitroch56/Hardening-Linux/wiki/R61---Effectuer-des-mises-%C3%A0-jour-r%C3%A9guli%C3%A8res) | Minimal | Nath' |
 | R62 | [Désactiver les services non nécessaires](https://github.com/bitroch56/Hardening-Linux/wiki/R62---D%C3%A9sactiver-les-services-non-n%C3%A9cessaires) | Minimal | Matthys Ménez |
-| R63 | [Désactiver les fonctionnalités des services non essentielles](https://github.com/bitroch56/Hardening-Linux/wiki/R63---D%C3%A9sactiver-les-fonctionnalit%C3%A9s-des-services-non-es) | Intermédiaire | Hugo CHAV |
+| R63 | [Désactiver les fonctionnalités des services non essentielles](https://github.com/bitroch56/Hardening-Linux/wiki/R63---D%C3%A9sactiver-les-fonctionnalit%C3%A9s-des-services-non-essentielles) | Intermédiaire | Hugo CHAV |
 | R64 | [Configurer les privilèges des services](https://github.com/bitroch56/Hardening-Linux/wiki/R64---Configurer-les-privil%C3%A8ges-des-services) | Renforcé | Hugo CHAV |
 | R65 | [Cloisonner les services](https://github.com/bitroch56/Hardening-Linux/wiki/R65---Cloisonner-les-services) | Renforcé | Matthys Ménez |
 | R66 | [Durcir les composants de cloisonnement](https://github.com/bitroch56/Hardening-Linux/wiki/R66---Durcir-les-composants-de-cloisonnement) | Élevé | Hugo CHAV |
