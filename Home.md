@@ -43,7 +43,7 @@
 | R38 | [Créer un groupe dédié à l'usage de sudo](https://github.com/bitroch56/Hardening-Linux/wiki/R38---Cr%C3%A9er-un-groupe-d%C3%A9di%C3%A9-%C3%A0-l&#39;usage-de-sudo) | Renforcé | Hugo CHAV |
 | R39 | [Modifier les directives de configuration sudo](https://github.com/bitroch56/Hardening-Linux/wiki/R39---Modifier-les-directives-de-configuration-sudo) | Intermédiaire | Matthys Ménez |
 | R40 | [Utiliser des utilisateurs cibles non-privilégiés pour les commandes sudo](https://github.com/bitroch56/Hardening-Linux/wiki/R40---Utiliser-des-utilisateurs-cibles-non-privil%C3%A9gi%C3%A9s-p) | Intermédiaire | Nath' |
-| R41 | [Limiter l'utilisation de commandes nécessitant la directive EXEC](https://github.com/bitroch56/Hardening-Linux/wiki/R41---Limiter-l&#39;utilisation-de-commandes-n%C3%A9cessitant-la-) | Renforcé | Matthys Ménez |
+| R41 | [Limiter l'utilisation de commandes nécessitant la directive EXEC](https://github.com/bitroch56/Hardening-Linux/wiki/R41---Limiter-l'utilisation-de-commandes-n%C3%A9cessitant-la-directive-EXEC) | Renforcé | Matthys Ménez |
 | R42 | [Bannir les négations dans les spécifications sudo](https://github.com/bitroch56/Hardening-Linux/wiki/R42---Bannir-les-n%C3%A9gations-dans-les-sp%C3%A9cifications-sudo) | Intermédiaire | Rémi Orhon |
 | R43 | [Préciser les arguments dans les spécifications sudo](https://github.com/bitroch56/Hardening-Linux/wiki/R43---Pr%C3%A9ciser-les-arguments-dans-les-sp%C3%A9cificatio) | Intermédiaire | Hugo CHAV |
 | R44 | [Éditer les fichiers de manière sécurisée avec sudo](https://github.com/bitroch56/Hardening-Linux/wiki/R44---%C3%89diter-les-fichiers-de-mani%C3%A8re-s%C3%A9curis%C3%A9e-avec-sudo) | Intermédiaire | Matthys Ménez |
