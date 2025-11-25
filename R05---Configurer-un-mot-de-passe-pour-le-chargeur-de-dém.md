@@ -25,18 +25,6 @@ nano /etc/grub.d/40_custom
 sudo update-grub
 ```
 
-OU
+<img width="958" height="251" alt="image" src="https://github.com/user-attachments/assets/dadfc665-d28d-4a44-9c17-8648aef262a2" />
 
-```bash
-nano /etc/grub.d/01_users
-...
-#!/bin/bash
 
-set superusers="grub-admin"
-password grub-admin grub.pbkdf2.sha512.10000.<hex>.<hex>
-...
-```
-
-```bash
-chmod a+x /etc/grub.d/01_users
-```
