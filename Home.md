@@ -37,7 +37,7 @@
 | R32 | [Expirer les sessions utilisateur locales](https://github.com/bitroch56/Hardening-Linux/wiki/R32---Expirer-les-sessions-utilisateur-locales) | Intermédiaire | Matthys Ménez |
 | R33 | [Assurer l'imputabilité des actions d'administration](https://github.com/bitroch56/Hardening-Linux/wiki/R33---Assurer-l&#39;imputabilit%C3%A9-des-actions-d&#39;administratio) | Intermédiaire | Nath' |
 | R34 | [Désactiver les comptes de service](https://github.com/bitroch56/Hardening-Linux/wiki/R34---D%C3%A9sactiver-les-comptes-de-service) | Intermédiaire | Rémi Orhon |
-| R35 | [Utiliser des comptes de service uniques et exclusifs](https://github.com/bitroch56/Hardening-Linux/wiki/R35---Utiliser-des-comptes-de-service-uniques-et-exclusi) | Intermédiaire | Hugo CHAV |
+| R35 | [Utiliser des comptes de service uniques et exclusifs](https://github.com/bitroch56/Hardening-Linux/wiki/R35---Utiliser-des-comptes-de-service-uniques-et-exclusifs) | Intermédiaire | Hugo CHAV |
 | R36 | [Modifier la valeur par défaut de UMASK](https://github.com/bitroch56/Hardening-Linux/wiki/R36---Modifier-la-valeur-par-d%C3%A9faut-de-UMASK) | Renforcé | Nath' |
 | R37 | [Utiliser des fonctionnalités de contrôle d'accès obligatoire MAC](https://github.com/bitroch56/Hardening-Linux/wiki/R37---Utiliser-des-fonctionnalit%C3%A9s-de-contr%C3%B4le-d&#39;acc%C3%A8s-o) | Renforcé | Rémi Orhon |
 | R38 | [Créer un groupe dédié à l'usage de sudo](https://github.com/bitroch56/Hardening-Linux/wiki/R38---Cr%C3%A9er-un-groupe-d%C3%A9di%C3%A9-%C3%A0-l&#39;usage-de-sudo) | Renforcé | Hugo CHAV |
