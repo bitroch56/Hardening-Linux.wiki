@@ -1,5 +1,4 @@
-# Paramétrer les options de compilation pour la gestion
-des modules noyau
+# Paramétrer les options de compilation pour la gestion des modules noyau
 
 Indice: R18
 Niveau de durcissement: Élevé
