@@ -14,6 +14,10 @@ Désactiver le login possible sur ces comptes:
 ```
 usermod -s /usr/sbin/nologin sync
 usermod -s /usr/sbin/nologin dhcpcd
+usermod -s /usr/sbin/nologin sync
+usermod -s /usr/sbin/nologin dhcpcd
+usermod -s /usr/sbin/nologin sync
+usermod -s /usr/sbin/nologin dhcpcd
 ```
 
 Désactiver un compte : `sudo passwd -l nom_utilisateur`
