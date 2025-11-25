@@ -25,7 +25,7 @@
 | R20 | [Paramétrer les options de compilation pour les primitives de sécurité du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R20---Param%C3%A9trer-les-options-de-compilation-pour-les-pri) | Élevé | Rémi Orhon |
 | R21 | [Paramétrer les options de compilation pour les plugins du compilateur](https://github.com/bitroch56/Hardening-Linux/wiki/R21---Param%C3%A9trer-les-options-de-compilation-pour-les-plu) | Élevé | Hugo CHAV |
 | R22 | [Paramétrer les options de compilation pour la pile réseau](https://github.com/bitroch56/Hardening-Linux/wiki/R22---Param%C3%A9trer-les-options-de-compilation-pour-la-pile) | Élevé | Matthys Ménez |
-| R23 | [Paramétrer les options de compilation pour divers comportements du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R23---Param%C3%A9trer-les-options-de-compilation-pour-divers-) | Élevé | Nath' |
+| R23 | [Paramétrer les options de compilation pour divers comportements du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R23---Param%C3%A9trer-les-options-de-compilation-pour-divers) | Élevé | Nath' |
 | R24 | [Paramétrer les options de compilation spécifiques aux architectures 32 bits](https://github.com/bitroch56/Hardening-Linux/wiki/R24---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Rémi Orhon |
 | R25 | [Paramétrer les options de compilation spécifiques aux architectures x86_64 bits](https://github.com/bitroch56/Hardening-Linux/wiki/R25---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Hugo CHAV |
 | R26 | [Paramétrer les options de compilation spécifiques aux architectures ARM](https://github.com/bitroch56/Hardening-Linux/wiki/R26---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Matthys Ménez |
