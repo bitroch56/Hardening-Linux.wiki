@@ -19,7 +19,7 @@
 | R14 | [Paramétrer les options de configuration des systèmes de fichiers](https://github.com/bitroch56/Hardening-Linux/wiki/R14---Param%C3%A9trer-les-options-de-configuration-des-syst%C3%A8m) | Intermédiaire | Rémi Orhon |
 | R15 | [Paramétrer les options de compilation pour la gestion de la mémoire](https://github.com/bitroch56/Hardening-Linux/wiki/R15---Param%C3%A9trer-les-options-de-compilation-pour-la-gest) | Élevé | Nath' |
 | R16 | [Paramétrer les options de compilation pour les structures de données du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R16---Param%C3%A9trer-les-options-de-compilation-pour-les-str) | Élevé | Rémi Orhon |
-| R17 | [Paramétrer les options de compilation pour l'allocateur mémoire](https://github.com/bitroch56/Hardening-Linux/wiki/R17---Param%C3%A9trer-les-options-de-compilation-pour-l&#39;alloc) | Élevé | Hugo CHAV |
+| R17 | [Paramétrer les options de compilation pour l'allocateur mémoire](https://github.com/bitroch56/Hardening-Linux/wiki/R17---Param%C3%A9trer-les-options-de-compilation-pour-l'allocateur-de-m%C3%A9moire) | Élevé | Hugo CHAV |
 | R18 | [Paramétrer les options de compilation pour la gestion des modules noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R18---Param%C3%A9trer-les-options-de-compilation-pour-la-gest) | Élevé | Matthys Ménez |
 | R19 | [Paramétrer les options de compilation pour les évènements anormaux](https://github.com/bitroch56/Hardening-Linux/wiki/R19---Param%C3%A9trer-les-options-de-compilation-pour-les-%C3%A9v%C3%A8) | Élevé | Nath' |
 | R20 | [Paramétrer les options de compilation pour les primitives de sécurité du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R20---Param%C3%A9trer-les-options-de-compilation-pour-les-pri) | Élevé | Rémi Orhon |
