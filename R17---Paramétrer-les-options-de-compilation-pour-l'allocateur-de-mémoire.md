@@ -78,5 +78,6 @@ Vérification
 uname -r
 grep -E 'SLUB|SLAB_FREELIST_RANDOM|SLAB_FREELIST_HARDENED' /boot/config-$(uname -r)
 ```
+<img width="1003" height="252" alt="image" src="https://github.com/user-attachments/assets/b82f4db4-4017-41e8-bac2-13bd83f0caf6" />
 
 
