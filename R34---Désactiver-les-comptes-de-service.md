@@ -12,12 +12,14 @@ Les comptes de service doivent être désactivés.
 Lister les comptes de service : `awk -F: '($3 < 1000) {print $1}' /etc/passwd`
 Désactiver le login possible sur ces comptes:
 ```
-usermod -s /usr/sbin/nologin sync
-usermod -s /usr/sbin/nologin dhcpcd
-usermod -s /usr/sbin/nologin sync
-usermod -s /usr/sbin/nologin dhcpcd
-usermod -s /usr/sbin/nologin sync
-usermod -s /usr/sbin/nologin dhcpcd
+usermod -s /usr/sbin/nologin games
+usermod -s /usr/sbin/nologin news
+usermod -s /usr/sbin/nologin uucp
+usermod -s /usr/sbin/nologin www-data
+usermod -s /usr/sbin/nologin list
+usermod -s /usr/sbin/nologin irc
+usermod -s /usr/sbin/nologin nobody
+usermod -s /usr/sbin/nologin Debian-exim
 ```
 
 Désactiver un compte : `sudo passwd -l nom_utilisateur`
