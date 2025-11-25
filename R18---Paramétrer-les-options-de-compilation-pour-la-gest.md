@@ -9,7 +9,7 @@ Cette page détaille les paramètres de compilation recommandés pour sécuriser
 
 # Synthèse des options de compilation
 Voici le bloc de configuration à intégrer lors de la compilation de votre noyau pour respecter les recommandations de sécurité :
-'''bash
+```bash
 # Activation du support des modules
 CONFIG_MODULES=y
 
@@ -31,7 +31,7 @@ CONFIG_MODULE_SIG_HASH="sha512"
 
 # Chemin vers la clé privée et le certificat X.509 (relatif à la racine du noyau)
 CONFIG_MODULE_SIG_KEY="certs/signing_key.pem"
-'''
+```
 
 | Option de compilation | Valeur recommandée | Description | Apport |
 | :--- | :---: | :--- | :--- |
