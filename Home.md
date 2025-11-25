@@ -28,7 +28,7 @@
 | R23 | [Paramétrer les options de compilation pour divers comportements du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R23---Param%C3%A9trer-les-options-de-compilation-pour-divers) | Élevé | Nath' |
 | R24 | [Paramétrer les options de compilation spécifiques aux architectures 32 bits](https://github.com/bitroch56/Hardening-Linux/wiki/R24---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Rémi Orhon |
 | R25 | [Paramétrer les options de compilation spécifiques aux architectures x86_64 bits](https://github.com/bitroch56/Hardening-Linux/wiki/R25---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques) | Élevé | Hugo CHAV |
-| R26 | [Paramétrer les options de compilation spécifiques aux architectures ARM](https://github.com/bitroch56/Hardening-Linux/wiki/R26---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Matthys Ménez |
+| R26 | [Paramétrer les options de compilation spécifiques aux architectures ARM](https://github.com/bitroch56/Hardening-Linux/wiki/R26---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques) | Élevé | Matthys Ménez |
 | R27 | [Paramétrer les options de compilation spécifiques aux architectures ARM 64 bits](https://github.com/bitroch56/Hardening-Linux/wiki/R27---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques) | Élevé | Nath' |
 | R28 | [Partitionnement type](https://github.com/bitroch56/Hardening-Linux/wiki/R28---Partitionnement-type) | Intermédiaire | Hugo CHAV |
 | R29 | [Restreindre les accès au dossier /boot](https://github.com/bitroch56/Hardening-Linux/wiki/R29---Restreindre-les-acc%C3%A8s-au-dossier-boot) | Renforcé | Rémi Orhon |
