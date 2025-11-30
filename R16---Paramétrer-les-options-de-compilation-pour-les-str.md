@@ -13,19 +13,10 @@ La liste ci-dessous présente les options de compilation du noyau recommandées 
 ## ChatGPT
 🎯 Objectif
 
-La R16 vise à renforcer la sécurité du noyau Linux en activant plusieurs options de compilation permettant :
-
-d’empêcher la divulgation de données non initialisées ;
-
-de randomiser l’agencement interne des structures du noyau ;
-
-de renforcer la détection d’erreurs mémoire (déréférencement invalide, UAF, corruption) ;
-
-de protéger les allocations mémoire du noyau contre les attaques avancées.
-
-Ces mécanismes compliquent fortement le travail d’un attaquant exploitant une vulnérabilité mémoire.
+La R16 vise à renforcer la sécurité du noyau Linux en activant plusieurs options de compilation permettent d’empêcher la divulgation de données non initialisées, de randomiser l’agencement interne des structures du noyau, de renforcer la détection d’erreurs mémoire (déréférencement invalide, UAF, corruption),de protéger les allocations mémoire du noyau contre les attaques avancées.Ces mécanismes compliquent fortement le travail d’un attaquant exploitant une vulnérabilité mémoire.
 
 🛡️ Options de compilation recommandées
+
 🔹 1. Protection contre les fuites d’informations (STRUCTLEAK)
 ```bash
 CONFIG_GCC_PLUGIN_STRUCTLEAK=y
