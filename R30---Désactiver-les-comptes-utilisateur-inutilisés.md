@@ -12,7 +12,18 @@ Person: Hugo CHAV
 
 # Description
 
-Les comptes utilisateur inutilisés doivent être désactivés au niveau du système.
+La recommandation R30 vise à réduire la surface d’attaque du système en désactivant tous les comptes utilisateurs qui ne sont pas nécessaires au fonctionnement opérationnel de la machine.
+Les comptes inutilisés représentent un risque important car :
+
+- ils peuvent servir de point d’entrée à un attaquant,
+
+- ils disposent parfois de mots de passe par défaut ou faibles,
+
+- ils permettent des attaques par force brute ou des élévations de privilèges,
+
+- ils peuvent être oubliés et ne pas être surveillés.
+
+L’objectif est donc de limiter strictement les comptes actifs à ceux indispensables.
 
 # Mise en place
 
