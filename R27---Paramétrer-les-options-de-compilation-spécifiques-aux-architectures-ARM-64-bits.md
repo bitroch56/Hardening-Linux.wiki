@@ -1,11 +1,10 @@
-# Paramétrer les options de compilation spécifiques
-aux architectures ARM 64 bits
+# Paramétrer les options de compilation spécifiques aux architectures ARM 64 bits
 
 Indice: R27
 Niveau de durcissement: Élevé
 Person: Nath'
 
-# Description
+# Objectif
 
 La liste ci-dessous présente les options de compilation du noyau recommandées pour les architectures de type ARM 64 bits.
 ```
@@ -23,9 +22,14 @@ CONFIG_ARM64_SW_TTBR0_PAN=y
 CONFIG_UNMAP_KERNEL_AT_EL0=y
 ```
 
+# Procédure
+
 Il est possible de vérifier les valeurs via la commande suivante :
-```
+```bash 
 grep -E 'CONFIG_DEFAULT_MMAP_MIN_ADDR|CONFIG_RANDOMIZE_BASE|CONFIG_ARM64_SW_TTBR0_PAN|CONFIG_UNMAP_KERNEL_AT_EL0' /boot/config-$(uname -r)
 ```
 
-Si ces valeurs ne sont pas activées, vous pouvez créer un noyau avec ces valeurs par défaut.
+Si ces valeurs sont activées, vous pouvez modfifier votre noyau en suivant la documentation [HELP01](https://github.com/bitroch56/Hardening-Linux/wiki/HELP01-%E2%80%90-Reconstruire-un-noyau) avec les options désactivées.
+
+# Sources
+- [Recommandations de sécurité relatives à un système GNU/Linux](https://cyber.gouv.fr/publications/recommandations-de-securite-relatives-un-systeme-gnulinux).

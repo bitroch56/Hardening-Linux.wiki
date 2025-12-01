@@ -4,17 +4,16 @@ Indice: R43
 Niveau de durcissement: Intermédiaire
 Person: Hugo CHAV
 
-Toutes les commandes du fichier de configuration sudoers doivent préciser strictement
-les arguments autorisés à être utilisés pour un utilisateur donné.
-L’usage de * (wildcard) dans les règles doit être autant que possible évité. L’absence
-d’arguments auprès d’une commande doit être spécifiée par la présence d’une chaîne
-vide ("").
+# Description
+La recommandation R43 impose que toutes les commandes définies dans le fichier sudoers soient associées à une liste d’arguments explicite et strictement contrôlée. Cela permet aux utilisateurs ayant les droits sudo d’exécuter une commande en tant que root. Si une règle sudo autorise un utilisateur à lancer une commande sans restriction d’arguments, il pourrait détourner cette commande pour obtenir un shell root, modifier des fichiers sensibles ou réaliser une élévation de privilèges.
 
-# Exemple
+# Mise en place
 Sur certains systèmes, les évènements noyau ne sont accessibles que par root. Si un
 utilisateur doit néanmoins posséder les privilèges lui permettant de les afficher, il
 faut restreindre ses arguments afin d’éviter qu’il puisse lire des fichiers arbitraires au
 travers de l’option --file :
 ```bash
-user ALL = dmesg ""
+visudo
+
+user ALL=(root) /usr/bin/dmesg ""
 ```

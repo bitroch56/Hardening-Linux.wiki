@@ -85,3 +85,6 @@ cat /boot/config-$(uname -r)
 ```
 
 Normalement, les options sont déjà activent. Si ce n'est pas le cas, vous pouvez modfifier votre noyau en suivant la documentation [HELP01](https://github.com/bitroch56/Hardening-Linux/wiki/HELP01-%E2%80%90-Reconstruire-un-noyau).
+
+# Sources
+- [Recommandations de sécurité relatives à un système GNU/Linux](https://cyber.gouv.fr/publications/recommandations-de-securite-relatives-un-systeme-gnulinux)

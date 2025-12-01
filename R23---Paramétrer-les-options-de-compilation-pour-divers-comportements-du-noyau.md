@@ -37,3 +37,6 @@ grep CONFIG_MODULES /boot/config-$(uname -r)
 ```
 
 Si ces valeurs sont configurées, vous pouvez créer un noyau en vous aidant de la documentation [HELP01](https://github.com/bitroch56/Hardening-Linux/wiki/HELP01-%E2%80%90-Reconstruire-un-noyau). Ainsi vous pourrez désactiver les options.
+
+# Sources
+- [Recommandations de sécurité relatives à un système GNU/Linux](https://cyber.gouv.fr/publications/recommandations-de-securite-relatives-un-systeme-gnulinux)
