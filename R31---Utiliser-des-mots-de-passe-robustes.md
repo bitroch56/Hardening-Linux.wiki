@@ -1,13 +1,22 @@
 # Utiliser des mots de passe robustes
 
-Indice: R31
-Niveau de durcissement: Minimal
-Person: Rémi Orhon
+
 
 # Objectif
 
 Il est conseillé d’appliquer les recommandations de la note technique « Recommandations relatives à l’authentification multifacteur et aux mots de passe ».
 Ce mot de passe doit être unique et propre à chaque machine.
+
+# Classification
+
+Indice: R31  
+Niveau de durcissement : Minimal  
+Principe : Comptes d'accès
+
+# Sources
+
+* _Recommandations de configuration d'un système GNU/Linux_, ANSSI, rubrique _Comptes d'accès_, [https://www.ssi.gouv.fr/reco-securite-systeme-linux](https://www.ssi.gouv.fr/reco-securite-systeme-linux)
+* _Authentification multifacteurs et mots de passe_, ANSSI, [https://www.ssi.gouv.fr/mots-de-passe/](https://www.ssi.gouv.fr/mots-de-passe/)
 
 # Procédure
 
