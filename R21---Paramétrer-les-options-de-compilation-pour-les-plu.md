@@ -9,6 +9,7 @@ Person: Hugo CHAV
 
 # Description
 
+# Configuration
 La liste ci-dessous présente les options de compilation du noyau recommandées pour configurer les plugins du compilateur.
 
 Active le support des plugins du compilateur (implique l'usage de GCC).
@@ -36,3 +37,6 @@ L'option :  CONFIG_GCC_PLUGIN_RANDSTRUCT_PERFORMANCE=y est à utiliser en substi
 ```bash
 CONFIG_GCC_PLUGIN_RANDSTRUCT=y
 ```
+# Mise en place
+
+
