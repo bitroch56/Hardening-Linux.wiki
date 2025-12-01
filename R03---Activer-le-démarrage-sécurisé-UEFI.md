@@ -9,7 +9,7 @@ Principe : Démarrage sécurisé UEFI
 
 # Sources
 
-* _RECOMMANDATIONS DE CONFIGURATION D'UN SYSTÈME GNU/LINUX_, rubrique _Démarrage sécurisé UEFI_
+* ANSSI, _Recommandations de configuration d'un système GNU/Linux_, rubrique _Démarrage sécurisé UEFI_
 * [https://wiki.debian.org/SecureBoot](https://wiki.debian.org/SecureBoot)
 * [https://www.kernel.org/doc/html/latest/admin-guide/efi-stub.html](https://www.kernel.org/doc/html/latest/admin-guide/efi-stub.html)
 
