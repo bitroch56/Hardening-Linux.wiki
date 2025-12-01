@@ -1,8 +1,7 @@
 # Désactiver le chargement des modules noyau
-
 | Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
 |--------|------------------------|----------------|----------------------|
-| R10    | Renforcé               | KRNL-6000 — Kernel sysctl values | Intégrité |
+| R10    | Renforcé               | KRNL-6000 - Kernel sysctl values | Intégrité |
 
 # Objectif
 Il est recommandé de bloquer le chargement des modules noyau par l’activation de
