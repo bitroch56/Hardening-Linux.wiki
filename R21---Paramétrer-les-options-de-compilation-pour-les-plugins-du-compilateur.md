@@ -8,6 +8,8 @@ Person: Hugo CHAV
 
 
 # Description
+Les plugins du compilateur permettent d’ajouter des vérifications de sécurité supplémentaires lors de la compilation du noyau Linux. Ils renforcent la détection de comportements suspects, améliorent la robustesse du code généré et réduisent la surface d’attaque liée aux erreurs de programmation.
+Les options suivantes activent différents plugins GCC/Clang intégrés au noyau afin d'augmenter la résilience face à des exploitations potentielles.
 
 # Configuration
 La liste ci-dessous présente les options de compilation du noyau recommandées pour configurer les plugins du compilateur.
