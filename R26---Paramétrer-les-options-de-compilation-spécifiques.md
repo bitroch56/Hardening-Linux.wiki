@@ -1,12 +1,20 @@
-# Paramétrer les options de compilation spécifiques 
-Indice: R26
-Niveau de durcissement: Élevé
-Person: Matthys Ménez
+# Paramétrer les options de compilation spécifiques (ARM)
 
-# Description
-Cette section couvre les options de sécurité spécifiques aux processeurs de la famille ARM. L'objectif est de tirer parti des fonctionnalités matérielles et logicielles de l'architecture pour protéger la mémoire et isoler les espaces d'exécution (utilisateur vs noyau).
+| Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
+|--------|------------------------|----------------|----------------------|
+| R26    | Élevé                  | KRNL-58xx (Check Kernel Config) | Isolation / Anti-Exploitation |
+
+# Objectif
+Cette section couvre les options de sécurité spécifiques aux processeurs de la famille **ARM**.
+L'objectif est de tirer parti des fonctionnalités matérielles et logicielles de l'architecture pour protéger la mémoire, empêcher l'exécution de code arbitraire et renforcer l'isolation entre l'espace utilisateur (Userland) et l'espace noyau (Kernel land).
+
+# Mise en place
+Ces paramètres doivent être définis dans le fichier de configuration du noyau (généralement `.config`) avant le lancement de la compilation.
 
 # Synthèse des options de compilation
+
+Voici le bloc de configuration recommandé :
+
 ```bash
 # Protection contre le déréférencement de pointeurs nuls (interdit les adresses basses)
 CONFIG_DEFAULT_MMAP_MIN_ADDR=32768
