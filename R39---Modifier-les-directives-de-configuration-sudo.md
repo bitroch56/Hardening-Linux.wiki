@@ -2,7 +2,7 @@
 
 | Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
 |--------|------------------------|----------------|----------------------|
-| R39    | Intermédiaire          | Configuration Sudo | Moindre privilège |
+| R39    | Intermédiaire          | Aucun | Moindre privilège |
 
 # Objectif
 Il est recommandé de durcir la configuration de `sudo` en activant plusieurs directives de sécurité par défaut. Ces options permettent de restreindre l'environnement d'exécution (masquage de permissions, pseudo-terminal obligatoire) et de limiter la surface d'attaque.
