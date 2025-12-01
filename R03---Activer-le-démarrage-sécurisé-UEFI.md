@@ -38,9 +38,9 @@ sudo apt install shim-signed shim grub-efi-amd64-signed grub2-common
 
 Composants installés :
 
-* `shimx64.efi` → signé Microsoft (permet le chargement en Secure Boot)
-* `grubx64.efi` → signé Debian
-* noyaux Debian → déjà signés
+* `shimx64.efi` : signé Microsoft (permet le chargement en Secure Boot)
+* `grubx64.efi` : signé Debian
+* noyaux Debian : déjà signés
 
 ## Vérifications des binaires signés
 
