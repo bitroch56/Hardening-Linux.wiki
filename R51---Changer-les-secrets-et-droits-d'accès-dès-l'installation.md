@@ -4,11 +4,11 @@ Indice: R51
 Niveau de durcissement: Renforcé
 Person: Nath'
 
-# Description
+# Objectif
 
 Tous les fichiers sensibles et ceux qui concourent aux mécanismes d’authentification doivent être mis en place dès l’installation du système. Si des secrets par défaut sont préconfigurés, ils doivent alors être remplacés pendant, ou juste après, la phase d’installation du système.
 
-# Mise en place
+# Procédure
 Tous les fichiers sensibles générés ou installés avec le système, ainsi que ceux participant à l’authentification (certificats d’autorité racine, clés publiques, certificats, mots de passe par défaut…), doivent être sécurisés dès l’installation.
 
 Actions à mettre en place :
@@ -35,3 +35,7 @@ sudo passwd root
 chmod 600 /etc/ssl/private/server.key
 chown root:root /etc/ssl/private/server.key
 ```
+
+# Source
+- [Recommandations de sécurité relatives à un système GNU/Linux](https://cyber.gouv.fr/publications/recommandations-de-securite-relatives-un-systeme-gnulinux)
+- [Permission de fichiers](https://www.debian.org/doc/manuals/debian-reference/ch01.fr.html#thenumericmodefoinchmodbcommands)
