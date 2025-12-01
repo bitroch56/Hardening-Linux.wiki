@@ -48,10 +48,10 @@ sign-efi-sig-list -k KEK.key -c KEK.crt DB  DB.esl  DB.auth
 sbsign --key DB.key --cert DB.crt --output /boot/efi/EFI/debian/grubx64.efi /usr/lib/grub/x86_64-efi-signed/grubx64.efi
 ```
 - Signer le noyau Linux (ou l’image EFI du noyau) avec la même clé.
-````bash
+```bash
 sbsign --key DB.key --cert DB.crt --output /boot/efi/EFI/debian/vmlinuz-$(uname -r).efi /boot/vmlinuz-$(uname -r)
 ```
-- Mettre à jour le GRUB
+- Mettre à jour le GRUB.
 ```bash
 sudo update-grub
 ```
