@@ -8,6 +8,17 @@ Person: Nath'
 
 Il est recommandé d’avoir une procédure de mise à jour de sécurité régulière et réactive.
 
+# Classification
+
+Indice : R61
+Niveau de durcissement : Minimal
+Principe : Mise à jour
+
+# Sources
+
+* Periodic Updates, [https://wiki.debian.org/PeriodicUpdates](https://wiki.debian.org/PeriodicUpdates)
+* Fréquence des mises à jour debian, [https://www.debian.org/doc/manuals/securing-debian-manual/ch10.en.html#keep-up-to-date](https://www.debian.org/doc/manuals/securing-debian-manual/ch10.en.html#keep-up-to-date)
+
 # Procédure
 
 ## Bonnes pratiques
@@ -74,7 +85,3 @@ APT::Periodic::Unattended-Upgrade "1";      // Appliquer les mises à jour autom
 ```
 
 7. On peut alors lancer un test avec la commande suivante : `sudo unattended-upgrades --dry-run --debug`
-
-# Sources
-- [Periodic Updates](https://wiki.debian.org/PeriodicUpdates)
-- [Fréquence des mises à jour debian](https://www.debian.org/doc/manuals/securing-debian-manual/ch10.en.html#keep-up-to-date)
