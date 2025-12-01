@@ -4,14 +4,14 @@ Indice: R13
 Niveau de durcissement: Intermédiaire
 Person: Nath'
 
-# Description
+# Objectif
 Quand IPv6 n’est pas utilisé, il est recommandé de désactiver la pile IPv6 en :
 - ajoutant la directive ipv6.disable=1 à la liste des paramètres du noyau choisi lors
 du démarrage en plus de celles déjà présentes dans les fichiers de configuration
 du chargeur de démarrage,
 - activant les options de configuration du réseau présentées dans la liste ci-dessous.
 
-# Mise en place
+# Procédure
 1. Modifier le fichier GRUB
 Cette méthode empêche IPv6 d’être chargé au démarrage.
 
