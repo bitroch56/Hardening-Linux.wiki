@@ -31,20 +31,20 @@ chmod u-s <fichier> # Retire le droit spécial setuid
 chmod g-s <fichier> # Retire le droit spécial setgid
 ```
 
-- **À conserver absolument** (fonctionnalités de base) :
-    - `/usr/bin/passwd` (changer un mot de passe)
-    - `/usr/bin/su` (changement utilisateur root ou autre)
-    - `/usr/bin/mount`, `/usr/bin/umount` (si tu veux permettre le montage manuel)
-    - `/usr/bin/chfn`, `/usr/bin/chsh`, `/usr/bin/newgrp`, `/usr/bin/gpasswd` (gestion des comptes/groupes)
+- **À conserver absolument** :
+    - `/usr/bin/passwd` : changement d'un mot de passe
+    - `/usr/bin/su` : changement utilisateur root ou autre
+    - `/usr/bin/mount` et `/usr/bin/umount` : si besoin de permettre le montage manuel
+    - `/usr/bin/chfn`, `/usr/bin/chsh`, `/usr/bin/newgrp` et `/usr/bin/gpasswd` : gestion des comptes/groupes
 - **Optionnels selon l’usage** :
-    - `/usr/bin/crontab` → si tu n’utilises pas de cron jobs en tant qu’utilisateur, tu peux désactiver.
-    - `/usr/bin/dotlockfile` → utilisé par certains agents mail, sinon inutile.
-    - `/usr/bin/ssh-agent` et `/usr/lib/openssh/ssh-keysign` → nécessaires si tu utilises des clés SSH avec forwarding ou host-based authentication. Sinon tu peux les désactiver.
-    - `/usr/lib/dbus-1.0/dbus-daemon-launch-helper` → utilisé par `dbus`, souvent requis pour desktop environments. Si ta VM est **sans interface graphique**, tu peux envisager de désactiver.
+    - `/usr/bin/crontab` : si auncun cron job n'est utilisé en tant qu’utilisateur, vous pouvez désactiver
+    - `/usr/bin/dotlockfile` : utilisé par certains agents mail, sinon inutile
+    - `/usr/bin/ssh-agent` et `/usr/lib/openssh/ssh-keysign` : nécessaires si vous utilisez des clés SSH avec forwarding ou host-based authentication. Sinon vous pouvez les désactiver.
+    - `/usr/lib/dbus-1.0/dbus-daemon-launch-helper` : utilisé par `dbus`, souvent requis pour desktop environments. Si votre VM est **sans interface graphique**, vous pouvez envisager de désactiver.
 - **Très sensibles mais nécessaires au système** :
-    - `/usr/sbin/unix_chkpwd` (utilisé par PAM pour vérifier les mots de passe).
+    - `/usr/sbin/unix_chkpwd` : utilisé par PAM pour vérifier les mots de passe
 
-Plutôt que de retirer les droits, le seul éléments problématique que j’ai trouvé pour l’instant étant Exim4, j’ai donc décidé de le retirer entièrement avec ces commandes :
+Plutôt que de retirer les droits, le seul éléments problématique que nous avons trouvé pour l’instant étant Exim4, nous avons donc décidé de le retirer entièrement avec ces commandes :
 
 ```bash
 sudo apt-get remove exim4 exim4-base exim4-config exim4-daemon-light
