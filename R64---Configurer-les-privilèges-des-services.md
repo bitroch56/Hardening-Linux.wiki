@@ -33,6 +33,6 @@ ProtectHome=yes
 Vérifier les droits et le confinement 
 ```bash
 systemctl daemon-reload 
-systemctl restart <service> 
-ps -u <service_user>
+systemctl restart service_test
+ps -u test
 ```
