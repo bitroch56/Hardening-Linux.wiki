@@ -1,16 +1,14 @@
 # Limiter l'utilisation de commandes nécessitant la directive EXEC
 
-Indice: R41
-Niveau de durcissement: Renforcé
-Person: Matthys Ménez
+| Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
+|--------|------------------------|----------------|----------------------|
+| R41    | Renforcé               | Configuration Sudo | Moindre privilège |
 
-# Description
-
-Les commandes nécessitant l’exécution de sous-processus, directive EXEC doivent être explicitement listées et réduites autant que possible au strict minimum.
+# Objectif
+Les commandes nécessitant l’exécution de sous-processus (directive EXEC) doivent être explicitement listées et réduites autant que possible au strict minimum. Cette restriction permet d'appliquer le principe de moindre privilège en limitant les actions que les administrateurs ou processus délégués peuvent effectuer via `sudo`.
 
 # Mise en place
-Pour l'exemple, j'ai créé un utilisateur test et un group master autorisé uniquement à faire des mises à jour. 
-Pour cela, il faut créer l'entrée dans le fichier "/etc/sudoers" via la commande `sudo visudo` :
+Pour illustrer cette mesure, nous allons créer un groupe spécifique (`master`) autorisé uniquement à effectuer des mises à jour système, interdisant toute autre commande. Pour cela, il faut créer l'entrée dans le fichier "/etc/sudoers" via la commande `sudo visudo` :
 ```bash
 Cmnd_Alias MAJ = /usr/bin/apt update, /usr/bin/apt upgrade, /usr/bin/dpkg
 %master ALL=(ALL) MAJ
