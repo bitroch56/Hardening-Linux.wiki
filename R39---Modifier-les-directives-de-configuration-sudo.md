@@ -1,16 +1,22 @@
 # Modifier les directives de configuration sudo
 
-Indice: R39
-Niveau de durcissement: Intermédiaire
-Person: Matthys Ménez
+| Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
+|--------|------------------------|----------------|----------------------|
+| R39    | Intermédiaire          | Configuration Sudo | Moindre privilège |
 
-Les directives suivantes doivent être activées par défaut :
-noexec → appliquer le tag NOEXEC par défaut sur les commandes
-requiretty → imposer à l’utilisateur d’avoir un tty de login
-use_pty → utiliser un pseudo-tty lorsqu’une commande est exécutée
-umask=0077 → forcer umask à un masque plus restrictif
-ignore_dot → ignorer le « . » dans $PATH
-env_reset → réinitialiser les variables d’environnement
+# Objectif
+Il est recommandé de durcir la configuration de `sudo` en activant plusieurs directives de sécurité par défaut. Ces options permettent de restreindre l'environnement d'exécution (masquage de permissions, pseudo-terminal obligatoire) et de limiter la surface d'attaque.
+
+Les directives principales à activer sont :
+* **noexec** : Empêche l'exécution de binaires (sauf exception).
+* **requiretty** : Impose un terminal de login pour l'utilisateur.
+* **use_pty** : Force l'utilisation d'un pseudo-tty (protection contre CVE-2005-4890).
+* **umask=0077** : Impose un masque restrictif sur les fichiers créés.
+* **ignore_dot** : Ignore le chemin courant « . » dans le `$PATH`.
+* **env_reset** : Réinitialise les variables d'environnement.
+
+# Mise en place
+Il est impératif d'utiliser `visudo` pour éditer le fichier afin de vérifier la syntaxe avant la sauvegarde.
 
 Sur Debian 13, use_tty est déjà déclarée : 
 
