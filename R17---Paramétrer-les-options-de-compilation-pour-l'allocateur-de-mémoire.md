@@ -6,7 +6,9 @@ Person : Hugo CHAVENEAU
 
 # Description
 
-# Mise en place
+L’objectif de la recommandation R17 est de renforcer la sécurité de l’allocateur mémoire du noyau Linux (SLAB/SLUB). L’allocateur mémoire gère la création, la mise en cache et la libération de nombreux objets internes — une zone fréquemment ciblée par les attaques (overflow, use-after-free, corruption des métadonnées…). Activer ces options permet au noyau d’appliquer : de la randomisation, de l’intégrité renforcée, du nettoyage systématique de la mémoire, une détection plus complète des anomalies.
+
+# Configuration
 La liste ci-dessous présente les options de compilation du noyau recommandées pour
 durcir l’allocateur mémoire.
 
@@ -47,7 +49,7 @@ Désactive la rétrocompatibilité avec brk() qui rend impossible une implément
 CONFIG_COMPAT_BRK is not set
 ```
 
-# Configuration
+# Mise en place
 Pour appliquer ces recommandations, il faut modifier le fichier .config qui se trouvera dans /usr/src/linux-source-6.11/.config.
 
 Mais avant, il faut d'abord le créer à l'aide du noyau actuel : 
