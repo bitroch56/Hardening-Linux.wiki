@@ -4,11 +4,11 @@ Indice: R02
 Niveau de durcissement: Intermédiaire
 Person: Nath'
 
-# Description
+# Objectif
 
 Il est conseillé d’appliquer les recommandations de la configuration du BIOS/UEFI mentionnées dans la note technique « Recommandations de configuration matérielle de postes clients et serveurs x86 ».
 
-# Mise en place
+# Procédure
 Il existe plusieurs recommandations générales concernant la configuration du BIOS. Cette étape est critique car elle permet de sécuriser le démarrage de la machine. Voici une liste des recommandations : 
 
 1. Secure Boot
