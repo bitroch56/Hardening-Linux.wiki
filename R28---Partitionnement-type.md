@@ -25,7 +25,9 @@ Le partitionnement type recommandé est le suivant :
 | /var/tmp | nosuid,nodev,noexec | Fichiers temporaires conservés après extinction |
 
 # Mise en place
-`sudo cp /etc/fstab /etc/fstab.backup.$(date +%F)`
+```bash
+sudo cp /etc/fstab /etc/fstab.backup.$(date +%F)
+```
 
 ```bash
 # /etc/fstab - Configuration durcie
