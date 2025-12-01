@@ -85,5 +85,6 @@ grep -E 'SLUB|SLAB_FREELIST_RANDOM|SLAB_FREELIST_HARDENED' /boot/config-$(uname 
 
 
 # Source 
-file:///C:/Users/hugod/Downloads/fr_np_linux_configuration-v2.0%20(1).pdf
+
+[fr_np_linux_configuration-v2.0.pdf](https://github.com/user-attachments/files/23850067/fr_np_linux_configuration-v2.0.pdf)
 
