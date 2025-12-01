@@ -70,8 +70,8 @@ sbverify --list /boot/vmlinuz-$(uname -r)
 2. Entrer dans le menu UEFI (F2, F10, F12, Del ou Esc selon constructeur)
 
 3. Activer les options suivantes :
-   * **UEFI Boot = Enabled**
-   * **Secure Boot = Enabled**
+   * UEFI Boot = Enabled
+   * Secure Boot = Enabled
 
 4. Charger les clés standard (PK / KEK / db / dbx)
 
