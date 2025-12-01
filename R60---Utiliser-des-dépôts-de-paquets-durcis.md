@@ -27,4 +27,3 @@ deb-src http://deb.debian.org/debian/ trixie main non-free-firmware contrib non-
 deb http://security.debian.org/debian-security trixie-security main non-free-firmware contrib non-free
 deb-src http://security.debian.org/debian-security trixie-security main non-free-firmware contrib non-free
 ```
-<img width="795" height="262" alt="image" src="https://github.com/user-attachments/assets/e97f611b-7800-4cf7-ac35-89a178c9651d" />
