@@ -24,9 +24,9 @@ de son mot de passe (suppression du champ pw_passwd dans le shadow et shell de
 login à /bin/false). Ces mesures n’empêchent cependant pas un administrateur
 d’exécuter sudo bash et d’obtenir un shell root. Elles sont donc à combiner avec
 une mesure organisationnelle d’interdiction de l’usage du compte root.
-# Verrouillage d'un compte
+- Verrouillage d'un compte
 ```usermod -L -e 1 <compte >```
-# Désactivation du shell de login
+- Désactivation du shell de login
 ```usermod -s /bin/false <compte >```
 
 ## Journalisation de la création de tout processus
