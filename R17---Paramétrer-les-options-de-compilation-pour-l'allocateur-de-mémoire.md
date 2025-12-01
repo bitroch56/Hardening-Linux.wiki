@@ -6,8 +6,6 @@ Person : Hugo CHAVENEAU
 
 # Description
 
-
-
 # Mise en place
 La liste ci-dessous présente les options de compilation du noyau recommandées pour
 durcir l’allocateur mémoire.
@@ -85,4 +83,7 @@ grep -E 'SLUB|SLAB_FREELIST_RANDOM|SLAB_FREELIST_HARDENED' /boot/config-$(uname 
 ```
 <img width="1003" height="252" alt="image" src="https://github.com/user-attachments/assets/b82f4db4-4017-41e8-bac2-13bd83f0caf6" />
 
+
+# Source 
+file:///C:/Users/hugod/Downloads/fr_np_linux_configuration-v2.0%20(1).pdf
 
