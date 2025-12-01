@@ -6,6 +6,7 @@ Person: Hugo CHAV
 
 Niveau : Intermédiaire
 
+# Description
 Il est recommandé de charger le module de sécurité Yama lors du démarrage, par
 exemple en passant la directive security=yama au noyau, et d’affecter à l’option de
 configuration du noyau kernel.yama.ptrace_scope une valeur au moins égale à 1.
@@ -17,6 +18,8 @@ processus descendants, sauf si le processus cible l’a explicitement autorisé 
 prctl(PR_SET_PTRACER, pid, ...)
 * =2, seul un processus privilégié (possédant CAP_SYS_PTRACE) peut utiliser ptrace
 * =3, aucun processus ne peut utiliser ptrace
+
+# Mise en place
 
 En effectuant la commande suivante, on peut vérifier la valeur de la configuration : 
 ```bash
