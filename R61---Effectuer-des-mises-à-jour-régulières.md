@@ -24,8 +24,8 @@ Il est recommandé d’avoir une procédure de mise à jour de sécurité régul
 Pour lister les mises à jour disponibles :
 
 ```
-sudo apt update
-sudo apt list --upgradable
+apt update
+apt list --upgradable
 ```
 
 - `apt update` : synchronise la liste des paquets avec les dépôts configurés.
@@ -36,7 +36,7 @@ sudo apt list --upgradable
 Pour mettre à jour tous les paquets :
 
 ```bash
-sudo apt upgrade
+apt upgrade
 ```
 
 ## Automatiser les mises à jour de sécurité
@@ -46,15 +46,18 @@ Debian propose un paquet dédié : `unattended-upgrades`.
 1. Installation
 
 ```bash
-sudo apt install unattended-upgrades apt-listchanges
+apt install unattended-upgrades apt-listchanges
 ```
 
 2. Activer les mises à jour automatiques
 
 ```bash
-sudo dpkg-reconfigure unattended-upgrades
+dpkg-reconfigure unattended-upgrades
 ```
-3. Sauvegarder le fichier `/etc/apt/apt.conf.d/50unattended-upgrades` vers `/etc/apt/apt.conf.d/52unattended-upgrades-local`
+3. Copier les configurations du fichier `/etc/apt/apt.conf.d/50unattended-upgrades` :
+```
+cp /etc/apt/apt.conf.d/50unattended-upgrades /etc/apt/apt.conf.d/52unattended-upgrades-local
+```
 
 4. Modifier le fichier `/etc/apt/apt.conf.d/52unattended-upgrades-local` et décommentez les lignes que vous souhaitez pour mettre à jour les paquets automatiquements
 
