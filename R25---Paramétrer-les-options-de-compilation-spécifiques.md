@@ -6,6 +6,7 @@ Niveau de durcissement: Élevé
 Person: Hugo CHAV
 
 # Description
+Cette recommandation vise à activer un ensemble d’options de compilation supplémentaires permettant de renforcer la sécurité du noyau Linux. Ces options ne relèvent pas directement des mécanismes de durcissement mémoire ou des plugins GCC, mais offrent des protections complémentaires contre les attaques logicielles, les comportements indéfinis ou les opérations dangereuses à la compilation.
 
 # Configuration
 La liste ci-dessous présente les options de compilation du noyau recommandées pour les architectures de type x86_64 bits. Elles ne sont pas toutes pertinentes sur des architectures 32 bits.
