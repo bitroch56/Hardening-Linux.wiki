@@ -4,13 +4,13 @@ Indice: R04
 Niveau de durcissement: Élevé
 Person: Nath'
 
-# Description
+# Objectif
 
 Il est recommandé de remplacer les clés préchargées dans l’UEFI par de nouvelles clés avec lesquelles seront signés : 
 - le chargeur de démarrage et le noyau Linux ou
 - l’image du noyau Linux au format EFI.
 
-# Mise en place
+# Procédure
 
 Voici les étapes défini pour remplacer ses clés : 
 `sudo apt install shim-signed sbsigntools mokutil efitools`
