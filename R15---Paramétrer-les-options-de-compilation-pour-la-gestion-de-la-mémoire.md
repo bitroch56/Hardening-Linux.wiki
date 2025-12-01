@@ -76,6 +76,7 @@ CONFIG_LEGACY_VSYSCALL_EMULATE=n
 CONFIG_LEGACY_VSYSCALL_XONLY=n
 CONFIG_X86_VSYSCALL_EMULATION=n
 ```
+
 # Procédure
 Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : ```bash
 cat /boot/config-$(uname -r)
