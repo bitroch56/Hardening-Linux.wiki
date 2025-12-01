@@ -52,3 +52,8 @@ Il faut ensuite redémarrer la machine :
 ```bash
 sudo reboot
 ```
+
+# Source 
+
+Guide de l'anssi (version 2) : [fr_np_linux_configuration-v2.0.pdf](https://github.com/user-attachments/files/23850067/fr_np_linux_configuration-v2.0.pdf)
+
