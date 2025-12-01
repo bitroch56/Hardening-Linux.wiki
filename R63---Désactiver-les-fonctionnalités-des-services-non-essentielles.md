@@ -13,7 +13,7 @@ Les fonctionnalités configurées au niveau des services démarrés doivent êtr
 ---
 
 
-## 1. Identifier les services actifs
+# Mise en place
 
 Lister les services démarrés automatiquement :
 ```bash
