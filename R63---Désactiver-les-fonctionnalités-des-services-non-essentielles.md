@@ -3,7 +3,8 @@ Indice: R63
 Niveau de durcissement: Intermédiaire
 Person: Hugo CHAV
 
-# Objectif
+# Description
+Les services systèmes (daemon) offrent souvent de nombreuses fonctionnalités configurables. Certaines ne sont pas nécessaires au fonctionnement opérationnel du système et peuvent représenter des vecteurs d’attaque si elles restent actives.
 Les fonctionnalités configurées au niveau des services démarrés doivent être limitées au strict nécessaire dans le but de : 
 
 - Réduire la surface d’attaque,
