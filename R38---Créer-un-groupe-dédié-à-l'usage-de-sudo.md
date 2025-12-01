@@ -16,39 +16,42 @@ Cela permet :
 * de réduire la surface d’attaque en cas de compromission d’un compte standard.
 
 Seuls les membres de ce groupe doivent être autorisés à exécuter des commandes via sudo.
-# Mise en place
 
-# Pris sur le wiki ENSIBS
+# Mise en place
+## Pris sur le wiki ENSIBS
+
 Suivez ces étapes pour mettre en œuvre cette règle :
 Création du Groupe dédié à sudo :
 Utilisez la commande addgroup pour créer un groupe dédié, par exemple sudogrp.
 
+```bash
 sudo addgroup sudogrp
-
+```
 Note : Penser à installer sudo s'il n'est pas installé.
 
+```bash
 apt-get install sudo
-
+```
 Attribution des Droits à sudo pour le Groupe :
 
 Utilisez la commande visudo pour éditer le fichier /etc/sudoers de manière sécurisée.
-
+```bash
 sudo visudo
-
+```
 Ajoutez la ligne suivante pour attribuer les droits de sudo au groupe sudogrp.
-
+```bash
 %sudogrp ALL=(ALL:ALL) ALL
-
+```
 Note : Il est important d'utiliser visudo pour éditer le fichier sudoers afin d'éviter des erreurs de syntaxe qui pourraient verrouiller l'accès à sudo.
 
 Vérification des Droits sur sudo :
 
 Vérifiez les droits sur l'exécutable sudo pour vous assurer qu'ils sont corrects.
-
+```bash
 ls -al /usr/bin/sudo
 
 -rwsr-xr-x 1 root root 281624 27 juin 13:45 /usr/bin/sudo
-
+```
 Assurez-vous que les droits incluent le groupe sudogrp.
 
 Ajouter un utilisateur dans le groupe sudogrp : usermod --append -G sudogrp debian
