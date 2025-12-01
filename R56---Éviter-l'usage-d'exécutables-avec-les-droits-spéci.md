@@ -1,7 +1,7 @@
 # Éviter l'usage d'exécutables avec les droits spéciaux setuid et setgid
 
-Indice: R56 
-Niveau de durcissement: Minimal 
+Indice: R56  
+Niveau de durcissement: Minimal  
 Person: Rémi Orhon
 
 # Description
