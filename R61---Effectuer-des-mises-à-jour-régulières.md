@@ -1,17 +1,11 @@
-# Effectuer des mises à jour régulières
-
-Indice: R61
-Niveau de durcissement: Minimal
-Person: Nath'
-
 # Objectif
 
 Il est recommandé d’avoir une procédure de mise à jour de sécurité régulière et réactive.
 
 # Classification
 
-Indice : R61
-Niveau de durcissement : Minimal
+Indice : R61  
+Niveau de durcissement : Minimal  
 Principe : Mise à jour
 
 # Sources
@@ -88,6 +82,6 @@ APT::Periodic::Unattended-Upgrade "1";      // Appliquer les mises à jour autom
 
 # Commentaires
 
-Voici un aperçu du fichier `` :
+Voici un aperçu du fichier `/etc/apt/apt.conf.d/52unattended-upgrades-local` :
 
 <img width="1093" height="807" alt="2025-12-01_12-55" src="https://github.com/user-attachments/assets/f5d14b24-d1bd-4738-9687-dad191642f53" />
