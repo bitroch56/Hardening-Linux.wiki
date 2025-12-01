@@ -1,18 +1,17 @@
 # Expirer les sessions utilisateur locales
 
-Indice: R32
-Niveau de durcissement: Intermédiaire
-Person: Matthys Ménez
+| Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
+|--------|------------------------|----------------|----------------------|
+| R32    | Intermédiaire          | AUTH-9229 (Check shell timeout) | Contrôle d'accès / Confidentialité |
 
-# Description
-
-Les sessions utilisateur locales (console TTY, session graphique) doivent être verrouillées au bout d’un certain délai d’inactivité.
+# Objectif
+Les sessions utilisateur (console TTY, session SSH ou graphique) doivent être verrouillées ou fermées automatiquement après un délai d'inactivité défini.
+Cela limite les risques d'accès non autorisé si un administrateur quitte son poste en laissant une session ouverte (attaque de type "Evil Maid" ou accès physique opportuniste).
 
 # Mise en place
+Puisque les machines virtuelles ne disposent pas d'interface graphique (GUI), la configuration se concentre sur les sessions Shell (TTY/SSH).
 
-Premièrement, il n’y a pas de session graphique sur l’ensemble de nos VM, ce qui ne nécessite donc aucune action concernant cette recommendation.
-
-Pour les consoles TTY, il est nécéssaire d’ajouter un script avec la variable TMOUT (timeout) et sa valeur associées. Pour cela, il faut créer un fichier “timeout.sh” dans /etc/profile.d :  
+Il est recommandé d'utiliser le dossier `/etc/profile.d/` pour appliquer cette règle à l'ensemble des utilisateurs du système utilisant un shell compatible (bash, sh).
 
 ![image.png](image%209.png)
 
