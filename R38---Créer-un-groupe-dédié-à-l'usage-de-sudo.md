@@ -6,8 +6,16 @@ Person: Hugo CHAV
 
 # Description
 
-Un groupe dédié à l’usage de sudo doit être créé. Seuls les utilisateurs membres de ce groupe doivent avoir le droit d’exécuter sudo.
+L’utilisation de sudo doit être réservée à un groupe dédié, distinct des groupes standards de la distribution.
+Cela permet :
 
+* d’éviter l’ajout accidentel d’utilisateurs dans un groupe disposant de privilèges trop larges ;
+
+* de maîtriser précisément qui possède la capacité d’élever ses privilèges ;
+
+* de réduire la surface d’attaque en cas de compromission d’un compte standard.
+
+Seuls les membres de ce groupe doivent être autorisés à exécuter des commandes via sudo.
 # Mise en place
 
 # Pris sur le wiki ENSIBS
