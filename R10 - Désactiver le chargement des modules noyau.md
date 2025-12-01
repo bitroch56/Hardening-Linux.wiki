@@ -1,10 +1,8 @@
 # Désactiver le chargement des modules noyau
 
-Indice: R10
-Niveau de durcissement: Renforcé
-Person: Matthys Ménez
-
-Niveau : Renforcé
+| Indice | Niveau de durcissement | Personne | Contrôle Lynis |
+|--------|------------------------|----------|----------------|
+| R10    | Renforcé               | Matthys Ménez | KRNL-6000 — Kernel sysctl values |
 
 Il est recommandé de bloquer le chargement des modules noyau par l’activation de
 l’option de configuration du noyau kernel.modules_disabled.
@@ -19,5 +17,4 @@ kernel.modules_disabled=1
 ```
 
 # Augmentation du score Lynis
-
-KRNL-6000 ?
+Le score Lynis pour cette recommandation augmente car elle est concernée par le contrôle KRNL-6000 - Kernel sysctl values.
