@@ -24,10 +24,10 @@ Le partitionnement type recommandé est le suivant :
 | /var/log | nosuid,nodev,noexec | Contient les logs du système |
 | /var/tmp | nosuid,nodev,noexec | Fichiers temporaires conservés après extinction |
 
-# Application
+# Mise en place
 `sudo cp /etc/fstab /etc/fstab.backup.$(date +%F)`
 
-```
+```bash
 # /etc/fstab - Configuration durcie
 
 # === Partitions physiques ===
@@ -45,4 +45,8 @@ tmpfs /tmp  tmpfs defaults,nosuid,nodev,noexec,mode=1777 0 0
 /srv      /srv      none bind,nosuid,nodev,noexec 0 0
 /opt      /opt      none bind,nosuid,nodev,noexec 0 0
 ```
-Reload ou restart la machine.
+
+Il faut ensuite redémarrer la machine : 
+```bash
+sudo reboot
+```
