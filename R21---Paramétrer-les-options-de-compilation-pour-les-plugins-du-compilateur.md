@@ -39,4 +39,37 @@ CONFIG_GCC_PLUGIN_RANDSTRUCT=y
 ```
 # Mise en place
 
+Pour appliquer ces recommandations, il faut modifier le fichier .config qui se trouvera dans /usr/src/linux-source-6.11/.config.
 
+Mais avant, il faut d'abord le créer à l'aide du noyau actuel : 
+```bash
+cp /boot/config-$(uname -r) .config
+make olddefconfig
+```
+
+Ensuite on peut modifier le fichier .config en ajoutant les lignes suivantes : 
+```bash
+nano /boot/config-$(uname -r) .config
+```
+
+```bash
+CONFIG_GCC_PLUGINS=y
+CONFIG_GCC_PLUGIN_LATENT_ENTROPY=y
+CONFIG_GCC_PLUGIN_STACKLEAK=y
+CONFIG_GCC_PLUGIN_STRUCTLEAK=y
+CONFIG_GCC_PLUGIN_STRUCTLEAK_BYREF_ALL=y
+CONFIG_GCC_PLUGIN_RANDSTRUCT=y
+```
+
+Ensuite, il faut compiler et exécuter le nouveau noyau : 
+```bash
+make -j$(nproc)
+sudo make modules_install
+sudo make install
+sudo update-grub
+sudo reboot
+```
+
+# Source 
+
+Guide de l'anssi (version 2) : [fr_np_linux_configuration-v2.0.pdf](https://github.com/user-attachments/files/23850067/fr_np_linux_configuration-v2.0.pdf)
