@@ -36,6 +36,6 @@ chmod 600 /etc/ssl/private/server.key
 chown root:root /etc/ssl/private/server.key
 ```
 
-# Source
+# Sources
 - [Recommandations de sécurité relatives à un système GNU/Linux](https://cyber.gouv.fr/publications/recommandations-de-securite-relatives-un-systeme-gnulinux)
 - [Permission de fichiers](https://www.debian.org/doc/manuals/debian-reference/ch01.fr.html#thenumericmodefoinchmodbcommands)
