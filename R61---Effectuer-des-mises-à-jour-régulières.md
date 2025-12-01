@@ -85,3 +85,9 @@ APT::Periodic::Unattended-Upgrade "1";      // Appliquer les mises à jour autom
 ```
 
 7. On peut alors lancer un test avec la commande suivante : `sudo unattended-upgrades --dry-run --debug`
+
+# Commentaires
+
+Voici un aperçu du fichier `` :
+
+<img width="1093" height="807" alt="2025-12-01_12-55" src="https://github.com/user-attachments/assets/f5d14b24-d1bd-4738-9687-dad191642f53" />
