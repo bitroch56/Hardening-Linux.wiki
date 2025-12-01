@@ -2,7 +2,7 @@
 
 | Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
 |--------|------------------------|----------------|----------------------|
-| R26    | Élevé                  | KRNL-58xx (Check Kernel Config) | Isolation / Anti-Exploitation |
+| R26    | Élevé                  | Aucun | Intégrité |
 
 # Objectif
 Cette section couvre les options de sécurité spécifiques aux processeurs de la famille **ARM**.
