@@ -4,11 +4,11 @@ Indice: R01
 Niveau de durcissement: Renforcé
 Person: Nath'
 
-# Description
+# Objectif
 
 Il est conseillé d’appliquer les recommandations du support matériel mentionnées dans la note technique « Recommandations de configuration matérielle de postes clients et serveurs x86 ».
 
-# Mise en place
+# Procédure
 
 Voici les recommandations générales sur le matériel à utiliser : 
 1. Architecture CPU
