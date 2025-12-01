@@ -9,16 +9,17 @@ Seuls les logiciels de confiance issus, par exemple, de la distribution ou de d√
 
 # Mise en place
 
+Pour afficher toutes les permisssions, utilisez cette commande :
 ```bash
 find / -type f -perm /6000 -ls 2>/dev/null
 ```
-
 Ou
 
 ```bash
 find /bin /boot /dev /etc /home /init /lib /lost+found /media /opt /proc /root /run /sbin /srv /sys /tmp /usr /var -type f -perm /6000 -ls 2>/dev/null
 ```
 
+Voici la sortie attendue :
 ![image.png](image%2013.png)
 
 Pour retirer les droits sp√©ciaux : 
