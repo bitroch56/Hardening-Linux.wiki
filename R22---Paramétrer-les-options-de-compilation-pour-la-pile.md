@@ -1,11 +1,17 @@
 # Paramétrer les options de compilation pour la pile réseau
 
-Indice: R22
-Niveau de durcissement: Élevé
-Person: Matthys Ménez
+| Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
+|--------|------------------------|----------------|----------------------|
+| R22    | Élevé                  | Aucun | Intégrité/Disponibilité |
 
-# Description
-Cette page présente les options de compilation du noyau recommandées pour durcir la couche réseau. L'objectif est de réduire la surface d'attaque (en désactivant les protocoles inutilisés) et de prémunir le système contre certaines attaques par déni de service.
+# Objectif
+Cette page présente les options de compilation du noyau recommandées pour durcir la couche réseau.
+L'objectif est double : réduire la surface d'attaque en désactivant les protocoles complexes souvent inutilisés (comme IPv6 si le réseau est purement IPv4) et prémunir le système contre certaines attaques par déni de service (DoS) au niveau le plus bas.
+
+# Mise en place
+Ces paramètres doivent être définis dans le fichier de configuration du noyau (généralement `.config`) avant le lancement de la compilation.
+
+Voici le bloc de configuration recommandé :
 
 # Synthèse des options de compilation
 ```bash
