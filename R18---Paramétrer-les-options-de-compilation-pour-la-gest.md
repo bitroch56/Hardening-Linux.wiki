@@ -1,34 +1,32 @@
 # Paramétrer les options de compilation pour la gestion des modules noyau
 
-Indice: R18
-Niveau de durcissement: Élevé
-Person: Matthys Ménez
+| Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
+|--------|------------------------|----------------|----------------------|
+| R18    | Élevé                  | Aucun | Intégrité |
 
-# Description
-Cette page détaille les paramètres de compilation recommandés pour sécuriser le chargement et la gestion des modules au sein du noyau Linux. L'objectif est d'empêcher le chargement de code malveillant ou non autorisé au niveau du noyau.
+# Objectif
+Cette recommandation détaille les paramètres de compilation nécessaires pour sécuriser le chargement et la gestion des modules au sein du noyau Linux.
+L'objectif principal est de garantir l'intégrité du système en empêchant l'injection ou le chargement de code malveillant (rootkits) au niveau du noyau via des modules non signés ou non autorisés.
+
+# Mise en place
+Ces paramètres doivent être définis dans le fichier de configuration du noyau (généralement `.config`) avant le lancement de la compilation.
 
 # Synthèse des options de compilation
-Voici le bloc de configuration à intégrer lors de la compilation de votre noyau pour respecter les recommandations de sécurité :
+Voici le bloc de configuration à intégrer lors de la compilation du noyau pour respecter les recommandations de sécurité :
 ```bash
 # Activation du support des modules
 CONFIG_MODULES=y
-
 # Protection mémoire (Remplace CONFIG_DEBUG_SET_MODULE_RONX pour noyau >=4.11)
 CONFIG_STRICT_MODULE_RWX=y
-
 # Signature des modules (Attention : ne pas stripper après signature)
 CONFIG_MODULE_SIG=y
-
 # Interdiction de charger des modules non signés ou avec une clé inconnue
 CONFIG_MODULE_SIG_FORCE=y
-
 # Signature automatique durant "make modules_install"
 CONFIG_MODULE_SIG_ALL=y
-
 # Algorithme de hachage fort (SHA512)
 CONFIG_MODULE_SIG_SHA512=y
 CONFIG_MODULE_SIG_HASH="sha512"
-
 # Chemin vers la clé privée et le certificat X.509 (relatif à la racine du noyau)
 CONFIG_MODULE_SIG_KEY="certs/signing_key.pem"
 ```
