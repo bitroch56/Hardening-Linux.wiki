@@ -143,3 +143,6 @@ mokutil --list-enrolled
 sudo mokutil --delete <fingerprint>
 ```
 
+# Commentaires
+
+Cette étape concerne seulement les machine physiques. Etant sur des VMs, nous ne l'appliquerons pas ici.
