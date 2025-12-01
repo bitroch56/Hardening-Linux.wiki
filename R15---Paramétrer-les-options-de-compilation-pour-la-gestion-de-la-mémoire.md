@@ -78,7 +78,9 @@ CONFIG_X86_VSYSCALL_EMULATION=n
 ```
 
 # Procédure
-Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : ```bash
+Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : 
+
+```bash
 cat /boot/config-$(uname -r)
 ```
 
