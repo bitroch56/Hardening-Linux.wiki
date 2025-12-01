@@ -4,6 +4,11 @@ Niveau de durcissement: Élevé
 
 Person : Hugo CHAVENEAU 
 
+# Description
+
+
+
+# Mise en place
 La liste ci-dessous présente les options de compilation du noyau recommandées pour
 durcir l’allocateur mémoire.
 
