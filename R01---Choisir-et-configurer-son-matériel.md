@@ -37,3 +37,6 @@ Voici les recommandations générales sur le matériel à utiliser :
 Sur une machine virtuelle, il n’est pas possible de choisir son matériel dédié, il faut alors agir directement au niveau du serveur de virtualisation. Il nous est conseillé de choisir des matériaux sûrs avec leurs micro-codes à jour.
 
 Dans notre cas (avec VirtualBox), nous ne sommes pas concerné par cette étape.
+
+# Sources
+- [Recommandations de configuration matérielle de postes clients et serveurs x86](https://cyber.gouv.fr/publications/recommandations-de-configuration-materielle-de-postes-clients-et-serveurs-x86)
