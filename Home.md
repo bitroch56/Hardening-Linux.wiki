@@ -23,7 +23,7 @@
 | R18 | [Paramétrer les options de compilation pour la gestion des modules noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R18---Param%C3%A9trer-les-options-de-compilation-pour-la-gest) | Élevé | Matthys Ménez |
 | R19 | [Paramétrer les options de compilation pour les évènements anormaux](https://github.com/bitroch56/Hardening-Linux/wiki/R19---Param%C3%A9trer-les-options-de-compilation-pour-les-%C3%A9v%C3%A8) | Élevé | Nath' |
 | R20 | [Paramétrer les options de compilation pour les primitives de sécurité du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R20---Param%C3%A9trer-les-options-de-compilation-pour-les-pri) | Élevé | Rémi Orhon |
-| R21 | [Paramétrer les options de compilation pour les plugins du compilateur](https://github.com/bitroch56/Hardening-Linux/wiki/R21---Param%C3%A9trer-les-options-de-compilation-pour-les-plu) | Élevé | Hugo CHAV |
+| R21 | [Paramétrer les options de compilation pour les plugins du compilateur](https://github.com/bitroch56/Hardening-Linux/wiki/R21---Param%C3%A9trer-les-options-de-compilation-pour-les-plugins-du-compilateur) | Élevé | Hugo CHAV |
 | R22 | [Paramétrer les options de compilation pour la pile réseau](https://github.com/bitroch56/Hardening-Linux/wiki/R22---Param%C3%A9trer-les-options-de-compilation-pour-la-pile) | Élevé | Matthys Ménez |
 | R23 | [Paramétrer les options de compilation pour divers comportements du noyau](https://github.com/bitroch56/Hardening-Linux/wiki/R23---Param%C3%A9trer-les-options-de-compilation-pour-divers) | Élevé | Nath' |
 | R24 | [Paramétrer les options de compilation spécifiques aux architectures 32 bits](https://github.com/bitroch56/Hardening-Linux/wiki/R24---Param%C3%A9trer-les-options-de-compilation-sp%C3%A9cifiques-) | Élevé | Rémi Orhon |
