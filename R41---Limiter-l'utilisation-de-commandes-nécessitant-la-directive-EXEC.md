@@ -2,7 +2,7 @@
 
 | Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
 |--------|------------------------|----------------|----------------------|
-| R41    | Renforcé               | Configuration Sudo | Moindre privilège |
+| R41    | Renforcé               | Aucun | Moindre privilège |
 
 # Objectif
 Les commandes nécessitant l’exécution de sous-processus (directive EXEC) doivent être explicitement listées et réduites autant que possible au strict minimum. Cette restriction permet d'appliquer le principe de moindre privilège en limitant les actions que les administrateurs ou processus délégués peuvent effectuer via `sudo`.
