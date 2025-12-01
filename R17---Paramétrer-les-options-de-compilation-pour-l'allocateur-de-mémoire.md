@@ -58,6 +58,10 @@ make olddefconfig
 
 Ensuite on peut modifier le fichier .config en ajoutant les lignes suivantes : 
 ```bash
+nano /boot/config-$(uname -r) .config
+```
+
+```bash
 CONFIG_SLUB=y
 CONFIG_SLAB_FREELIST_RANDOM=y
 CONFIG_SLAB_FREELIST_HARDENED=y
