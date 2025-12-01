@@ -26,7 +26,9 @@ La liste ci-dessous présente les options de compilation du noyau recommandées 
 
 # Procédure
 
-Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : ```
+Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : 
+
+```bash
 grep CONFIG_KEXEC /boot/config-$(uname -r)
 grep CONFIG_HIBERNATION /boot/config-$(uname -r)
 grep CONFIG_BINFMT_MISC /boot/config-$(uname -r)
