@@ -4,6 +4,7 @@ Indice: R60
 Niveau de durcissement: Intermédiaire
 Person: Hugo CHAV
 
+# Description
 Lorsque la distribution fournit plusieurs types de dépôts, la préférence doit aller à
 ceux contenant des paquets faisant l’objet de mesures de durcissement supplémentaires.
 Entre deux paquets fournissant le même service, ceux faisant l’objet de mesures
