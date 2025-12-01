@@ -77,6 +77,8 @@ CONFIG_LEGACY_VSYSCALL_XONLY=n
 CONFIG_X86_VSYSCALL_EMULATION=n
 ```
 # Procédure
-Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : `/boot/config-$(uname -r)`
+Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : ```bash
+cat /boot/config-$(uname -r)
+```
 
 Normalement, les options sont déjà activent. Si ce n'est pas le cas, vous pouvez modfifier votre noyau en suivant la documentation [HELP01](https://github.com/bitroch56/Hardening-Linux/wiki/HELP01-%E2%80%90-Reconstruire-un-noyau).
