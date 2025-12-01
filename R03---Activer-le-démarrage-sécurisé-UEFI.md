@@ -1,6 +1,6 @@
 # Objectif
 
-Il est recommandé d’activer la configuration du démarrage sécurisé UEFI associée à la distribution. Cette étape concerne seulement les machine physiques, nous ne l'appliquerons pas ici.
+Il est recommandé d’activer la configuration du démarrage sécurisé UEFI associée à la distribution.
 
 # Classification
 
