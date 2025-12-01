@@ -22,14 +22,16 @@ find /bin /boot /dev /etc /home /init /lib /lost+found /media /opt /proc /root /
 Voici la sortie attendue :
 ![image.png](image%2013.png)
 
-Pour retirer les droits spéciaux : 
+Pour chaque ligne de permission affichée, il faut ensuite retirer les droits spéciaux considérés comme inutiles : 
 
+1. Retirer le droit spécial `setuid` :
 ```bash
-chmod u-s <fichier> # Retire le droit spécial setuid
+chmod u-s <chemin-fichier>
 ```
 
+2. Retirer le droit spécial `setgid` :
 ```bash
-chmod g-s <fichier> # Retire le droit spécial setgid
+chmod g-s <chemin-fichier>
 ```
 
 - **À conserver absolument** :
