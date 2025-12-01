@@ -6,8 +6,7 @@ Person: Hugo CHAV
 
 # Description
 
-Les utilisateurs interactifs non privilégiés d’un système doivent être confinés en leur associant un utilisateur SELinux confiné.
-
+Les utilisateurs interactifs non privilégiés doivent être associés à un rôle SELinux confiné (user_u). Cela garantit qu’ils sont strictement limités dans leurs actions, même si les permissions Unix leur permettraient certaines opérations. SELinux ajoute une protection MAC empêchant toute action non prévue et réduit la surface d’attaque en cas de compromission d’un compte utilisateur.
 # Mise en place
 
 
