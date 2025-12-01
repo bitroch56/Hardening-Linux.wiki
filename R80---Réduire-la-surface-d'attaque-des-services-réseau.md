@@ -4,9 +4,13 @@ Indice: R80
 Niveau de durcissement: Minimal
 Person: Nath'
 
-Tous les services réseau doivent être en écoute sur les interfaces réseau adéquates.
+# Objectif
 
-# En pratique
+Tous les services réseau doivent être en écoute sur les interfaces réseau adéquates.
+>Information: La commande suivante permet de lister l’ensemble des services en écoute sur le réseau :
+```# sockstat```
+
+# Procédure
 
 Dans un premier temps, il faut regarder quels sont les services qui écoutent sur le réseau.
 
@@ -66,3 +70,6 @@ tcp     LISTEN   0        128                                 10.0.2.15:22      
 Nous écoutons bien sur 10.0.2.15 et sur le port 22. Notre surface d’écoute SSH est alors réduite.
 
 Nous vous conseillons de faire de même avec vos autres services (apache, nginx, ftp, ...).
+
+# Sources
+- [CIS Benchmark - Hardening SSH](https://www.cisecurity.org/cis-benchmarks)
