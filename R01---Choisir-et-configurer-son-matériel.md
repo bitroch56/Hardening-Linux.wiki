@@ -12,9 +12,9 @@ Il est conseillé d’appliquer les recommandations du support matériel mention
 
 Voici les recommandations générales sur le matériel à utiliser : 
 1. Architecture CPU
-- Utiliser des processeurs x86 récents avec support des extensions de sécurité :
+- Utiliser des processeurs x86 récents avec un support concernant les extensions de sécurité suivantes :
 - NX / XD (No-eXecute / eXecute Disable) pour protéger la mémoire.
-- VT-x / AMD-V pour virtualisation sécurisée si nécessaire.
+- VT-x / AMD-V pour une virtualisation sécurisée (si nécessaire).
 - SMEP / SMAP sur processeurs récents pour l’isolation noyau/utilisateur.
 
 2. Mémoire et stockage
@@ -30,8 +30,8 @@ Voici les recommandations générales sur le matériel à utiliser :
 - Assurer que les firmwares sont à jour pour corriger les vulnérabilités.
 
 5. Réseau
-- Cartes réseau compatibles avec la sécurité (support VLAN, isolation, SR-IOV si virtualisation).
-- Possibilité de filtrer ou contrôler les accès dès le niveau matériel si besoin.
+- Cartes réseau compatibles avec la sécurité (support VLAN, isolation, SR-IOV si besoin de virtualisation).
+- Possibilité de filtrer ou contrôler les accès dès le niveau matériel (si besoin).
 
 
 Sur une machine virtuelle, il n’est pas possible de choisir son matériel dédié, il faut alors agir directement au niveau du serveur de virtualisation. Il nous est conseillé de choisir des matériaux sûrs avec leurs micro-codes à jour.
