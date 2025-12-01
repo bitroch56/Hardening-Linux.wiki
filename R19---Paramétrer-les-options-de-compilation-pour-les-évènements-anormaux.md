@@ -5,7 +5,7 @@ Indice: R19
 Niveau de durcissement: Élevé
 Person: Nath'
 
-# Description
+# Objectif
 
 La liste ci-dessous présente les options de compilation du noyau recommandées pour réagir aux évènements anormaux.
 ```
@@ -21,7 +21,7 @@ CONFIG_PANIC_ON_OOPS=y
 # sur des serveurs en production.
 CONFIG_PANIC_TIMEOUT=-1
 ```
-
+# Procédure
 Il est possible de vérifier les valeurs via ces commandes :
 ```
 grep CONFIG_BUG /boot/config-$(uname -r)
@@ -29,4 +29,4 @@ grep CONFIG_PANIC_ON_OOPS /boot/config-$(uname -r)
 grep CONFIG_PANIC_TIMEOUT /boot/config-$(uname -r)
 ```
 
-Si ces valeurs ne sont pas activées, vous pouvez créer un noyau avec ces valeurs par défaut.
+Si ces valeurs ne sont pas activées, vous pouvez créer un noyau en vous aidant de la documentation [HELP01](https://github.com/bitroch56/Hardening-Linux/wiki/HELP01-%E2%80%90-Reconstruire-un-noyau). Ainsi vous pourrez modifier les valeurs conseillées.

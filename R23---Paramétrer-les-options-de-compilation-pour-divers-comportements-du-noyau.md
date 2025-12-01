@@ -5,7 +5,7 @@ Indice: R23
 Niveau de durcissement: Élevé
 Person: Nath'
 
-# Description
+# Objectif
 
 La liste ci-dessous présente les options de compilation du noyau recommandées pour configurer divers comportements du noyau.
 ```
@@ -24,7 +24,11 @@ La liste ci-dessous présente les options de compilation du noyau recommandées 
 #CONFIG_MODULES is not set
 ```
 
-Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : ```
+# Procédure
+
+Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : 
+
+```bash
 grep CONFIG_KEXEC /boot/config-$(uname -r)
 grep CONFIG_HIBERNATION /boot/config-$(uname -r)
 grep CONFIG_BINFMT_MISC /boot/config-$(uname -r)
@@ -32,4 +36,4 @@ grep CONFIG_LEGACY_PTYS /boot/config-$(uname -r)
 grep CONFIG_MODULES /boot/config-$(uname -r)
 ```
 
-Si ces valeurs ne sont pas activées, vous pouvez créer un noyau avec ces valeurs par défaut.
+Si ces valeurs sont configurées, vous pouvez créer un noyau en vous aidant de la documentation [HELP01](https://github.com/bitroch56/Hardening-Linux/wiki/HELP01-%E2%80%90-Reconstruire-un-noyau). Ainsi vous pourrez désactiver les options.
