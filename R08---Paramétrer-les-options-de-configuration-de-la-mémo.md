@@ -23,12 +23,12 @@ Voici les options que nous avons décidé de mettre en place :
   - F = Fault injection
   - Z = Red zoning
   - P = Poisoning
-- spectre_v2=on → atténuation Spectre v2.
-- spec_store_bypass_disable=seccomp → atténuation Spectre v4.
-- mds=full,nosmt → contre MDS/TAA (mais désactive HyperThreading).
+- spectre_v2=on → Force les mitigations Spectre v2 pour protèger contre les attaques "branch predictor".
+- spec_store_bypass_disable=seccomp → Mitigation Spectre v4 appliquée uniquement aux processus l’exigeant via seccomp. Cela permet une mitigation fine sans trop de perte de performance.
+- mds=full,nosmt → Mitigations complètes pour MDS/TAA ainsi que la désactivation du SMT. Cela bloque les attaques de microarchitectures CPU par SMT, au prix d’une perte de performance...
 - mce=0 : Cette option force un kernel panic immédiat sur certaines erreurs matérielles.
-- page_alloc.shuffle=1 : Active la randomisation des allocations de pages mémoire.
-- rng_core.default_quality=500 : Améliore l’utilisation du générateur matériel de nombres aléatoires (HWRNG) via le TPM.
+- page_alloc.shuffle=1 : Active la randomisation des allocations de pages mémoire pour rendre les attaques de type "heap grooming" beaucoup plus difficiles.
+- rng_core.default_quality=500 : Force le noyau à considérer l’HWRNG (ex : TPM) comme source de haute qualité, améliorant la génération d'entropie initiale.
 
 Voici celles que nous n'avons pas configuré :
 - l1tf=full,force : il est utile uniquement pour les hyperviseurs qui exécutent des VM non fiables. Effet secondaire : désactive SMT (HyperThreading), ce qui peut plomber les perfs d’un serveur.
