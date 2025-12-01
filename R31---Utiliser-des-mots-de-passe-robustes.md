@@ -16,7 +16,6 @@ Le guide de l’ANSSI indique donc qu’un mot de passe, pour qu’il soit très
 - Comporter au moins 15 caractères
 - Être “complexe” (caractères spéciaux, nombres, pas d’informations personelles, si possible aléatoire ou passphrase)
 - Unique et propre à chaque machine
-- …
 
 Pour changer son mot de passe, il faut exécuter la commande suivante : 
 
