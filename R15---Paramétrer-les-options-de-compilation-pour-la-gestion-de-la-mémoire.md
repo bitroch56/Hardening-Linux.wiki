@@ -4,7 +4,7 @@ Indice: R15
 Niveau de durcissement: Élevé
 Person: Nath'
 
-# Mise en place
+# Description
 
 La liste ci-dessous présente les options de compilation du noyau recommandées pour durcir la gestion de la mémoire.
 ```
@@ -76,25 +76,7 @@ CONFIG_LEGACY_VSYSCALL_EMULATE=n
 CONFIG_LEGACY_VSYSCALL_XONLY=n
 CONFIG_X86_VSYSCALL_EMULATION=n
 ```
-
+# Procédure
 Il est alors possible de vérifier les valeurs attribuées en affichant le fichier de boot : `/boot/config-$(uname -r)`
 
-Normalement, les options sont déjà activent.
-1. Si ce n'est pas le cas, vous pouvez chercher un noyau hardené.
-```
-sudo apt update
-apt search hardened | sed -n '1,200p'
-apt search linux-hardened linux-image-hardened 2>/dev/null || true
-apt-cache search linux-hardened linux-hardened-kernel 2>/dev/null || true
-```
-
-2. Installer le noyau : 
-```bash
-sudo apt install <linux-image-hardened>
-sudo update-grub
-sudo reboot
-```
-3. On peut alors vérifier après installation que tout est actif : `uname -r
-grep -E 'CONFIG_STRICT_KERNEL_RWX|CONFIG_DEBUG_WX|CONFIG_STACKPROTECTOR_STRONG|CONFIG_HARDENED_USERCOPY|CONFIG_FORTIFY_SOURCE|CONFIG_SECURITY_DMESG_RESTRICT|CONFIG_RETPOLINE' /boot/config-$(uname -r) || true`
-
-PS : vous pouvez créer et compiler votre propre noyau si nécessaire.
+Normalement, les options sont déjà activent. Si ce n'est pas le cas, vous pouvez modfifier votre noyau en suivant la documentation [HELP01](https://github.com/bitroch56/Hardening-Linux/wiki/HELP01-%E2%80%90-Reconstruire-un-noyau).
