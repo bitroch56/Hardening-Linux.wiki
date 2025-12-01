@@ -4,11 +4,11 @@ Indice: R61
 Niveau de durcissement: Minimal
 Person: Nath'
 
-# Description
+# Objectif
 
 Il est recommandé d’avoir une procédure de mise à jour de sécurité régulière et réactive.
 
-# Mise en place
+# Procédure
 
 ## Bonnes pratiques
 
@@ -61,7 +61,7 @@ sudo dpkg-reconfigure unattended-upgrades
 5. (Optionnel) Vous pouvez également être notifié par mail lors des mises à jours via la ligne suivante :
 `Unattended-Upgrade::Mail "admin@example.com";`
 
-6. Pour configurer la fréquence des màj, rendez-vosu dans `/etc/apt/apt.conf.d/10periodic
+6. Pour configurer la fréquence des màj, rendez-vous dans `/etc/apt/apt.conf.d/10periodic
 ` et modifier les paramètres suivants : 
 ```
 APT::Periodic::Update-Package-Lists "1";     // Met à jour la liste des paquets tous les jours
@@ -70,9 +70,8 @@ APT::Periodic::AutocleanInterval "7";       // Nettoyage automatique des anciens
 APT::Periodic::Unattended-Upgrade "1";      // Appliquer les mises à jour automatiques tous les jours
 ```
 
-7. On peut alors lancer un test avec la commande suivante : `sudo unattended-upgrades --dry-run --debug
-`
+7. On peut alors lancer un test avec la commande suivante : `sudo unattended-upgrades --dry-run --debug`
 
-## Sources
-https://www.debian.org/doc/manuals/securing-debian-manual/ch10.en.html#keep-up-to-date
-https://wiki.debian.org/PeriodicUpdates
+# Sources
+- [Periodic Updates](https://wiki.debian.org/PeriodicUpdates)
+- [Fréquence des mises à jour debian](https://www.debian.org/doc/manuals/securing-debian-manual/ch10.en.html#keep-up-to-date)
