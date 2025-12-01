@@ -4,10 +4,13 @@ Indice: R75
 Niveau de durcissement: Intermédiaire
 Person: Nath'
 
+# Objectif
+
 Pour chaque service exploité sur le système, ainsi que pour le compte d’administrateur (ou root), un alias vers un compte utilisateur administrateur doit être configuré afin que celui-ci reçoive les notifications et les rapports adressés par messagerie électronique.
 
-## Situation actuelle : pas de serveur de messagerie
+# Procédure
 
+## Situation actuelle
 Sur notre VM Debian, aucun service de messagerie n’est installé et aucun alias n’est nécessaire.
 
 - Les services ne peuvent donc pas envoyer de notifications par mail.
@@ -46,3 +49,6 @@ Si le système est configuré pour envoyer les mails vers un serveur SMTP (ex : 
     - L’administrateur reçoit toutes les notifications et rapports importants.
     - Aucun message n’est perdu même si le compte root est désactivé.
     - Améliore la visibilité et le suivi des services critiques.
+
+# Sources 
+- [Postfix aliases](https://www.postfix.org/aliases.5.html)
