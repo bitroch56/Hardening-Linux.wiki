@@ -4,7 +4,7 @@ Indice: R15
 Niveau de durcissement: Élevé
 Person: Nath'
 
-# Description
+# Objectif
 
 La liste ci-dessous présente les options de compilation du noyau recommandées pour durcir la gestion de la mémoire.
 ```
