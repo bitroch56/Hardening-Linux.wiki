@@ -73,3 +73,4 @@ Nous vous conseillons de faire de même avec vos autres services (apache, nginx,
 
 # Sources
 - [CIS Benchmark - Hardening SSH](https://www.cisecurity.org/cis-benchmarks)
+- [Apache - Bind IP and port](https://httpd.apache.org/docs/2.4/bind.html)
