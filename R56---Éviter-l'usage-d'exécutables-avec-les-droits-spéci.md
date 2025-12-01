@@ -24,11 +24,11 @@ find /bin /boot /dev /etc /home /init /lib /lost+found /media /opt /proc /root /
 Pour retirer les droits spéciaux : 
 
 ```bash
-chmod u-s <fichier > # Retire le droit spécial setuid
+chmod u-s <fichier> # Retire le droit spécial setuid
 ```
 
 ```bash
-chmod g-s <fichier > # Retire le droit spécial setgid
+chmod g-s <fichier> # Retire le droit spécial setgid
 ```
 
 - **À conserver absolument** (fonctionnalités de base) :
@@ -50,5 +50,3 @@ Plutôt que de retirer les droits, le seul éléments problématique que j’ai 
 sudo apt-get remove exim4 exim4-base exim4-config exim4-daemon-light
 sudo rm -r /var/log/exim4/
 ```
-
-[https://www.notion.so](https://www.notion.so)
