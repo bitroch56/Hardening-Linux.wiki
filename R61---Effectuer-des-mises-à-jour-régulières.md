@@ -54,7 +54,7 @@ sudo apt install unattended-upgrades apt-listchanges
 ```bash
 sudo dpkg-reconfigure unattended-upgrades
 ```
-3. Sauvegarder le fichier `/etc/apt/apt.conf.d/50unattended-upgrade` vers `/etc/apt/apt.conf.d/52unattended-upgrades-local`
+3. Sauvegarder le fichier `/etc/apt/apt.conf.d/50unattended-upgrades` vers `/etc/apt/apt.conf.d/52unattended-upgrades-local`
 
 4. Modifier le fichier `/etc/apt/apt.conf.d/52unattended-upgrades-local` et décommentez les lignes que vous souhaitez pour mettre à jour les paquets automatiquements
 
