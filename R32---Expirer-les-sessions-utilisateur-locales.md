@@ -2,7 +2,7 @@
 
 | Indice | Niveau de durcissement | Contrôle Lynis | Principe de sécurité |
 |--------|------------------------|----------------|----------------------|
-| R32    | Intermédiaire          | AUTH-9229 (Check shell timeout) | Contrôle d'accès / Confidentialité |
+| R32    | Intermédiaire          | Aucun | Confidentialité |
 
 # Objectif
 Les sessions utilisateur (console TTY, session SSH ou graphique) doivent être verrouillées ou fermées automatiquement après un délai d'inactivité défini.
