@@ -11,7 +11,7 @@ Ce mot de passe doit être unique et propre à chaque machine.
 
 Indice: R31  
 Niveau de durcissement : Minimal  
-Principe : Comptes d'accès
+Principes : Comptes d'accès, Authentification
 
 # Sources
 
