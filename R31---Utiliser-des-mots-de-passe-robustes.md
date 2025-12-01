@@ -4,12 +4,12 @@ Indice: R31
 Niveau de durcissement: Minimal
 Person: Rémi Orhon
 
-# Description
+# Objectif
 
 Il est conseillé d’appliquer les recommandations de la note technique « Recommandations relatives à l’authentification multifacteur et aux mots de passe ».
 Ce mot de passe doit être unique et propre à chaque machine.
 
-# Mise en place
+# Procédure
 
 Le guide de l’ANSSI indique donc qu’un mot de passe, pour qu’il soit très robuste, doit : 
 
