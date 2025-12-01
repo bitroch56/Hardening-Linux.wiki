@@ -18,7 +18,7 @@ fichiers de configuration du chargeur de démarrage.
 dmesg | grep -e DMAR -e IOMMU
 ```
 
-## Le reste va dépendre du résultatl :
+## Le reste va dépendre du résultat :
 
 Pour un résultat : 
 
