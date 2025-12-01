@@ -4,7 +4,7 @@ Indice: R08
 Niveau de durcissement: Intermédiaire
 Person: Nath'
 
-# Description
+# Objectif
 
 Les listes ci-dessous présentent les options de configuration de la mémoire recommandées.
 ## Listes des options de configuration de la mémoire recommandées
@@ -72,7 +72,7 @@ de page et complète ainsi SLAB_FREELIST_RANDOM ;
 pour une initialisation robuste et rapide du CSPRNG de Linux en créditant la moitié
 de l’entropie qu’il fournit.
 
-# Mise en place
+# Procédure
 
 Dans `/etc/default/grub` on modifier la ligne suivante :
 ```
