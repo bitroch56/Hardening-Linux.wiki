@@ -19,6 +19,8 @@ sudo aa-status
 ```
 
 Si ce n'est pas le cas Il faudra appliquer le confinement du service en question.
+
+Exemple avec le service SSH (/usr/sbin/sshd)
 ```bash
 sudo aa-enforce /etc/apparmor.d/usr.sbin.sshd
 ```
