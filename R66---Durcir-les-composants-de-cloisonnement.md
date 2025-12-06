@@ -23,7 +23,7 @@ Si ce n'est pas le cas Il faudra appliquer le confinement du service en question
 sudo aa-enforce /etc/apparmor.d/usr.sbin.sshd
 ```
 
-```bash
+
 2. Cloiseonnment complet via conteneurs (Docker):
 ```bash
 docker run --rm -it \
