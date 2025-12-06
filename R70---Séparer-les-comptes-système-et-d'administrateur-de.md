@@ -17,33 +17,13 @@ D’accord, cette recommandation vise à **isoler clairement les comptes systèm
 
 ---
 
-### 1️⃣ Principes
+## Description
+Dans un système sécurisé, il est essentiel de distinguer clairement les différents types de comptes et leurs usages. Les comptes systèmes (comme www-data, sshd ou mysql) sont exclusivement destinés à l’exécution de services et de processus systèmes. Ils ne doivent en aucun cas être utilisés pour administrer un annuaire ou permettre une connexion interactive sur des systèmes sensibles. À l’inverse, les comptes d’administration d’annuaire (tels que ldapadmin ou adadmin) sont uniquement destinés à la gestion de l’annuaire LDAP / Active Directory et ne doivent pas exécuter des services ou des tâches locales sur des serveurs standards.
 
-1. **Comptes système**
+Pour garantir une séparation stricte des privilèges, il est impératif d’éviter tout recoupement entre ces deux catégories : un compte système ne doit pas exister dans l’annuaire avec des droits d’administration, et un compte administrateur d’annuaire ne doit jamais être utilisé comme un simple compte d’accès sur un serveur. Cette séparation fonctionnelle permet de réduire considérablement les risques de compromission et d’escalade de privilèges en cas d’incident de sécurité. 
 
-   * Ce sont les comptes utilisés par les services ou processus du système (ex. `www-data`, `sshd`, `mysql`).
-   * Ils ne doivent **jamais** être utilisés pour administrer un annuaire ou pour se connecter à des systèmes critiques.
 
-2. **Comptes d’administrateur d’annuaire**
-
-   * Ces comptes (ex. `ldapadmin`, `adadmin`) servent uniquement à gérer l’annuaire LDAP/Active Directory.
-   * Ils ne doivent **jamais** être utilisés pour exécuter des services système ou des tâches locales sur les serveurs normaux.
-
-3. **Pas de recoupement**
-
-   * Un compte système ne doit pas exister dans l’annuaire avec des droits d’administration.
-   * Un compte admin d’annuaire ne doit pas être utilisé comme compte normal sur un serveur.
-
----
-
-### 2️⃣ Pourquoi c’est important
-
-* Si un compte admin d’annuaire est compromis via un service local, l’attaquant pourrait l’utiliser pour lire ou modifier tous les comptes de l’annuaire.
-* Inversement, si un compte système avec peu de restrictions est compromis, il ne doit pas pouvoir interroger l’annuaire pour obtenir des informations sur les utilisateurs.
-
----
-
-### 3️⃣ Comment appliquer cette règle
+## Mise en place 
 
 1. **Lister tous les comptes système locaux**
 
@@ -51,7 +31,7 @@ D’accord, cette recommandation vise à **isoler clairement les comptes systèm
 awk -F: '($3 < 1000){print $1}' /etc/passwd
 ```
 
-* Les UID inférieurs à 1000 sont souvent réservés aux comptes système.
+* Les UID inférieurs à 1000 sont réservés aux comptes système.
 
 2. **Lister les comptes annuaire**
 
@@ -75,16 +55,4 @@ Get-ADUser -Filter * | Select-Object SamAccountName
 
    * Par exemple, créer un groupe `ldap-admins` pour les admins annuaire et limiter l’accès aux machines et services nécessaires.
 
----
-
-### 4️⃣ Bonnes pratiques supplémentaires
-
-* Ne jamais inclure les comptes admin d’annuaire dans `/etc/sudoers` sur des machines normales.
-* Restreindre la visibilité de ces comptes via NSS (Name Service Switch) si possible.
-* Auditer régulièrement les comptes pour s’assurer qu’aucun recoupement n’apparaît.
-
----
-
-Si tu veux, je peux te proposer **un script rapide pour vérifier automatiquement qu’aucun compte système n’existe dans l’annuaire** afin de faciliter le contrôle de conformité.
-
-Veux‑tu que je fasse ça ?
+## Source 
