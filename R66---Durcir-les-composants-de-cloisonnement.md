@@ -18,8 +18,12 @@ Vérifier que les profils SELinux ou AppArmor ne donnent pas plus de droits que 
 sudo aa-status
 ```
 
-Si ce n'est pas le cas ....
+Si ce n'est pas le cas Il faudra appliquer le confinement du service en question.
+```bash
+sudo aa-enforce /etc/apparmor.d/usr.sbin.sshd
+```
 
+```bash
 2. Cloiseonnment complet via conteneurs (Docker):
 ```bash
 docker run --rm -it \
