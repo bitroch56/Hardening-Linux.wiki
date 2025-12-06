@@ -16,6 +16,7 @@
 
 
 # Score Lynis : 
+[lynis-report.pdf](https://github.com/user-attachments/files/23990938/lynis-report.pdf)
 
 
 # Debsecan : 
