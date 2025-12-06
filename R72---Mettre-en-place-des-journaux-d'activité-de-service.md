@@ -17,7 +17,9 @@ Traçabilité complète : en cas d’incident, il est possible de savoir exactem
 
 Audit avancé : auditd peut compléter les logs syslog pour surveiller accès, modifications ou appels systèmes sensibles.
 
-## Exemple de mise en place pour un service (ex : nginx)
+# Mise en place
+
+## Exemple avec nginx
 
 a) Créer le répertoire de logs dédié : 
 ```bash
