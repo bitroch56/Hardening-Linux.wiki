@@ -12,15 +12,12 @@ L’usage de comptes administrateur d’annuaire pour effectuer des requêtes d�
 
 Rien a faire sur notre VM
 
-# ChatGPT
-D’accord, cette recommandation vise à **isoler clairement les comptes système et les comptes administrateurs d’annuaire** pour réduire le risque de compromission et limiter l’accès aux informations sensibles. Voici ce que cela signifie et comment l’appliquer :
 
----
+# Description
+Dans un système sécurisé, il est important de différencier les types de comptes et leurs usages. Les comptes systèmes (comme www-data, sshd ou mysql) sont destinés à l’exécution de services et de processus systèmes. Ils ne doivent pas être utilisés pour administrer un annuaire ou permettre une connexion interactive sur d'autres systèmes. À l’inverse, les comptes d’administration d’annuaire (tels que ldapadmin ou adadmin) sont uniquement destinés à la gestion de l’annuaire LDAP / Active Directory et ne doivent pas exécuter des services ou des tâches locales sur des serveurs standards.
 
-## Description
-Dans un système sécurisé, il est essentiel de distinguer clairement les différents types de comptes et leurs usages. Les comptes systèmes (comme www-data, sshd ou mysql) sont exclusivement destinés à l’exécution de services et de processus systèmes. Ils ne doivent en aucun cas être utilisés pour administrer un annuaire ou permettre une connexion interactive sur des systèmes sensibles. À l’inverse, les comptes d’administration d’annuaire (tels que ldapadmin ou adadmin) sont uniquement destinés à la gestion de l’annuaire LDAP / Active Directory et ne doivent pas exécuter des services ou des tâches locales sur des serveurs standards.
-
-Pour garantir une séparation stricte des privilèges, il est impératif d’éviter tout recoupement entre ces deux catégories : un compte système ne doit pas exister dans l’annuaire avec des droits d’administration, et un compte administrateur d’annuaire ne doit jamais être utilisé comme un simple compte d’accès sur un serveur. Cette séparation fonctionnelle permet de réduire considérablement les risques de compromission et d’escalade de privilèges en cas d’incident de sécurité. 
+Pour garantir une séparation des privilèges, il est faut éviter tout lien entre ces deux catégories : un compte système ne doit pas exister dans l’annuaire avec des droits d’administration, et un compte administrateur d’annuaire ne doit jamais être utilisé comme un simple compte d’accès sur un serveur. 
+Cette séparation fonctionnelle permet de réduire considérablement les risques de compromission et d’escalade de privilèges en cas d’incident de sécurité. 
 
 
 ## Mise en place 
