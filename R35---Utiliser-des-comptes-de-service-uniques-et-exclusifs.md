@@ -18,7 +18,9 @@ Cette règlementation permet de limiter les droits d'écritures (w), de lecture 
 sudo useradd --system --no-create-home --shell /usr/sbin/nologin usr_sr
 ```
 --service : Étant donné qu'il s'agit d'un compte systeme, l'UID doit être < 1000.
+
 --no-create-home : Dans ce cas, il n'a pas besoin de répertoire personnel étant donné qu'il sert uniquement à utilisé le service "serv_test".
+
 --shell /usr/sbin/nologin : Permet d'interdire la connexion interactive.
 
 2. Création d'un nouveau dossier "acl" par exemple : 
