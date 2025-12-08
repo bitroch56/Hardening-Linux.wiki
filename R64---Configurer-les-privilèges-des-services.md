@@ -22,8 +22,8 @@ Avec systemd, éditez le fichier d’unité (.service) :
 sudo nano service_test.service
 
 [Service]
-User=<service_user>
-Group=<service_user>
+User=test
+Group=test
 NoNewPrivileges=true
 CapabilityBoundingSet=CAP_NET_BIND_SERVICE CAP_CHOWN
 PrivateTmp=true
