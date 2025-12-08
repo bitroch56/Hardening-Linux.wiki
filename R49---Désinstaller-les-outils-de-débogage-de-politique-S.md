@@ -25,8 +25,7 @@ apt list --installed | grep -E "setools|policycoreutils|dbg"
 ```bash
 sudo apt remove setools policycoreutils-dev auditd-dbg -y
 ```
-3. Vérification
-Vérifier que les outils ne sont plus accessibles :
+3. Vérifier que les outils ne sont plus accessibles :
 ```bash
 which seinfo sesearch apol
 ```
