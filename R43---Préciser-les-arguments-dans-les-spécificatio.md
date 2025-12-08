@@ -17,3 +17,6 @@ visudo
 
 user ALL=(root) /usr/bin/dmesg ""
 ```
+
+# Source
+[fr_np_linux_configuration-v2.0.pdf](https://github.com/user-attachments/files/24039870/fr_np_linux_configuration-v2.0.pdf)
